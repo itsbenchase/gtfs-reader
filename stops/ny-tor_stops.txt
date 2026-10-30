@@ -1,0 +1,97 @@
+AIGA,Airmont Gardens,41.1142,-74.1141
+ATRI,Atrium Plaza/Secora Rd.,41.1065,-74.0577
+ER303,Erie St & Hwy 303,41.0641,-73.9491
+BHP,Blue Hill Plaza,41.0491,-74.0057
+BONA,Bon Aire Cir - Swimming Pool,41.1079,-74.1287
+303,Congers @ Hwy 303,41.1466,-73.9344
+DOMO,Dorset Rd & Morris Rd,41.1245,-74.0527
+ELMA,Ellish Pkwy & Maple Ave.,41.1168,-74.0565
+EGT,Esther Gitlow Towers,41.1137,-74.1403
+FLRP,Fletcher Rd & Robert Pitt Dr,41.1127,-74.065
+FRNA,Francis Pl & Nancy Ln,41.1229,-74.0627
+RACE,Railroad Ave & Central Hwy,41.2073,-73.9973
+GOOD,Good Samaritan Hosp/Suffern Lib,41.1122,-74.1344
+HAMM,Hammond Rd,41.2146,-74.0165
+HAHA,Harbors @ Haverstraw,41.189,-73.9594
+MAFA,Maple & Fairmount Ave,41.1954,-73.9652
+NMMA,New Main & Maple,41.1964,-73.9663
+HHH,Helen Hayes Hospital,41.2137,-73.9905
+MO4S,Mountain Ave & 4th St,41.1251,-74.1691
+HUB,HUB Shopping Center @ Hwy 59,41.093,-73.9468
+HHA,Hubert Humphrey Apts,41.0832,-74.0528
+202RO,Hwy 202 & Rosnan Rd.,41.1987,-74.0093
+WHP,Wesley Hills Plaza,41.1561,-74.0702
+45RS,Hwy 45 & Red Schoolhouse Rd,41.0842,-74.0563
+59NA,Hwy 59 - Nanuet,41.0978,-74.0153
+59AI,Hwy 59 & Airmont Rd,41.1121,-74.1134
+59PA,Hwy 59 @ Palisades Center,41.0944,-73.9591
+SPPR,Stony Point P&R,41.2232,-73.9843
+306CE,Hwy 306 & Cedar Ln,41.1246,-74.0679
+306KE,Hwy 306 & Kearsing Pkwy,41.1274,-74.0674
+JAWO,Jawonio (New City Site),41.1642,-74.0048
+JIYA,Jill Ln & Yale Dr,41.1246,-74.0639
+KEON,Kennedy Dr & Old Nyack Tpk,41.1003,-74.0548
+MAMY,Maple Ave & N Myrtle Ave,41.1172,-74.047
+MAPA,Maple Ave & Park Ln,41.1167,-74.0583
+MASU,Maple Ave & Suzanne Dr,41.1162,-74.0641
+MEUN,Merrick Dr & Union Rd,41.1291,-74.0531
+MISM,Middletown Rd & Smith Rd,41.1112,-74.011
+MONS,Monsey Mall,41.1076,-74.0671
+BA59,Bates Dr & Hwy 59,41.1089,-74.0831
+59306,Hwy 59 & Hwy 306,41.1072,-74.0693
+MONT,Montebello Cmns / S.R. Apts,41.1155,-74.1032
+45202,Hwy 45 & Hwy 202,41.1861,-74.036
+MI1S,Middletown & 1st,41.0934,-74.0126
+NHMA,New Hempstead & Main St,41.1481,-73.9911
+NS45,New Square @ Hwy 45,41.1443,-74.0343
+NYHO,Nyack Hospital,41.0961,-73.927
+ARTO,Artopee Way - Nyack,41.0907,-73.9205
+ORWE,Orangeburg Rd & Western Hwy,41.0464,-73.95
+303OR,Hwy 303 & Orangeburg Rd,41.0469,-73.9452
+PALI,Palisades Center Stores,41.0958,-73.954
+PAAD,Park Ln & Adar Ct,41.1132,-74.0579
+CEPR,Central Ave- Pearl River,41.0589,-74.0225
+ECMI,E. Central Ave. & Middletown Rd,41.0594,-74.0125
+PO45,Pomona Rd & Hwy 45,41.1695,-74.0339
+POND,Pondview Apts,41.1095,-74.1147
+PCUP,Palisades Credit Union Park,41.1678,-74.04
+RP59,Robert Pitt Dr & Hwy 59,41.1078,-74.0646
+RCC,Rockland Community College,41.1339,-74.0842
+RIPK,Rockland Industrial Park,41.0353,-73.9834
+RPC,Rockland Psychiatric Center,41.0495,-73.9686
+SHOP,Shopper's Haven,41.1075,-74.0695
+WASH,Washington Ave - Sloatsburg,41.1634,-74.1847
+STC,Sparkill Town Center,41.0298,-73.9283
+SVM,Spring Valley Marketplace,41.1049,-74.0234
+SVTC,Spring Valley Transit Center,41.1118,-74.044
+STAC,St Thomas Aquinas College,41.0418,-73.9381
+SHS,Suffern High School,41.1363,-74.1079
+WALM,Wal-Mart - Tallman,41.1118,-74.1085
+OAKT,Oak Tree Road - Tappan,41.0192,-73.9433
+TVA,Thorpe Village Apts,41.0373,-73.9323
+9WEL,Hwy 9W & Elm Ave,41.2506,-73.9858
+TOWN,Town Square - Amazing Savings,41.107,-74.0644
+VCEP,Valley Cottage Executive Park,41.1284,-73.9408
+VC303,Valley Cottage @ Hwy 303,41.1186,-73.9417
+VI306,Viola Rd & Hwy 306,41.1353,-74.0666
+WHA,Walnut Hill Apts,41.214,-73.9859
+SAMS,Samsondale Plaza,41.2067,-73.9845
+YCBA,Yeager Center Bldg A,41.158,-74.0429
+YCBL,Yeager Center Bldg L,41.1595,-74.0419
+59PA-WB,Hwy 59 @ Palisades Center,41.094633,-73.959113
+59NA-WB,Hwy 59 - Nanuet,41.098073,-74.015201
+45EC,Hwy 45 & Eckerson Rd,41.127764,-74.041126
+PSC,Pacesetter Shopping Center,41.1836,-74.046907
+4k2o,Hwy 45 & Hwy 202,41.18654,-74.036012
+CHES,Chestnut Street - Suffern,41.116817,-74.151801
+59n1,Orangeburg Commons - Stop & Shop,41.041099,-73.947771
+MCOC,Monsey Family Medical Ctr,41.111,-74.065
+MOMA,Maple Ave & Hwy 306,41.1164,-74.0622
+PACL,Palisades Center - Commuter Lot,41.099913,-73.962811
+WNST,W Nyack Rd & Strawtown Rd,41.093931,-73.972101
+SLIB,Suffern Library/Good Samaritan,41.112581,-74.137165
+nwxu,Haverstraw Ferry Landing (Harbors),41.193289,-73.959076
+jieq,West Haverstraw - Garner Arts Center,41.208872,-73.990774
+77ns,Haverstraw Village - Broadway & Lincoln St,41.198023,-73.964687
+zia0,Vly. Cottage - 9W & Lake Rd,41.130246,-73.925205
+g3xi,Vly. Cottage - 9W & Rockland Lake Rd,41.130294,-73.925081

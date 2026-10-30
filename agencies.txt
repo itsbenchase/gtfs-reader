@@ -67,6 +67,7 @@ midatl;ny-nice;NICE (Nassau County);https://www.nicebus.com/NICE/media/nicebus-g
 midatl;njt;NJT (New Jersey);tba
 midatl;prt;PRT (Pittsburgh);https://www.rideprt.org/developerresources/GTFS.zip
 midatl;septa;SEPTA (Philadelphia);tba
+midatl;ny-tor;Transport of Rockland (Rockland County, NY);https://s3.amazonaws.com/datatools-511ny/public/TOR_Transport_of_Rockland.zip
 midatl;va-roanoke;Valley Metro (Roanoke);https://github.com/itsbenchase/feeds/raw/refs/heads/main/roanoke.zip
 midatl;wmata;WMATA (Washington);https://github.com/itsbenchase/feeds/raw/refs/heads/main/wmata.zip
 west;cherriots;Cherriots (Salem, OR);https://cherriots.rideralerts.com/InfoPoint/gtfs-zip.ashx
