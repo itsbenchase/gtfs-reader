@@ -92,6 +92,7 @@ ne;ma-ccrta;CCRTA (Cape Cod);https://data.trilliumtransit.com/gtfs/capecod-ma-us
 ne;nh-coast;COAST (Portsmouth);https://coastbus.org/sites/default/files/google_transit/google_transit.zip
 ne;cttransit;CTtransit (Connecticut);https://www.cttransit.com/sites/default/files/2026-07/googlect_transit.zip
 ne;ma-frta;FRTA (Greenfield);https://data.trilliumtransit.com/gtfs/frta-ma-us/frta-ma-us.zip
+ne;ma-gatra;GATRA (Attleboro / Taunton, MA);https://gtfs.gatra.cadavl.com/GATRA/GTFS/GTFS_GATRA.zip
 ne;ct-gbt;GBT (Bridgeport, CT);https://data.trilliumtransit.com/gtfs/gbt-ct-us/gbt-ct-us.zip
 ne;gpm;Greater Portland Metro (Portland);https://gtfs.gptd.cadavl.com/GPTD/GTFS/GTFS_GPTD.zip
 ne;lrta;LRTA (Lowell);https://data.trilliumtransit.com/gtfs/lowell-ma-us/lowell-ma-us.zip
