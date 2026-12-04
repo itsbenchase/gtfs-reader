@@ -1,0 +1,85 @@
+f172bd69,Achieve - Owego,42.105143,-76.227525
+54e37681,Alpine Junction Park & Ride,42.293581,-76.715695
+Door_4,Arnot Mall Door 4,42.159523,-76.874106
+112300,Arnot Ogden Medical,42.099950,-76.826937
+112308,Bethany Village,42.182528,-76.832700
+112259,Bragg Towers/Dewitt Avenue,42.089641,-76.797748
+885c4418,Breesport,42.173566,-76.734363
+93a76e08,Broad Street and Westinghouse Road,42.164983,-76.840458
+b3a12820,Broadway and Southport,42.070988,-76.813951
+364381,Chemung - Dandy,42.009596,-76.626333
+364385,Chemung County D.M.V.,42.078264,-76.801664
+364377,Church & Hoffman,42.085549,-76.823115
+112297,Clinton & Hoffman,42.089678,-76.824952
+364388,College & McCanns NB,42.119944,-76.823171
+364389,College & McCanns SB,42.119332,-76.823189
+112285,College & Washington NB,42.099234,-76.815480
+112286,College & Washington SB,42.098995,-76.815524
+112298,College & 14th NB,42.128756,-76.825686
+112299,College & 14th SB,42.128510,-76.825804
+312ConSq,Consumer Square,42.154004,-76.876273
+6679c8b0,Cornell Statler Hall,42.445875,-76.482560
+cvt,Cornell Vet Tower,42.447267,-76.466754
+3597ffccc,Corning Community College,42.117150,-77.072670
+0075b99f,Corning Transportation Center,42.142366,-77.051346
+e6h7,CVS Distribution Center,42.004780,-76.576047
+d545fa27,E Water Street Park & Ride,42.089698,-76.787545
+805e160d,East Hill Plaza,42.437620,-76.464630
+112270,Edward Flannery Apartments,42.081842,-76.805778
+elvp,Elderwood Healthcare,42.012986,-76.527131
+e3b78a41-961e,Elizabeth Square - Waverly Free Library,42.001785,-76.541351
+f20cf20c,Elmira Corning Regional Airport EB,42.164184,-76.897087
+f20cf20d,Elmira Corning Regional Airport WB,42.163514,-76.897706
+bca688ac,Elmira High School,42.071291,-76.799235
+8e2151aa,Elmira Psychiatric Center,42.091224,-76.795267
+acd9be19,Erin,42.185082,-76.672853
+112276,Grand Central & Division Street NB,42.107218,-76.808314
+112275,Grand Central & Division Street SB,42.106934,-76.808330
+364378,Grand Central & 14th St NB,42.130340,-76.818267
+364379,Grand Central & 14th St SB,42.129546,-76.818214
+0c054ace,Grand Central Plaza,42.157290,-76.825060
+74aa47dd,Hanover Square - Horseheads,42.167026,-76.820360
+hc,Hathorn Court,42.107989,-76.824758
+f5899f00,Hobby Lobby - Consumer Square,42.153200,-76.876155
+112284,Hudson & Walnut,42.081674,-76.813990
+qsnd,Ithaca - Tioga Street and Seneca Street,42.440562,-76.496100
+d575c6f7,Kohl's & Dick's - Southern Tier Crossings,42.157588,-76.859600
+112269,Lake & Washington NB,42.102147,-76.804370
+1122690,Lake & Washington SB,42.101357,-76.804447
+ijk6,Lowman Park & Ride,42.029802,-76.720566
+112250,Maple & Cedar,42.061416,-76.784409
+112251,Maple & Miller NB,42.078228,-76.789167
+112252,Maple & Miller SB,42.077790,-76.788949
+112268,Matthews & Sullivan,42.109560,-76.803400
+9c31960b,Michaels,42.155130,-76.880850
+f17ad6e4,Nichols - Dollar General,42.021682,-76.365806
+d80c7f17,Outback,42.161588,-76.866589
+220f9d58,Owego - County Office Bldg. Academy St.,42.101033,-76.266103
+60t3,Owego - Tioga County HHS (Route 38),42.141575,-76.263336
+r1uwpt,Park Terrace Apartments,42.051834,-76.833485
+112279,Pennsylvania & Cedar,42.060897,-76.811058
+d65f7,Pladis,42.149005,-76.916255
+112328,Post Office - Big Flat EB,42.141146,-76.935833
+112327,Post Office - Big Flats WB,42.141157,-76.934568
+f2d7d5e9,Robert Packer Hospital (main door),41.980677,-76.521331
+112282,South Walnut & Mt Zoar Street,42.077580,-76.812422
+112291,Southport Plaza,42.057099,-76.818269
+112254,Southtown Plaza,42.057550,-76.793950
+b20e875,Spencer,42.210164,-76.493104
+112258,St Joseph's Hospital,42.091244,-76.797595
+71de0966,Staples and Old Navy,42.154550,-76.883240
+01e86808,Sullivan Street (Chemung ARC),42.099950,-76.797309
+23426751,Target and Best Buy,42.153107,-76.872788
+f7ddddcd,Tates Park & Ride,42.189689,-76.787568
+112240,Tioga Downs,42.024559,-76.410817
+va00532eb,Tompkins County Library,42.438576,-76.498683
+v17226928,Tops and Sam's Club,42.152842,-76.881938
+o5is,Transit Center - PO Side,42.089930,-76.805760
+f3163b5c,Transit Center - Railroad Ave,42.089830,-76.805950
+c12dcb01,Van Etten,42.198847,-76.552883
+112287,Villa Serene,42.130097,-76.816136
+cb856e8b,Walmart,42.157347,-76.853948
+91aa1e38,Water & Curren Drive,42.079492,-76.855081
+112296,Water & Hoffman Street,42.083691,-76.821441
+ayc5,Weis,42.091830,-76.811360
+364384,Wellsburg - Dandy,42.001732,-76.728988

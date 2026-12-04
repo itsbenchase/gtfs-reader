@@ -56,7 +56,9 @@ midwest;oh-sorta;SORTA (Cincinnati);https://www.go-metro.com/uploads/GTFS/google
 midwest;mi-rapid;The Rapid (Grand Rapids);https://connect.ridetherapid.org/InfoPoint/gtfs-zip.ashx
 midatl;ny-beeline;Bee-Line (Westchester County);https://westchester-gmv.itoworld.com/production/ito_westchester_county_gtfs.zip
 midatl;va-bt;Blacksburg Transit (Blacksburg, VA);https://www.bt4uclassic.org/gtfs/google_transit.zip
+midatl;ny-ctran;C-TRAN (Elmira, NY);https://s3.amazonaws.com/datatools-511ny/public/Chemung_C_TRAN.zip
 midatl;cdta;CDTA (Albany, NY);https://www.cdta.org/schedules/google_transit.zip
+midatl;centro;Centro (Syracuse / Utica, NY);https://www.centro.org/CentroGTFS/CentroGTFS.zip
 midatl;de-dart;DART (Delaware);https://www.dartfirststate.com/RiderInfo/Routes/gtfs_data/dartfirststate_de_us.zip
 midatl;va-dash;DASH (Alexandria, VA);https://dashbus.com/google_transit.zip
 midatl;va-ffx;Fairfax Connector (Fairfax, VA);https://www.fairfaxcounty.gov/connector/sites/connector/files/assets/connector_gtfs.zip
