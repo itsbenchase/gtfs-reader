@@ -38,6 +38,7 @@ cal;ca-octa;OCTA (Orange County);https://www.octa.net/current/google_transit.zip
 cal;ca-slotransit;SLO Transit (San Luis Obispo);https://slocity.connexionz.net/rtt/public/resource/gtfs.zip
 cal;ca-slorta;SLORTA (San Luis Obispo);https://slo.connexionz.net/rtt/public/utility/gtfs.aspx
 midwest;ia-bettendorf;Bettendorf Transit (Bettendorf, IA);https://github.com/itsbenchase/feeds/raw/refs/heads/main/ia-bettendorf.zip
+midwest;in-bloomington;Bloomington Transit (Bloomington, IN);https://s3.amazonaws.com/etatransit.gtfs/bloomingtontransit.etaspot.net/gtfs.zip
 midwest;ia-davenport;CitiBus (Davenport, IA);https://github.com/itsbenchase/feeds/raw/refs/heads/main/ia-davenport.zip
 midwest;il-connect;Connect Transit (Bloomington / Normal, IL);https://github.com/itsbenchase/feeds/raw/refs/heads/main/il-connect.zip
 midwest;oh-cota;COTA (Columbus);http://www.cota.com/data/cota.gtfs.zip
@@ -63,6 +64,7 @@ midatl;centro;Centro (Syracuse / Utica, NY);https://www.centro.org/CentroGTFS/Ce
 midatl;de-dart;DART (Delaware);https://www.dartfirststate.com/RiderInfo/Routes/gtfs_data/dartfirststate_de_us.zip
 midatl;va-dash;DASH (Alexandria, VA);https://dashbus.com/google_transit.zip
 midatl;va-ffx;Fairfax Connector (Fairfax, VA);https://www.fairfaxcounty.gov/connector/sites/connector/files/assets/connector_gtfs.zip
+midatl;va-grtc;GRTC (Richmond, VA);https://www.ridegrtc.com/wp-content/uploads/2025/02/gtfs.zip
 midatl;va-hrt;HRT (Hampton Roads, VA);https://gtfs.gohrt.com/gtfs/google_transit.zip
 midatl;nyc;MTA (New York City);https://github.com/itsbenchase/feeds/raw/refs/heads/main/nyc-merged.zip
 midatl;nfta;NFTA (Buffalo, NY);https://metro.nfta.com/__googletransit/google_transit.zip
@@ -123,6 +125,7 @@ south;jta;JTA (Jacksonville);https://ride.jtafla.com/gtfs-archive/gtfs.zip
 south;lextran;Lextran (Lexington);https://mystop.lextran.com/InfoPoint/gtfs-zip.ashx
 south;marta;MARTA (Atlanta);https://itsmarta.com/google_transit_feed/google_transit.zip
 south;miami-dade;Miami-Dade Transit (Miami);https://www.miamidade.gov/transit/googletransit/current/google_transit.zip
+gta;on-brampton;Brampton Transit (Brampton);https://www.arcgis.com/sharing/rest/content/items/a355aabd5a8c490186bdce559c9c75fb/data
 gta;on-burlington;Burlington Transit (Burlington);https://opendata.burlington.ca/gtfs-rt/GTFS_Data.zip
 gta;on-drt;Durham Region Transit (Durham Region);https://maps.durham.ca/OpenDataGTFS/GTFS_Durham_TXT.zip
 gta;on-hsr;Hamilton Street Railway (Hamilton);https://opendata.hamilton.ca/GTFS-Static/google_transit.zip

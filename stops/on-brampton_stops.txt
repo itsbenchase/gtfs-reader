@@ -1,0 +1,2882 @@
+00000020,Kennedy Rd S n/of First Gulf Blvd,  43.673257, -79.718469
+00000030,Kennedy Rd s/of Steeles Ave,  43.675159, -79.721710
+00000060,Rutherford Rd s/of Bramsteele Rd,  43.681968, -79.718981
+00000070,Rutherford Rd S n/of Bramsteele Rd,  43.683807, -79.721458
+00000080,Rutherford Rd S at Glidden Rd,  43.686334, -79.725066
+00000090,Rutherford Rd S at Selby Rd,  43.689013, -79.728960
+00000100,Rutherford Rd S opp Stafford Rd,  43.690237, -79.730618
+00000110,Rutherford Rd S at Clarence St,  43.691459, -79.731882
+00000120,Orenda Rd e/of Rutherford Rd S,  43.695114, -79.732760
+00000130,Orenda Rd btwn Rutherford Rd S & Heart Lake Rd,  43.695702, -79.729801
+00000140,Orenda Rd opp Heart Lake Rd,  43.696757, -79.727831
+00000150,Orenda Rd opp Tilbury Crt,  43.697323, -79.725029
+00000160,Orenda Rd at 237 Orenda Rd,  43.697068, -79.722670
+00000170,Orenda Rd at Titan Rd,  43.698080, -79.720259
+00000180,N West Dr at Orenda Rd,  43.699876, -79.718366
+00000190,West Dr s/of Clark Blvd ( 55 West Dr ),  43.702724, -79.723127
+00000200,Clark Blvd e/of West Dr,  43.704702, -79.726936
+00000210,Clark Blvd at 185 Clark Blvd,  43.706436, -79.725026
+00000220,Clark Blvd at Terese Rd,  43.709230, -79.724078
+00000222,Queen St E btwn Torbram Rd & Gateway Blvd,  43.736170, -79.704012
+00000230,Clark Blvd at Braemar Dr,  43.711451, -79.721512
+00000235,Clark Blvd at Briar Path,  43.713219, -79.720048
+00000270,Clark Blvd at Lisa St,  43.709748, -79.724024
+00000280,Clark Blvd opp 185 Clark Blvd,  43.705847, -79.726028
+00000290,Clark Blvd at West Dr,  43.704774, -79.727214
+00000300,West Dr s/of Clark Blvd,  43.703897, -79.726877
+00000308,West Dr at 60 West Dr,  43.703243, -79.724485
+00000310,S West Dr n/of Orenda Rd,  43.701521, -79.721492
+00000320,West Dr s/of Orenda Rd,  43.699126, -79.717846
+00000330,Glidden Rd w/of West Dr,  43.694830, -79.713756
+00000340,Glidden Rd at Blair Dr,  43.693625, -79.715444
+00000350,Glidden Rd at Heart Lake Rd,  43.691648, -79.718268
+00000360,Glidden Rd w/of Heart Lake Rd,  43.689773, -79.720893
+00000365,Hale Rd s/of Glidden Rd,  43.687312, -79.722975
+00000370,Glidden Rd at Hale Rd,  43.688501, -79.722687
+00000371,Hale Rd btwn Glidden Rd & Bramsteele Ave,  43.686027, -79.721239
+00000372,Hale Rd n/of Bramsteele Ave,  43.684192, -79.718177
+00000373,Bramsteele Ave e/of Rutherford Rd,  43.683237, -79.718494
+00000410,Rutherford Rd S at Steeles Ave E,  43.680933, -79.717993
+00000420,First Gulf Blvd n/of Biscayne Cres (N),  43.679438, -79.715877
+00000430,First Gulf Blvd at Biscayne Cres S,  43.677124, -79.713402
+00000440,First Gulf Blvd btwn Biscayne Cres (S) and Kennedy,  43.674483, -79.715878
+00000461,Heritage - Zum Steeles Station Stop EB,  43.617924, -79.785976
+00000466,Heritage - Zum Steeles Station Stop WB,  43.617184, -79.787371
+00000468,Winston Churchill - Zum Steeles Station Stop WB,  43.606798, -79.796938
+00000469,Winston Churchill - Zum Steeles Station Stop EB,  43.608098, -79.796937
+00000470,Mississauga Road - Zum Steeles Station Stop EB,  43.627820, -79.775184
+00000475,Argentia - Zum Steeles Stop WB,  43.596036, -79.785961
+00000477,Argentia - Zum Steeles Stop EB,  43.595031, -79.786301
+00000510,Steeles Ave W at Churchville Rd,  43.639747, -79.762015
+00000520,Steeles Ave W at Clementine Dr,  43.643685, -79.757659
+00000530,Steeles Ave W btwn Mavis Rd & Windmill Blvd,  43.649578, -79.751152
+00000535,Steeles Ave btwn Clementine Dr and Mavis Rd,  43.645282, -79.755836
+00000540,Mavis - Zum Steeles Station Stop EB,  43.647339, -79.753535
+00000550,Steeles Ave W at Windmill Blvd,  43.653268, -79.747021
+00000560,E Steeles Ave at McLaughlin Rd,  43.656006, -79.743870
+00000610,Steeles Ave E btwn Hurontario St & Hartford Tr,  43.670455, -79.728063
+00000620,Steeles Ave E at Hartford Trail,  43.673000, -79.725318
+00000670,Steeles Ave E btwn Tomken Rd & Dixie Rd,  43.692357, -79.704090
+00000680,Steeles Ave w/of Dixie Rd,  43.694267, -79.701943
+00000700,Steeles Ave e/of Advance Blvd,  43.698744, -79.696521
+00000730,Steeles Ave E at Melanie Dr (W),  43.710072, -79.684310
+00000740,Steeles Ave E at Melanie Dr (E),  43.712018, -79.682116
+00000760,Steeles Ave opp Pearson Convention Centre,  43.721796, -79.671021
+00000780,Steeles Ave E opp Parkhurst Sq,  43.726459, -79.665664
+00000790,Steeles Ave E at 3389 Steeles Ave E,  43.730908, -79.660502
+00000800,Steeles Ave E at Goreway Dr,  43.732727, -79.658420
+00000810,Goreway Dr s/of Steeles Ave E,  43.732258, -79.657241
+00000820,Goreway Dr at Kenview Blvd,  43.730598, -79.654914
+00000830,Kenview Blvd e/of Goreway Dr,  43.730828, -79.653569
+00000840,Kenview Blvd at 5 Kenview Blvd,  43.732225, -79.652079
+00000850,Kenview Blvd at 11 Kenview Blvd,  43.734576, -79.651319
+00000900,Kenview Blvd e/of Castleview Dr (19 Kenview Blvd),  43.736900, -79.650600
+00000910,Kenview Blvd at Parkshore Dr,  43.738431, -79.645311
+00000920,Finch Ave n/of Kenview Blvd,  43.740512, -79.644078
+00000930,Finch Ave s/of Steeles Ave,  43.742650, -79.646979
+00000940,E Albion Rd s/of Steeles Ave,  43.749300, -79.638861
+00000941,Steeles Ave w/of Hwy 50,  43.749510, -79.639531
+00000942,Steeles Ave w/of Alcide St,  43.751105, -79.634970
+00000943,Steeles Ave w/of Signal Hill Ave,  43.752864, -79.625318
+00000944,Signal Hill Ave n/of Steinway Blvd,  43.750762, -79.624097
+00000945,Steinway Blvd n/of Albion Rd,  43.748725, -79.628429
+00000946,Steinway Blvd w/of Signal Hill Ave,  43.750248, -79.625537
+00000950,Albion Rd w/of Claireport Cres (W),  43.747400, -79.635698
+00000960,Albion Rd w/of Claireport Cres (E),  43.747577, -79.632698
+00000970,Albion Rd at Steinway Blvd,  43.748005, -79.629141
+00000980,Humberline Dr n/of Claireville Dr (N),  43.746027, -79.622141
+00001090,Longo Circle - Zum Steeles Stop,  43.733379, -79.633303
+00001100,Finch Ave n/of Longo Circle,  43.735845, -79.637104
+00001110,Kenview Blvd w/of Finch Ave,  43.739552, -79.644298
+00001115,Kenview Blvd w/of Parkshore Dr,  43.738496, -79.645548
+00001120,Kenview Blvd at 26 Kenview Blvd,  43.738123, -79.648884
+00001130,Kenview Blvd at 14 Kenview Blvd,  43.735587, -79.651223
+00001140,Kenview Blvd at Paget Rd,  43.734285, -79.651626
+00001170,Goreway Dr at Steeles Ave E,  43.732859, -79.657418
+00001180,Steeles Ave E at Parkhurst Sq,  43.727176, -79.665411
+00001230,Steeles Ave E w/of Melanie Dr (E),  43.711750, -79.682953
+00001235,Steeles Ave E w/of Melanie Dr (W),  43.710007, -79.684932
+00001237,W Steeles Ave at 1810 Steeles Ave,  43.707936, -79.687286
+00001260,Steeles Ave w/of Advance Blvd,  43.698202, -79.697824
+00001280,Steeles Ave E btwn Dixie Rd & West Dr,  43.692759, -79.704133
+00001315,Steeles Ave E e/of Resolution Dr,  43.678405, -79.719987
+00001320,Steeles Ave e/of Kennedy Rd,  43.676125, -79.722478
+00001340,Steeles Ave E at Orchard Dr,  43.673526, -79.725254
+00001345,Fletchers Creek Blvd at Gold Hill Rd,  43.689387, -79.801253
+00001350,Steeles Ave E at 152 Steeles Ave,  43.670919, -79.728094
+00001430,Steeles Ave W at Tait Blvd,  43.653912, -79.746827
+00001440,Steeles Ave W at Beaconsfield walkway,  43.649108, -79.752183
+00001450,Steeles Ave W at Chinguacousy Rd,  43.647359, -79.754150
+00001460,Steeles Ave W w/of James Potter Dr,  43.643963, -79.757787
+00001465,Steeles Ave W at Polonia Ave,  43.642083, -79.759987
+00001470,Steeles Ave at Churchville Rd,  43.640358, -79.761767
+00001490,Steeles Ave W e/of Financial Dr,  43.633746, -79.769172
+00001500,Financial - Zum Steeles Station Stop WB,  43.631767, -79.771344
+00001508,Mississauga Road - Zum Steeles Station Stop WB,  43.626831, -79.776880
+00001510,Mississauga Rd s/of Steeles Ave,  43.626788, -79.775535
+00001520,Mississauga Rd n/of Edgeware Rd,  43.623434, -79.771047
+00001530,Hereford St w/of Mississauga Rd,  43.620547, -79.768579
+00001540,Hereford St s/of Ironbridge Rd,  43.618516, -79.767462
+00001550,Hereford St w/of President's Choice Cir (Loblaws),  43.617118, -79.768241
+00001560,Hereford St btwn President's Choice Cir & Edgeware,  43.615558, -79.771769
+00001640,Kensington Rd e/of Central Park Dr,  43.720217, -79.719842
+00001650,Kensington Rd at Kingscross Rd,  43.721160, -79.718790
+00001660,Kensington Rd opp Bramalea Medical Centre,  43.722037, -79.717277
+00001670,Kensington Rd at Bramalea Rd,  43.722824, -79.715934
+00001680,Bramalea Rd at Knightsbridge Rd - Rte 12 ONLY,  43.721791, -79.714060
+00001720,Finchgate Blvd at Feston Place,  43.726267, -79.709158
+00001730,Finchgate Blvd at Queen St E,  43.727544, -79.712249
+00001740,Glenvale Blvd s/of Gatwick Lane,  43.729168, -79.714538
+00001750,Glenvale Blvd n/of Greenmount Rd,  43.730592, -79.715682
+00001760,Glenvale Blvd at Geraldine Crt,  43.732950, -79.716623
+00001770,Central Park Dr btwn Glenvale Blvd and Graham Crt,  43.733973, -79.718300
+00001780,Grenoble Blvd at Central Park Dr,  43.733251, -79.720908
+00001790,Grenoble Blvd at Glencastle Square,  43.734688, -79.721558
+00001800,Grenoble Blvd at Gladstone Square,  43.736173, -79.721539
+00001810,Grenoble Blvd at Greenbriar Rd,  43.737422, -79.722803
+00001815,Grenoble Blvd at Williams Pky E,  43.738502, -79.724933
+00001840,N Jordan Blvd at Joshua Crt,  43.742081, -79.728894
+00001850,Jordan Blvd at Jameson Cres,  43.743762, -79.730125
+00001860,Jordan Blvd s/of North Park Dr,  43.744451, -79.731592
+00001870,North Park Dr at Jayfield Rd,  43.746387, -79.729903
+00001880,North Park Dr opp Panda Lane,  43.748289, -79.727588
+00001890,Torbram Rd at Blue Diamond Dr,  43.751976, -79.730465
+00001910,Torbram Rd n/of Bovaird Dr E,  43.755108, -79.734617
+00001920,Torbram Rd s/of Peter Robertson Blvd,  43.756344, -79.736365
+00001930,Torbram Rd n/of Peter Robertson Blvd,  43.758859, -79.739807
+00001935,Torbram Rd btwn Peter Robertson Blvd & Steeplebush,  43.760476, -79.741966
+00001940,Torbram Rd at Eagleridge Rd,  43.761420, -79.743165
+00001945,Torbram Rd btwn Eagleridge Dr & Sandalwood Pky E,  43.763159, -79.745545
+00002070,S Mountainash Rd at Mountainberry Rd,  43.764283, -79.734604
+00002110,Bovaird Dr E w/of Mountainash Rd,  43.757695, -79.730659
+00002120,S Torbram Rd at Bovaird Dr,  43.754990, -79.734972
+00002125,Torbram Rd s/of Bovaird Dr E,  43.753672, -79.733189
+00002130,Torbram Rd at Prospect Gate,  43.752113, -79.731090
+00002140,Torbram Rd at North Park Dr,  43.749453, -79.727497
+00002150,North Park Dr at Panda Lane,  43.748349, -79.727831
+00002160,North Park Dr at Provincial Place,  43.746818, -79.729722
+00002165,North Park Dr btwn Provincial Pl & Jamieson Cres,  43.745504, -79.731306
+00002170,Jordan Blvd at North Park Dr,  43.744323, -79.731737
+00002180,Jordan Blvd at Joyce Gate,  43.742980, -79.729590
+00002190,Jordan Blvd at Jefferson Rd,  43.740184, -79.727563
+00002210,Grenoble Blvd at Glenforest Rd,  43.737453, -79.723225
+00002220,Grenoble Blvd at Grasspoint Square,  43.735689, -79.721710
+00002230,Grenoble Blvd n/of Central park Dr,  43.733640, -79.721452
+00002240,Central Park Dr e/of Greenarrow Crt,  43.733560, -79.718835
+00002250,Glenvale Blvd s/of Geraldine Crt,  43.732319, -79.716713
+00002260,Glenvale Blvd at Goldcrest Rd,  43.730373, -79.715764
+00002270,Glenvale Blvd at Gatwick Rd,  43.729264, -79.714876
+00002280,Finchgate Blvd s/of Queen St E,  43.727643, -79.712759
+00002290,Finchgate Blvd n/of Clark Blvd,  43.726047, -79.708940
+00002350,Kensington Rd w/of Bramalea Rd,  43.722391, -79.716940
+00002360,Kensington Rd at Kings Cross Rd,  43.721741, -79.718392
+00002370,Kensington Rd at Central Park Dr,  43.720630, -79.719729
+00002390,Central Park Dr at Knightsbridge Rd,  43.718001, -79.717910
+00002410,Knightsbridge Rd w/of Central Park Drive,  43.717559, -79.717953
+00002430,Bramalea Rd n/of Steeles Ave E,  43.705553, -79.691834
+00002450,Bramalea Rd at East Dr,  43.706748, -79.693537
+00002460,Bramalea Rd n/of East Dr,  43.707983, -79.695182
+00002470,Avondale Blvd at Autumn Blvd,  43.708570, -79.697173
+00002475,W Avondale Blvd at Avondale Plaza,  43.707183, -79.698752
+00002490,Avondale Blvd at Aloma Cres (E),  43.706378, -79.700401
+00002500,Avondale Blvd w/of Aloma Cres (W),  43.704543, -79.701700
+00002510,Avondale Blvd w/of Athlone Ave (S),  43.704276, -79.703224
+00002540,Dixie Rd s/of Clark Blvd,  43.710095, -79.722081
+00002550,Dixie Rd at Terese Rd,  43.708166, -79.719470
+00002560,Balmoral Dr e/of Dixie Rd,  43.706570, -79.715128
+00002570,Balmoral Dr at Braemar Dr,  43.707841, -79.714173
+00002580,Balmoral Dr opp Brookland Dr,  43.709092, -79.712638
+00002590,Avondale Blvd s/of Balmoral Dr,  43.709881, -79.710584
+00002600,Avondale Blvd at Brentwood Dr,  43.707065, -79.709094
+00002610,Avondale Blvd at Birchbank Rd,  43.704562, -79.706009
+00002620,Avondale Blvd at 135 Avondale Blvd,  43.704011, -79.703916
+00002630,Avondale Blvd opp Aloma Cres (W),  43.704967, -79.701073
+00002640,Avondale Blvd at Victoria Park Arena,  43.706604, -79.699660
+00002650,Avondale Blvd btwn Birchbank Rd & Athlone Ave,  43.704712, -79.705973
+00002660,Avondale Blvd at Addington Cres,  43.706530, -79.708219
+00002670,Avondale Blvd at Balmoral Dr,  43.710161, -79.710717
+00002680,Balmoral Dr at Brookland Dr,  43.709477, -79.712381
+00002690,Balmoral Dr e/of Braemar Dr,  43.708383, -79.713925
+00002700,Balmoral Dr at Dixie Rd,  43.706145, -79.715847
+00002710,Dixie Rd opp Terese Rd,  43.708141, -79.718870
+00002720,Dixie Rd at Clark Blvd,  43.710581, -79.722202
+00002735,Gore Meadows CC - Route 50/50A SB Stop,  43.793680, -79.695590
+00002740,Avondale Blvd at Bramalea Rd,  43.708691, -79.696745
+00002750,Bramalea Rd s/of East Dr,  43.707138, -79.694391
+00002760,Bramalea Rd at Orenda Rd,  43.706051, -79.692944
+00002816,Westwood Mall Terminal Route 14 Stop,  43.721469, -79.640330
+00002817,Westwood Mall Terminal Route 30 Stop,  43.721320, -79.640491
+00002820,Goreway Dr s/of Morning Star Dr,  43.720024, -79.640691
+00002830,S Goreway Dr at Jolliffe Ave,  43.719089, -79.639347
+00002840,S Goreway Dr at Etude Dr,  43.717121, -79.636623
+00002850,Goreway Dr n/of Dorcas St,  43.715072, -79.633902
+00002855,S Goreway Dr n/of Derry Rd,  43.713678, -79.632084
+00002870,Derry Rd at Legion Rd,  43.709716, -79.636270
+00002880,Derry Rd e/of Hull St (opp Malton GO Station),  43.706855, -79.639487
+00002890,Derry Rd w/of Airport Rd,  43.703163, -79.643269
+00002900,Derry Rd e/of Harrow St,  43.701460, -79.645442
+00002910,W Derry Rd at Cattrick St,  43.699833, -79.647307
+00002920,N Torbram Rd n/of Derry Rd,  43.694806, -79.653062
+00002925,Derry Rd w/of Torbram Rd,  43.693863, -79.653725
+00002930,Torbram Rd n/of Lucknow Dr,  43.696298, -79.655126
+00002940,Torbram Rd n/of Anson Dr,  43.698146, -79.657592
+00002950,N Torbram Rd at Drew Rd,  43.699272, -79.659168
+00002960,Torbram Rd at Kimbel St,  43.701779, -79.662549
+00002980,N Torbram Rd at Rena Rd,  43.705765, -79.667950
+00002995,Torbram Rd at 7795 Torbram (Peel Waste Facility),  43.709727, -79.673247
+00003010,Torbram Rd n/of Steeles Ave E,  43.714993, -79.680245
+00003020,Torbram Rd at Walker Dr,  43.716940, -79.683297
+00003030,Torbram Rd n/of Bramhurst Ave,  43.720205, -79.687800
+00003040,Torbram Rd opp 8458 Torbram Rd,  43.722591, -79.691030
+00003050,Torbram Rd at 8555 Torbram Rd,  43.725125, -79.694382
+00003055,Torbram Rd s/of Clark Blvd,  43.727244, -79.697243
+00003070,Torbram Rd at 8705 Torbram Rd,  43.729824, -79.700778
+00003075,Torbram Rd at 8875 Torbram Rd,  43.731071, -79.702472
+00003080,N Torbram Rd at Queen St,  43.733682, -79.705922
+00003100,Torbram Rd at Corporation Dr,  43.738309, -79.712208
+00003110,Torbram Rd opp Gatewood Dr,  43.742195, -79.717404
+00003120,Torbram Rd s/of Williams Pky,  43.743779, -79.719436
+00003130,Torbram Rd opp Jardine St,  43.746993, -79.723785
+00003140,Torbram Rd n/of North Park Dr,  43.749464, -79.727116
+00003355,Torbram Rd btwn Sandalwood Pky E and Steeplebush,  43.763298, -79.746204
+00003360,Torbram Rd at Steeplebush Ave,  43.761682, -79.744018
+00003370,Torbram Rd btwn Steeplebush Ave & Peter Robertson,  43.758676, -79.739913
+00003380,Torbram Rd at Peter Robertson Blvd,  43.757071, -79.737752
+00003430,Torbram Rd at Jardine St,  43.746902, -79.724070
+00003440,Torbram Rd at Williams Pky,  43.744332, -79.720627
+00003450,Torbram Rd at Gatewood Dr,  43.742173, -79.717765
+00003460,Torbram Rd at Central Park Dr,  43.738788, -79.713256
+00003470,Torbram Rd n/of Grenadier Rd,  43.736407, -79.710100
+00003475,Torbram Rd s/of Grenadier Rd,  43.736167, -79.709342
+00003480,Torbram Rd s/of Queen St E,  43.733533, -79.706197
+00003500,Torbram Rd opp 8875 Torbram Rd,  43.731353, -79.703207
+00003510,Torbram Rd opp 8705 Torbram Rd,  43.729547, -79.700736
+00003520,Torbram Rd n/of Clark Blvd,  43.727539, -79.698067
+00003530,Torbram Rd at 8500 Torbram Rd,  43.724678, -79.694166
+00003540,Torbram Rd at 8460 Torbram Rd,  43.722111, -79.690732
+00003550,Torbram Rd s/of Balmoral Dr,  43.719366, -79.687039
+00003560,Torbram Rd at East Dr,  43.717184, -79.684099
+00003570,Torbram Rd n/of Steeles Ave,  43.714762, -79.680551
+00003580,Torbram Rd s/of Steeles Ave E,  43.713558, -79.678840
+00003590,7795 Torbram Rd at Waste Management,  43.710209, -79.674344
+00003600,S Torbram Rd at Rena Rd,  43.705471, -79.667990
+00003620,S Torbram Rd n/of Kimbel St,  43.701796, -79.663119
+00003630,S Torbram Rd at Drew Rd,  43.699268, -79.659577
+00003640,Torbram Rd at Anson Dr,  43.697658, -79.657454
+00003660,S Torbram Rd n/of Derry Rd,  43.695105, -79.654066
+00003670,Derry Rd at Cattrick St,  43.699374, -79.647239
+00003680,Derry Rd at Airport Rd,  43.702607, -79.643456
+00003690,Derry Rd e/of Hull St (Malton GO Station),  43.706449, -79.639447
+00003700,Derry Rd at Professional Court,  43.709427, -79.636239
+00003710,N Goreway Dr n/of Derry Rd,  43.714232, -79.632195
+00003720,Goreway Dr at Dorcas St,  43.715148, -79.633503
+00003730,N Goreway Dr at Etude Dr,  43.717124, -79.636164
+00003740,N Goreway Dr at Jolliffe Ave,  43.719148, -79.638998
+00003810,Bramalea Rd n/of Dearbourne Blvd,  43.709281, -79.696904
+00003820,Bramalea Rd opp Alexandria Gate,  43.711182, -79.699470
+00003830,Bramalea Rd opp Algonquin Blvd,  43.713566, -79.702660
+00003840,N Bramalea Rd at Blamoral Dr,  43.715354, -79.705022
+00003850,Bramalea Rd at Clark Blvd,  43.719647, -79.710780
+00003864,Knightsbridge Rd w/of Bramalea Rd,  43.721200, -79.714346
+00003865,Knightsbridge Rd btwn Kings Cross & Central Pk Dr,  43.718865, -79.716507
+00003900,Knightsbridge Rd btwn Central Park & Kings Cross,  43.719187, -79.715893
+00003910,Knightsbridge Rd at Bramalea Rd,  43.721034, -79.714231
+00003930,N Bramalea Rd at Queen St,  43.724066, -79.716638
+00003940,Bramalea Rd n/of Queen St E,  43.725028, -79.717974
+00003950,Bramalea Rd at Goodwood Rd,  43.727458, -79.721258
+00003960,Bramalea Rd n/of Central Park Dr,  43.730205, -79.724881
+00003970,Bramalea Rd s/of Williams Pky E (Salvation Army),  43.733048, -79.728745
+00003980,N Bramalea Rd at Williams Pky,  43.733866, -79.729773
+00003990,Bramalea Rd n/of Jackson Rd,  43.736151, -79.732827
+00004000,Bramalea Rd at North Park Dr,  43.738865, -79.736510
+00004030,Bramalea Rd s/of Bovaird Dr,  43.743578, -79.742885
+00004040,Bramalea Rd n/of Bovaird Dr E,  43.745298, -79.745102
+00004050,Bramalea Rd n/of Peter Robertson Blvd,  43.746837, -79.747268
+00004060,Bramalea Rd btwn Peter Robertson Blvd & Larkspur R,  43.748102, -79.749014
+00004070,Bramalea Rd at Larkspur Rd,  43.750281, -79.751939
+00004080,Bramalea Rd n/of Larkspur Rd,  43.752130, -79.754465
+00004090,Bramalea Rd s/of Sandalwood Pky,  43.753941, -79.756902
+00004095,Bramalea Rd at Heslop Cir,  43.762877, -79.768879
+00004100,Bramalea Rd s/of Countryside Dr,  43.764026, -79.770447
+00004105,Countryside Dr w/of Bramalea Rd,  43.763905, -79.771482
+00004106,Countryside Dr opp Everingham Cir,  43.762280, -79.773273
+00004107,Countryside Dr e/of Fairservice Dr,  43.760960, -79.774705
+00004108,Countryside Dr w/of Fernforest Dr,  43.758222, -79.777318
+00004140,Fernforest Dr at Kalahari Rd,  43.751322, -79.765450
+00004180,Bramalea Rd s/of Sandalwood Pky E,  43.752400, -79.755202
+00004190,Bramalea Rd at Black Forest Dr,  43.750786, -79.753073
+00004200,Bramalea Rd btwn Black Forest Dr & Peter Robertson,  43.748561, -79.750017
+00004220,Bramalea Rd at Bovaird Dr,  43.744668, -79.744858
+00004225,Bramalea Rd at Peter Robertson Blvd,  43.746661, -79.747507
+00004240,Bramalea Rd at Marlbourough St,  43.741214, -79.740062
+00004250,Bramalea Rd s/of North Park Dr,  43.738498, -79.736480
+00004260,Bramalea Rd at Markham St,  43.735834, -79.732837
+00004270,Bramalea Rd s/of Williams Pky E,  43.733607, -79.729878
+00004275,Bramalea Rd btwn Williams Pkwy E & Central Park Dr,  43.731467, -79.726999
+00004280,Bramalea Rd at Central Park Dr,  43.729933, -79.724956
+00004290,Bramalea Rd n/of Goodwood Rd ( Chinguacousy Park ),  43.727603, -79.721794
+00004400,Bramalea Rd s/of Clark Blvd,  43.719374, -79.710810
+00004410,S Bramalea Rd at Balmoral Dr,  43.715520, -79.705658
+00004420,Bramalea Rd at Algonquin Blvd,  43.713437, -79.702829
+00004430,Bramalea Rd at Alexandria Gate,  43.711196, -79.699823
+00004440,Bramalea Rd at Avondale Blvd,  43.708981, -79.696880
+00004580,Tomken Rd s/of Steeles Ave E,  43.689694, -79.705816
+00004630,Westcreek Blvd e/of Hedgedale Rd,  43.685128, -79.701504
+00004720,Bramalea Rd s/of Dewside Dr,  43.757150, -79.761122
+00004780,Dearbourne Blvd opp Dorset Dr (e/of Bramalea Rd),  43.709906, -79.695064
+00004790,Dearbourne Blvd opp Delmere Rd,  43.712703, -79.692052
+00004800,Dearbourne Blvd at Deerfield Cres (S),  43.714044, -79.691547
+00004810,Dearbourne Blvd opp Dorchester Dr,  43.715462, -79.691781
+00004820,Dearbourne Blvd opp Devonshire Dr,  43.717327, -79.692194
+00004830,Balmoral Dr w/of Dearbourne Blvd,  43.719367, -79.693169
+00004840,Balmoral Dr at Drake Blvd,  43.720167, -79.694654
+00004850,Eastbourne Dr n/of Balmoral Dr,  43.722029, -79.697316
+00004860,Eastbourne Dr s/of Enderby Cres,  43.723358, -79.698198
+00004870,Eastbourne Dr opp Evesham Cres (s/of Clark Blvd),  43.725197, -79.699549
+00005080,Eastbourne Dr at Evesham Cres (E),  43.725129, -79.699753
+00005090,Eastbourne Dr s/of Evesham Cres (Recreation Cen),  43.723312, -79.698407
+00005100,Eastbourne Dr at Balmoral Dr,  43.722138, -79.697588
+00005110,Balmoral Dr at Deloraine Dr,  43.720296, -79.695276
+00005120,Balmoral Dr at Dearbourne Blvd,  43.719310, -79.693463
+00005130,Dearbourne Blvd at Devonshire Dr,  43.717061, -79.692352
+00005140,Dearbourne Blvd s/of Dorchester Dr,  43.715192, -79.691924
+00005160,Dearbourne Blvd at Delmere Rd,  43.713055, -79.692084
+00005170,Dearbourne Blvd at Dorset Dr (e/of Bramalea Rd),  43.710057, -79.695180
+00005260,Hanover Rd w/of Hartnell Sq,  43.720785, -79.724984
+00005270,Hanover Rd opp Helena Crt,  43.718012, -79.728077
+00005280,Hanover Rd opp Hasting Square,  43.718797, -79.729596
+00005290,Hanover Rd s/of Howden Blvd,  43.720169, -79.731421
+00005300,Howden Blvd e/of Dixie Rd,  43.719017, -79.734576
+00005310,Howden Blvd opp Heath Dr,  43.718355, -79.737691
+00005320,Howden Blvd at Vodden Rd E,  43.717123, -79.741461
+00005330,Howden Blvd at Ladin Dr,  43.718192, -79.744029
+00005340,Howden Blvd at Leander St,  43.719364, -79.745495
+00005350,North Park Dr n/of Williams Pwky E,  43.720926, -79.747431
+00005360,North Park Dr s/of Northampton St,  43.722381, -79.749987
+00005370,North Park Dr at Neptune Crt,  43.723854, -79.753438
+00005380,Nasmith St n/of North Park Dr,  43.727035, -79.754445
+00005390,Nasmith St at Nevada Crt,  43.728267, -79.757010
+00005400,Nasmith St at Newport St,  43.729026, -79.758026
+00005450,Great Lakes Dr n/of Bovaird Dr,  43.730522, -79.760470
+00005460,Nasmith St n/of Niagara Pl,  43.728189, -79.757155
+00005470,North Park Dr w/of Nasmith St,  43.726531, -79.754199
+00005480,North Park Dr at Nuffield St,  43.724049, -79.753899
+00005490,North Park Dr opp Northampton St,  43.722440, -79.750671
+00005500,North Park Dr n/of Williams Pky E,  43.720961, -79.747932
+00005510,Howden Blvd s/of Williams Pky E,  43.719672, -79.746222
+00005520,Howden Blvd at La France Rd,  43.718331, -79.744514
+00005530,Howden Blvd at Vodden St,  43.716918, -79.741928
+00005540,Howden Blvd at Heath Dr,  43.718132, -79.738324
+00005550,Howden Blvd at Dixie Rd,  43.718931, -79.734266
+00005560,Howden Blvd at Hanover Rd,  43.720196, -79.732468
+00005570,Hanover Rd at Homeland Crt,  43.719229, -79.730474
+00005580,Hanover Rd at Helena Crt,  43.717884, -79.728367
+00005590,Hanover Rd opp Huntingwood Cres,  43.720251, -79.725191
+00005660,Dixie Rd n/of Meyerside Dr,  43.660568, -79.654920
+00005670,Meyerside Dr at Ordan Dr,  43.658869, -79.655900
+00005680,Meyerside Dr at Vipond Dr,  43.656599, -79.658466
+00005690,Meyerside Dr at Shawson Dr,  43.654113, -79.661103
+00005700,Meyerside Dr at Tomken Rd,  43.650843, -79.664846
+00005710,Tomken Rd at Tristar Dr,  43.652801, -79.667518
+00005720,Tomken Rd at Courtneypark Dr,  43.654678, -79.670205
+00005725,Courtneypark Dr btwn Tomken Rd and Shawson Dr,  43.656385, -79.666757
+00005735,Courtneypark Dr e/of Shawson Dr,  43.657659, -79.664844
+00005740,Courtneypark Dr at Vipond Dr,  43.659087, -79.662952
+00005750,Courtneypark Dr at Ordan Dr,  43.661646, -79.660043
+00005900,N Dixie Rd n/of Courtneypark Dr,  43.664093, -79.659120
+00005910,Dixie Rd opp Mid-Way Blvd,  43.668228, -79.664709
+00005920,N Dixie Rd at Director Gate,  43.672189, -79.669980
+00005930,Dixie Rd S/of Carlcrest Rd,  43.674084, -79.672621
+00005940,N Dixie Rd n/of Derry Rd,  43.675948, -79.675033
+00005943,Dixie Rd opp Sikh Temple,  43.677835, -79.677807
+00005950,Dixie Rd s/of Drew Rd,  43.680976, -79.681805
+00005955,Dixie Rd at Emancipation Park,  43.684760, -79.686921
+00005960,Dixie Rd s/of Advance Blvd,  43.690620, -79.694769
+00005970,Dixie Rd at Steeles Ave E,  43.694897, -79.700538
+00005980,Dixie Rd n/of Steeles Ave,  43.695848, -79.701941
+00005990,Dixie Rd btwn Steeles Ave E and Orenda Rd,  43.697537, -79.704688
+00006000,Dixie Rd n/of Orenda Rd,  43.700219, -79.708195
+00006010,Dixie Rd at Birchbank Rd,  43.701597, -79.710161
+00006020,Dixie Rd s/of Balmoral Dr,  43.705785, -79.715749
+00006080,Dixie Rd at Lisa St (BCC Mall Entrance),  43.713086, -79.725493
+00006090,Dixie Rd n/of Queen St E,  43.715878, -79.729175
+00006100,Dixie Rd opp Hazelwood Dr,  43.718152, -79.732273
+00006110,Dixie Rd n/of Howden Blvd,  43.719699, -79.734292
+00006120,Dixie Rd at Crescent Hill Dr,  43.721092, -79.736149
+00006130,Dixie Rd opp Lascelles Blvd,  43.723715, -79.739694
+00006140,Dixie Rd n/of Williams Pky E,  43.725714, -79.742366
+00006150,Dixie Rd at Mansion St,  43.727037, -79.744147
+00006160,Dixie Rd at North Park Dr,  43.729792, -79.747799
+00006170,Dixie Rd n/of Moregate Cres,  43.732734, -79.751850
+00006175,Dixie Rd btwn North Park and Moregate Cres,  43.731405, -79.750022
+00006180,Dixie Rd n/of Bovaird Dr E,  43.735395, -79.755274
+00006185,Dixe Rd btwn Bovaird Dr and Peter Robertson Blvd,  43.736946, -79.757526
+00006190,Dixie Rd at Peter Robertson Blvd,  43.738669, -79.759817
+00006200,Dixie Rd n/of Peter Robertson Blvd,  43.739880, -79.761480
+00006210,Dixie Rd btwn Peter Robertson Blvd and Springtown,  43.741206, -79.763258
+00006220,Dixie Rd at Springtown Trail,  43.742800, -79.765389
+00006230,Dixie Rd at Sandalwood Pky E,  43.745045, -79.768412
+00006235,Dixie Rd n/of Sandalwood Pky,  43.745851, -79.769571
+00006240,Dixie Rd btwn Sandalwood Pky E & Octillo Blvd,  43.747085, -79.771215
+00006250,Dixie Rd at Octillo Blvd,  43.748079, -79.772566
+00006253,Dixie Rd at Father Tobin Rd,  43.751958, -79.777861
+00006255,Dixie Rd n/of Octillo Blvd,  43.749399, -79.774422
+00006258,Dixie Rd n/of Father Tobin Rd,  43.753169, -79.779466
+00006260,Countryside Dr e/of Dixie Rd,  43.754810, -79.781048
+00006262,Countryside Dr w/of Moira Creek Dr,  43.756160, -79.779572
+00006310,Fernforest Dr at Sandalwood Pky,  43.750121, -79.764102
+00006330,Dixie Rd s/of Sandalwood Pky E,  43.744611, -79.768408
+00006340,Dixie Rd opp Springtown Trail,  43.743211, -79.766498
+00006350,Dixie Rd btwn Springtown Trail and Peter Robertson,  43.740970, -79.763448
+00006360,Dixie Rd n/of Guru Nanak St,  43.738753, -79.760511
+00006370,Dixie Rd at 10078 Dixie Rd,  43.736247, -79.757035
+00006380,Dixie Rd s/of Bovaird Dr E,  43.734161, -79.754342
+00006390,Dixie Rd at Northcliffe St,  43.732348, -79.751806
+00006400,Dixie Rd btwn Northcliffe St and North Park Dr,  43.731203, -79.750196
+00006410,Dixie Rd s/of North Park Dr,  43.729448, -79.747821
+00006420,Dixie Rd at Northampton St,  43.727168, -79.744829
+00006550,Dixie Rd at Balmoral Dr (Rogers),  43.705935, -79.716447
+00006560,Dixie Rd at 8200 Dixie Rd,  43.703248, -79.712930
+00006570,Dixie Rd s/of Orenda Rd (N),  43.701071, -79.710125
+00006575,Dixie Rd at Orenda Rd (S),  43.699928, -79.708310
+00006576,Dixie Rd btwn Orenda Rd & Steeles Ave E,  43.697792, -79.705713
+00006580,Dixie Rd at 8000 Dixie Rd,  43.695563, -79.702256
+00006590,Dixie Rd s/of Steeles Ave E,  43.694090, -79.700109
+00006600,Dixie Rd n/of Advance Blvd,  43.691356, -79.696483
+00006610,Dixie Rd at Drew Rd,  43.681219, -79.682834
+00006620,Dixie Rd at 7080 Dixie Rd,  43.677859, -79.678390
+00006630,Dixie Rd at Derry Rd,  43.675763, -79.675589
+00006640,S Dixie Rd at Director Gate,  43.672230, -79.670450
+00006650,S Dixie Rd at Mid-way Blvd,  43.668453, -79.665473
+00006670,S Dixie Rd n/of Courtneypark Dr,  43.663560, -79.658995
+00006740,Hilldale Cres at Hayden Crt,  43.725701, -79.729435
+00006750,Hilldale Cres opp Holley Hedge Crt,  43.725517, -79.731386
+00006770,Hilldale Cres at Hyde Park Crt,  43.727507, -79.731108
+00006780,Hilldale Cres opp Hallcrown Crt,  43.729131, -79.729375
+00006790,Hilldale Cres opp Hedley Crt,  43.729352, -79.727173
+00006820,Williams Pky E at Mackay St S,  43.731222, -79.733608
+00006830,Mackay St S n/of Williams Pky E,  43.731610, -79.734424
+00006840,Mackay St S n/of Manorcrest St,  43.733484, -79.737458
+00006850,Mackay St S at Guildford Cres (S),  43.734107, -79.739695
+00006860,Mackay St N at Morley Cres (S),  43.735333, -79.743448
+00006870,Mackay St N at McMullen Cres,  43.735810, -79.746984
+00006880,Mackay St N n/of Massey St,  43.737016, -79.749089
+00006890,Mackay St N at Bovaird Dr E,  43.737976, -79.750709
+00006900,Fernforest Dr n/of Homewood St,  43.739487, -79.753046
+00006930,Fernforest Dr n/of Blackforest Dr,  43.745620, -79.757751
+00006940,Fernforest Dr n/of Deerglen Dr,  43.747419, -79.760199
+00006950,Fernforest Dr s/of Sandalwood Pky,  43.749542, -79.762944
+00006990,Great Lakes Dr at Harold M. Braithwaite S.S,  43.737711, -79.770620
+00007110,Sandalwood Pky w/of Fernforest Dr,  43.749717, -79.763846
+00007120,Fernforest Dr at Hollybush St,  43.749125, -79.762726
+00007130,Fernforest Dr s/of Rainforest Dr,  43.747462, -79.760469
+00007140,Fernforest Dr at Black Oak Dr,  43.745280, -79.757508
+00007240,Mackay St S s/of Malabar Cres,  43.733932, -79.739649
+00007270,Williams Pky E e/of Mackay St S,  43.731595, -79.732775
+00007280,Williams Pky E at Bramalea Rd  (North Peel S.S.),  43.733091, -79.731047
+00007320,Hilldale Cres at Hedley Crt,  43.729482, -79.727051
+00007330,Hilldale Cres at Hallcrown Crt,  43.729252, -79.729519
+00007340,Hilldale Cres btwn Homer Sq and Horatio Crt,  43.727478, -79.731420
+00007360,Hilldale Cres at Hollyhedge Crt,  43.725364, -79.731438
+00007370,Hilldale Cres s/of Hector Crt,  43.725605, -79.728864
+00007455,Major William Sharpe Dr e/of Chinguacousy Rd,  43.676794, -79.794583
+00007460,Major William Sharpe Dr w/of Alloway Gate,  43.677795, -79.792859
+00007470,Major William Sharpe Dr s/of Castlehill Rd,  43.677935, -79.790840
+00007480,Major William Sharpe Dr n/of Murdoch Dr,  43.677063, -79.789239
+00007490,Major William Sharpe Dr at Flowertown Ave,  43.675797, -79.787987
+00007500,Flowertown Ave w/of Phelps Dr,  43.676529, -79.785889
+00007510,Flowertown Ave w/of Grange St,  43.677739, -79.784313
+00007520,Flowertown Ave w/of Cumbrian Crt,  43.679251, -79.782545
+00007530,Flowertown Ave e/of Fairfield Ave,  43.680864, -79.780730
+00007535,Flowertown Ave w/of McLaughlin Rd N,  43.682142, -79.779261
+00007600,Queen St W opp Mercer Dr,  43.677832, -79.768630
+00007610,Queen St W e/of Haggart Ave S,  43.679234, -79.767084
+00007620,McMurchy - Zum Queen West Station Stop EB,  43.680653, -79.765508
+00007630,Queen St W at Mill St S,  43.682887, -79.763066
+00007640,Queen St W at Elizabeth St S,  43.683869, -79.762014
+00007650,George St n/of Diplock Lane,  43.685779, -79.761750
+00007675,Queen St E e/of Chapel St,  43.687404, -79.758142
+00007680,Queen St E w/of James St,  43.689123, -79.756213
+00007700,Queen St E at Trueman St,  43.692694, -79.752537
+00007710,Queen St E opp Beech St,  43.693454, -79.751687
+00007730,Queen St E btwn Kennedy Rd N & Hansen Rd,  43.697293, -79.747370
+00007740,Queen St E e/of Hansen Rd,  43.699022, -79.745395
+00007750,Queen St btwn Hansen Rd & Rutherford Rd,  43.699881, -79.744432
+00007790,West Drive s/of Queen St E,  43.708080, -79.733301
+00007800,West Dr n/of Clark Blvd (100 West Dr),  43.705632, -79.729635
+00007970,Delta Park Blvd s/of Queen St - 1A,  43.745552, -79.691867
+00007980,Delta Park Blvd at 170 Delta Park Blvd - 1A,  43.743691, -79.690618
+00007990,Delta Park Blvd at Nevets Rd - 1A,  43.742562, -79.689937
+00007995,Nevets Rd at Airport - 1A,  43.741250, -79.692045
+00008000,Coventry Rd w/of Airport Rd - 1A,  43.740613, -79.692993
+00008020,Conventry Rd at Walker Dr,  43.738869, -79.695360
+00008030,Walker Dr at 299 Walker Dr ( Bell Building ) - 1A,  43.739239, -79.697384
+00008040,Walker Rd at Gateway Blvd - 1A,  43.737914, -79.698902
+00008050,Gateway Blvd at Queen St E - 1A,  43.738254, -79.700337
+00008070,Queen St E w/of Tim Hortons (2433 Queen St E),  43.736677, -79.704038
+00008200,West Dr at 83 West Dr,  43.705708, -79.729296
+00008210,West Dr at 115 West Dr,  43.707824, -79.732443
+00008245,Queen St E at 300 Queen St E,  43.700155, -79.744648
+00008250,Queen St E w/of Hansen Rd,  43.698520, -79.746508
+00008260,Queen St E btwn Hansen Rd & Kennedy Rd N,  43.697342, -79.747843
+00008280,Queen St E at Beech St,  43.693939, -79.751551
+00008290,Queen St E at 164 Queen St,  43.692585, -79.753035
+00008310,Queen St E w/of Scott St,  43.689419, -79.756277
+00008320,Queen St E e/of Theatre Lane,  43.687299, -79.758516
+00008340,George St opp Diplock Lane,  43.685426, -79.761521
+00008350,Queen St W at Mill St N,  43.683694, -79.762473
+00008360,Queen St W at Park St,  43.682720, -79.763555
+00008370,McMurchy - Zum Queen West Station Stop WB,  43.680472, -79.766040
+00008380,Queen St W at Haggert Ave N,  43.679199, -79.767412
+00008390,Queen St W at Mercer Dr,  43.677935, -79.768806
+00008400,McLaughlin - Zum Queen West Station Stop WB,  43.675742, -79.771301
+00008410,Queen St W e/of Kimbark Dr,  43.672954, -79.774387
+00008420,Major William Sharpe Dr n/of Queen St,  43.670790, -79.777755
+00008430,Major William Sharpe Dr n/of Burgby Ave,  43.671533, -79.782989
+00008440,Major William Sharpe Dr opp Candy Cres (S),  43.672868, -79.785205
+00008450,Flowertown Ave w/of Major William Sharpe Dr,  43.675613, -79.788279
+00008460,Flowertown Ave at Chinguacousy Rd,  43.673927, -79.791041
+00008500,McLaughlin Rd s/of Steeles Ave W,  43.656288, -79.743238
+00008510,Steeles Ave W e/of McLaughlin Rd S (Sheridan Ent),  43.657777, -79.741940
+00008550,McMurchy - Zum Steeles Station Stop WB,  43.661472, -79.738423
+00008581,Charolais Blvd e/of Hodgson St,  43.668796, -79.739476
+00008582,Charolais Blvd e/of Mill St,  43.667500, -79.741737
+00008590,Mill St S at Campkin St,  43.669094, -79.743101
+00008600,Mill St S at Elgin Dr,  43.671570, -79.745003
+00008610,Elgin St opp Armbro Dr,  43.670665, -79.747228
+00008620,Elgin St at McMurchy Ave,  43.669022, -79.748879
+00008630,McMurchy Ave at Ambleside Dr,  43.669974, -79.750352
+00008640,McMurchy Ave S opp Kingsview Blvd,  43.672618, -79.753954
+00008650,McMurchy Ave S n/of Harold St,  43.674916, -79.757078
+00008660,McMurchy Ave S n/of Frederick St,  43.676558, -79.759277
+00008670,McMurchy Ave S opp McHardy Place,  43.678107, -79.761400
+00008680,McMurchy Ave s/of Jessie St,  43.680135, -79.764153
+00008690,McMurchy Ave S at Queen St W,  43.680805, -79.765038
+00008700,McMurchy Ave N at Nelson St,  43.682191, -79.766783
+00008710,McMurchy Ave N at Denison Ave,  43.683467, -79.768527
+00008720,Railroad St e/of McMurchy Ave N,  43.684891, -79.770096
+00008730,Railroad St at West St,  43.685533, -79.769738
+00008740,Railroad St w/of Mill St,  43.686163, -79.766686
+00008770,Railroad St e/of Mill St,  43.686335, -79.766352
+00008780,Railroad St opp West St,  43.685718, -79.769325
+00008790,McMurchy Ave N s/of Railroad St,  43.684091, -79.769619
+00008800,McMurchy Ave N s/of Denison Ave,  43.683207, -79.768396
+00008805,McMurchy Ave N at Nelson St W,  43.682435, -79.767360
+00008810,McMurchy Ave N at Queen St W,  43.681241, -79.765826
+00008820,McMurchy Ave S at Royce Ave,  43.679488, -79.763465
+00008830,McMurchy Ave S at McHardy Place,  43.678023, -79.761625
+00008840,McMurchy Ave S at Corby Cres,  43.676639, -79.759706
+00008850,McMurchy Ave S s/of Harold St,  43.674398, -79.756680
+00008860,McMurchy Ave S s/of Kingsview Blvd,  43.672460, -79.754107
+00008870,McMurchy Ave n/of Ambleside Dr,  43.670339, -79.751215
+00008880,Elgin St opp Trotters Ln,  43.669034, -79.748590
+00008890,Elgin St at Armbro Ave,  43.670449, -79.747164
+00008900,Elgin St at Mill St S,  43.671663, -79.745707
+00008910,Mill St S at Grand Circuit Crt,  43.671316, -79.744922
+00008920,Mill St S at Howell St,  43.669384, -79.743350
+00008930,Charolais Blvd e/of Mill Street,  43.667706, -79.741230
+00008932,Charolais Blvd w/of Main St,  43.668929, -79.738848
+00008940,McMurchy Ave S s/of Charolais Blvd,  43.664737, -79.743509
+00008950,McMurchy Ave S at Keystone Dr,  43.663261, -79.741551
+00008960,McMurchy Ave S s/of Peelton Heights Rd,  43.661828, -79.739638
+00009000,Steeles Ave W opp Bernard Ave,  43.659929, -79.740175
+00009020,McLaughlin Rd S at Holland Christian Homes,  43.655070, -79.741941
+00009060,Main St S at Bartley Bull Pky,  43.667932, -79.735507
+00009065,Main St opp Charolais Blvd,  43.669590, -79.737813
+00009070,Main St S n/of Peel Village Pky,  43.671736, -79.740763
+00009080,Main St opp Elgin Dr,  43.673499, -79.743151
+00009090,Nanwood - Zum Main Station Stop NB,  43.677265, -79.748065
+00009100,Main St S btwn Nanwood Dr & Harold St,  43.678629, -79.750005
+00009110,Main St at Clarence St,  43.680161, -79.752081
+00009120,Main St S n/of Guest St,  43.681341, -79.753663
+00009130,Main St S n/of Woodbrook Dr (St. Mary Church),  43.683254, -79.756208
+00009140,Wellington - Zum Main Station Stop NB,  43.684397, -79.757750
+00009150,Main St N n/of Queen St E,  43.686112, -79.760113
+00009155,Main St n/of Nelson St E,  43.687671, -79.762150
+00009160,Theatre Lane - Zum Main Station Stop NB,  43.687392, -79.761815
+00009170,Main St s/of Church St,  43.688043, -79.762720
+00009180,Main St N at Alexander St,  43.689080, -79.764089
+00009190,Main St at Sproule Dr,  43.691066, -79.766767
+00009195,Vodden - Zum Main Station Stop NB,  43.692804, -79.769040
+00009210,Main St s/of English St,  43.694537, -79.771366
+00009220,Main St N at Layham Gate,  43.696209, -79.773606
+00009230,Williams - Zum Main Station Stop NB,  43.698568, -79.776718
+00009235,Main St N btwn Layham Gate & Williams Pky E,  43.697650, -79.775592
+00009250,Main St N at Brickyard Way,  43.700780, -79.779768
+00009265,Main St N btwn Brickyard Way & Quarry Edge Dr,  43.702148, -79.781735
+00009270,Main St N at Quarry Edge Dr,  43.703363, -79.783347
+00009277,Main St s/of Bovaird Dr,  43.705168, -79.785693
+00009280,Bovaird - Zum Main Station Stop NB,  43.706584, -79.787571
+00009300,Hurontario St at Wexford Rd,  43.709736, -79.791893
+00009310,Hurontario St at Tremblay St,  43.712453, -79.795573
+00009320,Hurontario St opp Fisherman Dr,  43.715026, -79.798973
+00009330,Sandalwood Pkwy e/of Main St,  43.718320, -79.802312
+00009350,Sandalwood Pky E at Sunforest Dr,  43.720585, -79.799867
+00009360,Sandalwood Pky E at 95 Sandalwood (Firestation),  43.722585, -79.797758
+00009380,Conestoga Dr opp Loafers Lake Lane,  43.726117, -79.797960
+00009390,Heart Lake Terminal Route 2 Stop,  43.727918, -79.798011
+00009415,Conestoga Dr opp Mondragon Circle,  43.729642, -79.796869
+00009420,Sandalwood Pky E w/of Kennedy Rd N,  43.727636, -79.794317
+00009430,Sandalwood Pky E w/of Conestoga Dr,  43.725202, -79.796654
+00009440,Sandalwood Pky E opp 95 Sandalwood Pky E (Firestat,  43.722970, -79.797784
+00009450,Sandalwood Pky E at Braidwood Lake Rd,  43.721023, -79.799768
+00009460,Sandalwood Pky E w/of Braidwood Lake Rd,  43.719975, -79.800905
+00009470,Sandalwood Pky E at Hurontario St,  43.718165, -79.802881
+00009475,Sandalwood - Zum Main Station Stop SB,  43.717308, -79.802680
+00009480,Hurontario St at Fisherman Dr,  43.715114, -79.799702
+00009490,Hurontario St n/of Tremblay St,  43.712565, -79.796225
+00009500,Hurontario St s/of Wexford Rd,  43.709070, -79.791483
+00009510,Hurontario St at 10086 Hurontario St (Stitches Out,  43.707435, -79.789331
+00009520,Hurontario St at Bovaird Dr W,  43.706286, -79.787816
+00009530,Bovaird - Zum Main Station Stop SB,  43.704960, -79.785993
+00009540,Main St N at Gillingham Dr,  43.703529, -79.784019
+00009550,Main St N btwn Gillingham Dr & Brickyard Way,  43.701473, -79.781164
+00009560,Main St s/of Brickyard Way,  43.699950, -79.779077
+00009580,Williams - Zum Main Station Stop SB,  43.698287, -79.776905
+00009590,Main St N at Archibald St,  43.696388, -79.774211
+00009600,Main St at English St,  43.694723, -79.771964
+00009610,Vodden - Zum Main Station Stop SB,  43.692624, -79.769182
+00009620,Main St N at Rosedale Ave,  43.691152, -79.767144
+00009630,Main St N s/of David St,  43.690002, -79.765600
+00009640,Main St at Church St,  43.688255, -79.763306
+00009650,Nelson - Zum Main Station Stop SB,  43.687315, -79.761995
+00009660,Main St N at Queen St W,  43.686010, -79.760249
+00009670,Wellington - Zum Main Station Stop SB,  43.684823, -79.758638
+00009680,Main St S opp Woodbrook Dr,  43.682732, -79.755810
+00009700,Main St opp Clarence St,  43.680391, -79.752644
+00009715,Main St S btwn Harold St & Nanwood Dr,  43.678329, -79.749913
+00009720,Nanwood - Zum Main Station Stop SB,  43.676302, -79.747298
+00009730,Main St at Elgin Dr,  43.673604, -79.743771
+00009740,Main St opp Peel Village Pkwy,  43.671228, -79.740580
+00009750,Main St at Charolais Blvd,  43.669998, -79.738859
+00009760,Main St S at Bartley Bull Pkwy,  43.667601, -79.735719
+00009770,Hurontario St at Lancashire Ln (School Special),  43.664838, -79.731981
+00009780,Sir Lou - Zum Main Station Stop SB,  43.661193, -79.727079
+00009785,Ray Lawson - Zum Main Station Stop SB,  43.658696, -79.723783
+00009790,County Court Blvd e/of Hurontario St,  43.659520, -79.722193
+00009800,County Court Blvd e/of Havelock Dr-School Special,  43.660421, -79.721198
+00009820,County Court Blvd at Mossbank Dr,  43.663665, -79.721013
+00009830,County Court Blvd at Seminole Dr,  43.664439, -79.723741
+00009867,Clark Blvd w/of Peel Centre Dr,  43.714309, -79.719670
+00009875,E Clark Blvd w/of Central Park Dr,  43.715563, -79.718013
+00009880,Clark Blvd opp Kings Cross Rd,  43.718487, -79.712897
+00009885,Central Park Dr n/of Clark Blvd,  43.717429, -79.716314
+00009890,Clark Blvd at Edenborough Dr,  43.720721, -79.710049
+00009895,Central Park Dr s/of Knightsbridge Rd,  43.717319, -79.716765
+00009900,Clark Blvd at Earnscliffe Gate,  43.722986, -79.709148
+00009910,Clark Blvd e/of Esplanade Rd,  43.724839, -79.708325
+00009920,Clark Blvd e/of Finchgate Blvd,  43.726290, -79.707681
+00009930,Clark Blvd opp Folkstone Cres (W),  43.727588, -79.705991
+00009940,Clark Blvd at Elrose Rd,  43.727281, -79.702531
+00009950,Clark Blvd at Eastbourne Dr,  43.726384, -79.700680
+00009960,Clark Blvd at Torbram Rd,  43.727127, -79.697851
+00009970,E Clark Blvd e/of Torbram Rd,  43.728576, -79.695897
+00009980,Summerlea Rd n/of Clark Blvd,  43.730752, -79.694403
+00009990,Summerlea Rd at Colony Crt,  43.731917, -79.695989
+00010000,Summerlea Rd n/of RRX,  43.733715, -79.698440
+00010010,Summerlea Rd n/of Imperial Gate,  43.735407, -79.700730
+00010020,Walker Dr at 300 Walker Dr,  43.737988, -79.698600
+00010030,Walker Dr e/of Gateway Blvd,  43.738797, -79.697662
+00010040,Walker Dr s/of Coventry Rd,  43.738341, -79.695343
+00010050,Walker Dr at Shaftsbury  Lane,  43.736567, -79.692939
+00010060,Walker Dr opp Indell Lane,  43.735315, -79.691243
+00010065,Walker Dr at Clark Blvd,  43.734137, -79.689667
+00010070,Clark Blvd at Airport Rd,  43.735133, -79.686686
+00010080,Clark Blvd at Devon Rd,  43.736654, -79.684580
+00010100,Devon Rd at 74 Devon Rd,  43.735087, -79.682146
+00010101,Pearson Int Airport Terminal 1 Ground Level,  43.681982, -79.612966
+00010110,Devon Rd at 50 Devon Rd,  43.733095, -79.679478
+00010120,Devon Rd at Intermodal Dr,  43.731758, -79.677800
+00010125,Intermodal - Zum Bovaird Station Stop NB,  43.731185, -79.678794
+00010130,Woodslea - Zum Bovaird Station Stop SB,  43.730852, -79.678994
+00010135,Woodslea Rd w/of Airport Road,  43.730367, -79.679315
+00010140,Woodslea Rd at Walker Dr,  43.729021, -79.681154
+00010150,Walker Dr at 98 Walker Dr,  43.726933, -79.679882
+00010160,Walker Dr at 90 Walker Dr,  43.725784, -79.678476
+00010170,Walker Dr at 80 Walker Dr,  43.723985, -79.678554
+00010180,Walker Dr at 78 Walker Dr,  43.722218, -79.678865
+00010190,Summerlea Rd n/of Walker Dr,  43.720427, -79.680419
+00010200,Summerlea Rd at 75 Summerlea Rd,  43.721981, -79.682506
+00010210,Summerlea Rd at 99 Summerlea Rd,  43.723440, -79.684453
+00010230,Summerlea Rd n/of Trojan Crt,  43.725068, -79.686723
+00010240,Summerlea Rd at Atlas Crt,  43.727524, -79.690024
+00010250,Summerlea Rd at Barton Crt,  43.729110, -79.692165
+00010260,W Clark Blvd e/of Torbram Rd,  43.727742, -79.697413
+00010265,Clark Blvd btwn Summerlea and Torbram Rd,  43.728869, -79.695848
+00010270,Clark Blvd opp Eastbourne Dr,  43.726529, -79.700050
+00010280,Clark Blvd w/of Folkstone Cres (E),  43.727430, -79.702428
+00010290,Clark Blvd e/of Folkstone Cres,  43.727868, -79.705577
+00010300,Clark Blvd at Finchgate Blvd,  43.726214, -79.707958
+00010310,Clark Blvd opp Esplanade Rd,  43.724976, -79.708506
+00010320,Clark Blvd opp Earnscliffe Gate,  43.723437, -79.709189
+00010330,Clark Blvd at Fleetwood Cres,  43.721298, -79.709982
+00010340,Clark Blvd at Bramalea Rd,  43.720089, -79.710970
+00010350,Clark Blvd at Kings Cross Rd,  43.718978, -79.712635
+00010360,Clark Blvd at Central Park Dr,  43.717056, -79.715190
+00010400,Mountainberry Rd e/of Snowcap Rd,  43.764747, -79.732818
+00010420,Mountainberry Rd at Snow Leopard Crt (N),  43.766079, -79.730315
+00010440,Mountainberry Rd btwn Snow Leopard & Narrow Valley,  43.764389, -79.726777
+00010450,Mountainberry Rd opp Mount Rainer Cres (W),  43.761644, -79.727372
+00010460,Mountainberry Rd at Snowcap Rd,  43.761034, -79.730683
+00010470,Peter Robertson Blvd w/of Mountainash Rd,  43.760313, -79.733061
+00010480,Peter Robertson Blvd at Eagleridge Dr,  43.758467, -79.735253
+00010490,Peter Robertson Blvd w/of Torbram Rd,  43.756367, -79.737630
+00010500,Peter Robertson Blvd at Barley Field Rd,  43.754432, -79.739890
+00010510,Peter Robertson Blvd at Sunny Meadow Blvd,  43.752130, -79.741947
+00010520,Sunny Meadow Blvd opp Oatfield Rd,  43.752683, -79.743198
+00010530,Sunny Meadow Blvd at Red Clover Rd,  43.754151, -79.745216
+00010540,Sunny Meadow Blvd at Red River Rd,  43.755165, -79.746578
+00010580,Black Forest Dr at Sprucelands Ave,  43.749510, -79.753486
+00010590,Black Forest Dr opp Willow Park Dr,  43.747903, -79.754774
+00010593,Black Forest Dr opp Bunchberry Way,  43.746442, -79.755915
+00010595,Fernforest Dr s/of Black Forest Dr (at Bobcat St),  43.743795, -79.755516
+00010600,Peter Robertson Blvd w/of Fernforest Dr,  43.740619, -79.754259
+00010610,Peter Robertson Blvd w/of Hickroybush Ave,  43.740349, -79.757684
+00010620,Peter Robertson Blvd at Dixie Rd,  43.739325, -79.759720
+00010630,Guru Nanak St e/of Canada Goose Blvd,  43.737447, -79.761660
+00010640,Guru Nanak St e/of Blue Whale Blvd,  43.736316, -79.762747
+00010650,Guru Nanak St opp Riverbank Rd,  43.734262, -79.763841
+00010730,Fernforest Dr at Kimberly Cres (S),  43.741059, -79.753897
+00010740,Fernforest Dr at Hackberry Gate,  43.743937, -79.755472
+00010820,Sunny Meadow Blvd s/of Larkspur Rd,  43.754982, -79.746542
+00010830,Sunny Meadow Blvd at Squirreltail Way,  43.754234, -79.745554
+00010840,Sunny Meadow Blvd at Oatfield Rd,  43.753119, -79.744055
+00010845,Sunny Meadow Blvd n/of Peter Robertson Blvd,  43.751907, -79.742467
+00010855,Sunny Meadow Blvd opp Thunderbird Trail,  43.750392, -79.741241
+00010857,Brampton Civic Hospital 12 SB / 35,  43.747835, -79.741838
+00010858,Brampton Civic Hospital 12NB,  43.747872, -79.741797
+00010915,Sunny Meadow Blvd s/of Father Tobin Rd,  43.765614, -79.761339
+00010918,Sunny Meadow Blvd at Father Tobin Rd,  43.765820, -79.761397
+00010924,Sunny Meadow Blvd n/of Sparhill St,  43.764633, -79.760004
+00010925,Sunny Meadow Blvd btwn Vanderbrink Dr & Serenes,  43.764412, -79.759483
+00010929,Sunny Meadow Blvd n/of Australia Dr,  43.763508, -79.758252
+00010930,Sunny Meadow Blvd at Australia Dr,  43.762952, -79.757761
+00010931,Sunny Meadow Blvd at Stanley Mills Public School,  43.760775, -79.757365
+00010934,Sunny Meadow Blvd s/of Chapparal Dr,  43.762009, -79.757003
+00010938,Sunny Meadow n/of Black Cherry Ln,  43.759291, -79.757060
+00010940,Sunny Meadow Blvd opp Black Cherry Lane,  43.759145, -79.757227
+00010950,Sunny Meadow Blvd n/of Sandalwood Pkwy,  43.757478, -79.754857
+00010952,Sunny Meadow Blvd n/of Sandalwood Pky,  43.757656, -79.754994
+00010960,Sandalwood Pkwy w/of Bramalea Rd,  43.753657, -79.758099
+00010970,Sandalwood Pky E at Rattlesnake Rd,  43.752768, -79.759587
+00010975,Sandalwood Pky E btwn Rattlesnake and Fernforest,  43.751322, -79.761982
+00010980,Sandalwood Pky at Fernforest Dr,  43.750267, -79.763544
+00010990,Sandalwood Pky E btwn Fernforest Dr & Dixie Rd,  43.748150, -79.766007
+00011000,Sandalwood Pky E opp Springtown Trail,  43.746646, -79.767543
+00011010,Sandalwood Pky E w/of Dixie Rd,  43.744874, -79.769621
+00011060,Trinity Common Terminal Route 32/23 WB/ 300 Stop,  43.731442, -79.763449
+00011100,Sandalwood Pky E w/of Heart Lake Rd,  43.736017, -79.781396
+00011110,Sandalwood Pky E at Royal Palm Dr (E),  43.733799, -79.785386
+00011120,Sandalwood Pky E at Royal Palm Dr (W),  43.731589, -79.788119
+00011130,Sandalwood Pky E at Richvale Dr (WB),  43.730283, -79.790017
+00011140,Sandalwood Pky E at Kennedy Rd N,  43.728444, -79.793196
+00011150,Kennedy Rd N n/of Sandalwood Pky E,  43.729481, -79.794935
+00011160,Conestoga Dr at Mondragon Circle,  43.729816, -79.797005
+00011170,Routes 202 & 203 Heart Lake Terminal,  43.727787, -79.798337
+00011180,Conestoga Dr at Loafers Lake Lane,  43.726167, -79.798632
+00011240,Sandalwood Pky W w/of Hurontario St,  43.716748, -79.804407
+00011250,Sandalwood Pkwy at 130 Sandalwood Pkwy,  43.714240, -79.807185
+00011260,Sandalwood Pky n/of Van Kirk Dr,  43.710048, -79.810315
+00011290,Queen Mary Dr at Gold Park Place,  43.703697, -79.813888
+00011300,Queen Mary Dr s/of Woodvalley Dr,  43.701818, -79.810658
+00011305,Queen Mary Dr s/of Whispering Hills Gate,  43.700837, -79.808543
+00011310,Queen Mary Dr s/of Lormel Gate,  43.699670, -79.805848
+00011320,Queen Mary Dr s/of Sunnybrook Cres (S),  43.696840, -79.804625
+00011330,Queen Mary Dr at Briarcroft Rd (E),  43.695467, -79.805037
+00011350,Edenbrook Hill Dr at Briarcroft Rd (W),  43.694878, -79.807812
+00011351,Edenbrook Hill Dr n/of Packham Cr,  43.695083, -79.810283
+00011360,Edenbrook Hill Dr s/of Duffield Rd,  43.695563, -79.813363
+00011365,Edenbrook Hill Dr btwn Amboise Cres & Bonistel Cr,  43.696607, -79.815219
+00011405,Worthington Ave s/of Fairhill Ave,  43.686018, -79.822117
+00011410,Worthington Ave at Gabrielle Dr,  43.685197, -79.821002
+00011420,Worthington Ave at Clayborne Ave,  43.683747, -79.819055
+00011430,Worthington Ave at Salvation Rd,  43.681312, -79.816067
+00011440,Mount Pleasant GO Station  Route 9 Stop,  43.674492, -79.822436
+00011460,Worthington Ave n/of Salvation Rd,  43.681599, -79.816175
+00011470,Worthington Ave opp Clayborne Ave,  43.683634, -79.818691
+00011480,Worthington Ave opp Gabrielle Dr,  43.684771, -79.820210
+00011485,Worthington Ave at Fairhill Ave,  43.686189, -79.822134
+00011490,Brisdale Dr opp Schooner Dr,  43.688233, -79.821818
+00011510,Brisdale Dr s/of Sandy Beach Rd,  43.689711, -79.824689
+00011520,Brisdale Dr n/of Wetmeadow Dr,  43.691822, -79.827545
+00011530,Brisdale Dr s/of Sandalwood Pky,  43.693228, -79.829543
+00011540,Brisdale Dr at Ranchero Dr opp St. Edmund Campion,  43.694333, -79.831068
+00011550,Brisdale Dr at Ramsey Lane,  43.696092, -79.833487
+00011560,Botavia Downs Dr e/of Brisdale Dr,  43.697495, -79.834583
+00011570,Botavia Downs Dr at Trumpet Valley Blvd,  43.699160, -79.831858
+00011583,Earlsbridge Blvd e/of Chinguacousy Rd - School,  43.702014, -79.828585
+00011590,Earlsbridge Blvd at Edenbrook Hill Dr,  43.703928, -79.827061
+00011630,Sandalwood Pky w/of Queen Mary Dr,  43.703913, -79.815221
+00011640,E Sandalwood Pky at McLaughlin Rd,  43.706321, -79.812096
+00011650,Sandalwood Pky s/of Van Kirk Dr,  43.709289, -79.810014
+00011660,Sandalwood Pkwy opp 130 Sandalwood Pkwy,  43.714010, -79.806956
+00011670,Sandalwood Pky W at Hurontario St,  43.717050, -79.803701
+00011730,Heart Lake Terminal Route 204/218 Stop,  43.727784, -79.798138
+00011750,Sandalwood Pky E at Richvale Dr (EB),  43.729690, -79.790252
+00011760,Sandalwood Pky E opp Royal Palm Dr (W),  43.731029, -79.788573
+00011770,Sandalwood Pky E at Glover Gate,  43.733340, -79.785423
+00011780,Sandalwood Pky E at Heart Lake Rd,  43.735214, -79.782145
+00011790,Great Lakes Dr at 400 Great Lakes Dr,  43.741018, -79.773372
+00011810,Great Lakes Dr s/of Masjid Dr (St. Isac E.S.),  43.736479, -79.769078
+00011815,Great Lakes Dr s/of Serenity Ln,  43.734727, -79.767261
+00011825,Great Lakes Dr s/of Guru Nanak St,  43.732772, -79.764351
+00011830,Trinity Common Terminal Route 23 EB Stop,  43.731211, -79.763296
+00011840,Great Lakes Dr at Beachsurf Rd,  43.734159, -79.766233
+00011850,Great Lakes Dr s/of Masjid Dr,  43.736831, -79.769172
+00011860,Great Lakes Dr at Harold M. Brathwaite S.S.,  43.737772, -79.770395
+00011870,Great Lakes Dr at Sandalwood Pky,  43.741187, -79.773169
+00011875,Sandalwood Pkwy at Save Max Sports Centre,  43.743204, -79.771272
+00011880,E Sandalwood Pky at Dixie Rd,  43.744755, -79.769211
+00011890,Sandalwood Pky E e/of Springtown Trail,  43.746740, -79.767057
+00011910,Sandalwood Pky E at Pinecone Way,  43.752311, -79.759944
+00011920,Sandalwood Pky E at Bramalea Rd,  43.753766, -79.757529
+00011940,Sandalwood Pky E e/of Sunny Meadow Blvd,  43.757983, -79.753931
+00011950,Sandalwood Pky E opp Black Cherry Lane,  43.759110, -79.753274
+00011960,Sandalwood Pky E at Cobblestone Crt,  43.761070, -79.752331
+00011970,Sandalwood Pky E at Lakespring Gate,  43.763809, -79.750267
+00011975,Sandalwood Pky at Torbram Rd,  43.764935, -79.748693
+00011980,Torbram Rd n/of Sandalwood Pky E,  43.765669, -79.748941
+00011982,Torbram Rd at Brucewood Rd,  43.767449, -79.751413
+00011986,Torbram Rd at 10755 Torbram Rd,  43.769684, -79.754487
+00012040,English St w/of Main St N,  43.694392, -79.771965
+00012050,English St at Murray St,  43.693415, -79.773031
+00012060,English St e/of Talbot St,  43.690717, -79.775961
+00012070,English St at Vodden St W,  43.689402, -79.776209
+00012080,Vodden St W at Talbot St,  43.689412, -79.778632
+00012090,Vodden St W at Roseland Gate,  43.689791, -79.782270
+00012100,N Vodden St W at Williams Pky,  43.690378, -79.784479
+00012110,N Royal Orchard Dr n/of Williams Pky,  43.690972, -79.785500
+00012120,N Royal Orchard Dr at Trailridge Dr,  43.692210, -79.786229
+00012130,Royal Orchard Dr opp Dunhill Rd,  43.693799, -79.786850
+00012140,Royal Orchard Dr at Suncrest Dr,  43.694572, -79.787753
+00012150,Royal Orchard Dr at Richwood Cres (S),  43.696492, -79.790311
+00012160,Royal Orchard Dr at Richwood Cres (N),  43.696953, -79.792117
+00012170,Royal Orchard Dr at Bovaird Dr,  43.697958, -79.794595
+00012180,Van Kirk Dr at Canam Cres (S),  43.698944, -79.796085
+00012190,Van Kirk Dr at Canam Cres (N),  43.700077, -79.797796
+00012200,Van Kirk Dr n/of Railway Tracks (northbound),  43.703733, -79.799859
+00012210,Van Kirk Dr at 95 Van Kirk Dr,  43.705715, -79.801568
+00012220,Van Kirk Dr at 111 Van Kirk Dr,  43.707616, -79.804139
+00012230,Van Kirk Dr opp Regan Rd (N),  43.709138, -79.806348
+00012240,Van Kirk Dr s/of Sandalwood Pky W,  43.709572, -79.808386
+00012250,Van Kirk Dr n/of Sandalwood Pky W,  43.709698, -79.811081
+00012260,Van Kirk Dr at Van Scott Dr,  43.710786, -79.814119
+00012270,Van Kirk Dr at Viceroy Cres (S),  43.713484, -79.817776
+00012280,Van Kirk Dr at Van Scott Dr (N),  43.715376, -79.818965
+00012290,N Van Kirk Dr s/of Wanless Dr,  43.718267, -79.821419
+00012295,Wanless Dr at 225 Wanless Dr,  43.721601, -79.818258
+00012300,Wanless Dr opp Tournament Dr,  43.723651, -79.816173
+00012330,Conestoga Dr n/of Sutter Ave,  43.724827, -79.794132
+00012340,Conestoga Dr s/of Cranmore Crt,  43.723313, -79.791769
+00012360,Conestoga Dr n/of Ebby Ave,  43.718128, -79.788350
+00012370,Conestoga Dr s/of Ebby Ave (at Heart Lake S.S.),  43.717049, -79.788034
+00012400,Wanless Dr at Hurontario St,  43.725304, -79.814391
+00012410,Hurontario St at 10886 Hurontario St,  43.723918, -79.811726
+00012420,Hurontario St opp Petworth Dr,  43.721380, -79.808256
+00012425,Sandalwood - Zum Main Station Stop NB,  43.718308, -79.803496
+00012430,Sandalwood Loop - Route 502 Stop,  43.720821, -79.808831
+00012470,Sandalwood Pky E e/of Conestoga Dr,  43.726169, -79.795726
+00012485,Heart Lake Terminal Route 201 Stop,  43.728090, -79.798095
+00012495,Heart Lake Terminal Route 7 NB - Departure,  43.728090, -79.798120
+00012560,Hurontario St s/of Petworth Rd,  43.721688, -79.808120
+00012565,Hurontario St opp 10866 Hurontario St,  43.723859, -79.811146
+00012568,Hurontario St s/of Conservation Dr,  43.725603, -79.813447
+00012570,Wanless Dr w/of Hurontario St,  43.725366, -79.814736
+00012580,Wanless Dr e/of Tournament Dr,  43.724198, -79.815976
+00012590,S Van Kirk Dr s/of Wanless Dr,  43.717975, -79.821227
+00012600,Van Kirk Dr n/of Van Scott Dr,  43.715718, -79.819335
+00012610,Van Kirk Dr opp Viceroy Cres (S),  43.713579, -79.818039
+00012615,Van Kirk Dr s/of Mossgrove Cres,  43.711264, -79.814976
+00012630,Van Kirk Dr at Cedarvalley Blvd,  43.709841, -79.812710
+00012640,Van Kirk Dr s/of Sandalwood Pkwy,  43.709428, -79.808162
+00012650,Van Kirk Dr s/of Regan Rd (N) (opp 111 Van Kirk Dr,  43.707267, -79.803954
+00012660,Van Kirk Dr s/of Regan Rd (N) (opp 105 Van Kirk Dr,  43.705858, -79.802043
+00012675,Van Kirk Dr n/of Railway Tracks (southbound),  43.704045, -79.800176
+00012678,Van Kirk Dr at Regan Rd,  43.700368, -79.798468
+00012690,Van Kirk Dr n/of Bovaird Dr,  43.698517, -79.795841
+00012710,Royal Orchard Dr at Springview Dr (N),  43.696966, -79.792769
+00012715,Royal Orchard Dr opp Richwood Cres (S),  43.696484, -79.790618
+00012720,Royal Orchard Dr at Red Maple Dr,  43.694533, -79.787932
+00012730,Royal Orchard Dr at Springview Dr (S),  43.691893, -79.786336
+00012740,S Royal Orchard Dr at Williams Pky,  43.690638, -79.785196
+00012750,Vodden St W s/of Williams Pky W,  43.690189, -79.784406
+00012760,Vodden St W at Brookview Rd,  43.689577, -79.781594
+00012770,Vodden St W opp Talbot St,  43.689289, -79.778734
+00012780,Vodden St W at Pleasantview Ave,  43.689176, -79.776240
+00012790,English St opp Talbot St,  43.690471, -79.775990
+00012795,English St n/of Alison Crt ( 41 English St ),  43.692229, -79.774154
+00012800,English St opp Murray St,  43.693593, -79.772665
+00012810,English St at Main St,  43.694445, -79.771732
+00012840,Main St N at Market St,  43.689215, -79.764533
+00012920,Vodden St W w/of Main St N,  43.692481, -79.770266
+00012930,Vodden St W at Rosebud Ave,  43.690418, -79.772554
+00012940,Vodden St W at English St,  43.689410, -79.775585
+00012970,W Williams Pky W at Royal Orchard Dr,  43.690301, -79.785364
+00012980,Williams Pky W at McLaughlin Rd N,  43.688722, -79.787190
+00012990,Williams Pky W w/of McLaughlin Rd N,  43.686896, -79.788784
+00013000,Williams Pky W at Fletchers Creek Blvd,  43.684688, -79.790984
+00013010,Fletchers Creek Blvd n/of Porchlight Rd,  43.686241, -79.794574
+00013020,Fletchers Creek Blvd opp Binder Twine Trail,  43.687207, -79.797559
+00013030,Fletchers Creek Blvd at Dwellers Rd,  43.689069, -79.800822
+00013033,Fletchers Creek s/of Bovaird Dr,  43.691024, -79.802553
+00013040,Edenbrook Hill Dr at Queen Anne Dr,  43.692733, -79.804864
+00013070,Edenbrook Hill Dr opp Peachleaf Cres,  43.697831, -79.817339
+00013080,N Edenbrook Hill Dr at Sandalwood Pky,  43.699143, -79.819608
+00013090,Edenbrook Hill Dr n/of River Rock Cres (S),  43.700213, -79.821405
+00013100,Edenbrook Hill Dr at Belinda Dr,  43.702573, -79.823690
+00013110,Edenbrook Hill Dr s/of Earlsbridge Blvd,  43.703988, -79.826325
+00013120,Edenbrook Hill Dr opp Ridgemore Cres (S),  43.706224, -79.830141
+00013130,E Edenbrook Hill Dr at Wanless Dr,  43.707799, -79.832271
+00013140,Wanless Dr e/of Edenbrook Hill Dr,  43.709392, -79.831499
+00013150,Wanless Dr w/of Queen Mary Dr,  43.712830, -79.827652
+00013160,Wanless Dr e/of McLaughlin Rd N,  43.716123, -79.823919
+00013170,Wanless Dr w/of Van Kirk Dr,  43.718109, -79.821725
+00013230,Conservation Dr opp Axminster Rd - 201 School Only,  43.734655, -79.804767
+00013240,Kennedy Dr N s/of Conservation Dr,  43.735241, -79.803152
+00013250,Kennedy Rd N opp McFadden Dr,  43.734292, -79.801829
+00013260,Kennedy Rd N s/of Somerset Dr,  43.731715, -79.798335
+00013383,Kennedy Rd at Richvale Dr - School Only,  43.732145, -79.798374
+00013385,Kennedy Rd N at McFadden Dr - 201 School Only,  43.734200, -79.801213
+00013400,Conservation Dr at Axminister Rd - 201 School Only,  43.734663, -79.804951
+00013410,Conservation Dr at Carnforth Dr - 201 School Only,  43.733140, -79.806585
+00013470,Wanless Dr e/of Van Kirk Dr,  43.718753, -79.821471
+00013480,McLaughlin Rd s/of Wanless Dr,  43.715103, -79.823740
+00013610,Edenbrook Hill Dr opp Queen Mary Dr,  43.693843, -79.806612
+00013620,Edenbrook Hill Dr n/of Bovaird Dr,  43.691652, -79.803608
+00013630,Fletchers Creek Blvd s/of Bovaird Dr W,  43.690715, -79.802427
+00013650,Fletchers Creek Blvd at Binder Twine Trail,  43.687067, -79.797543
+00013660,Fletchers Creek Blvd opp Porchlight Rd,  43.685938, -79.793997
+00013675,Carnforth Dr at Ramsgate Crt - 201 School Only,  43.734256, -79.808981
+00013676,Carforth Dr at Lennox Crt - 201 School Only,  43.734811, -79.809935
+00013680,Williams Pky W e/of McLaughlin Rd N,  43.688803, -79.786687
+00013730,Vodden St W at Mill St N,  43.690033, -79.772855
+00013740,Vodden St W at Main St N,  43.692655, -79.769668
+00013860,McLaughlin Rd at Charolais Blvd,  43.660158, -79.748793
+00013870,McLaughlin Rd S at 8351 McLaughlin Rd S,  43.663159, -79.752884
+00013880,McLaughlin Rd S n/of Elgin St,  43.664354, -79.754436
+00013895,McLaughlin Rd S n/of Curtis Dr,  43.665555, -79.756153
+00013900,McLaughlin Rd at Harold St,  43.668404, -79.760023
+00013910,McLaughlin Rd S at John Knox Christian School,  43.671560, -79.764321
+00013920,McLaughlin Rd S at Corona Gate,  43.672638, -79.765763
+00013930,Flower City Community Campus Route 1/1A/3A/57 Stop,  43.671368, -79.769836
+00013935,McLaughlin Rd S n/of Bufford Dr,  43.674693, -79.768574
+00013940,McLaughlin Rd S at Queen St W,  43.675838, -79.770087
+00013950,McLaughlin Rd n/of Dusty Lane,  43.677695, -79.772615
+00013960,McLaughlin Rd N at Denison Ave,  43.678636, -79.773886
+00013970,McLaughlin Rd N opp Campbell Dr,  43.680767, -79.776820
+00013980,McLaughlin Rd opp Flowertown Ave,  43.682301, -79.778884
+00013990,McLaughlin Rd N at 9381 McLaughlin Rd N,  43.684458, -79.781789
+00013995,McLaughlin Rd N opp 9500 McLaughlin Rd N,  43.685420, -79.783091
+00014000,McLaughlin Rd n/of Brookview Rd,  43.686370, -79.784369
+00014010,McLaughlin Rd s/of Williams Pky,  43.688249, -79.786895
+00014030,McLaughlin Rd N btwn Williams Pky and Red Maple Dr,  43.690196, -79.789522
+00014040,McLaughlin Rd s/of Red Maple Dr,  43.691352, -79.791061
+00014050,McLaughlin Rd N opp Homestead Townhouses,  43.694859, -79.795829
+00014060,McLaughlin Rd s/of Bovaird Dr,  43.695807, -79.797097
+00014070,McLaughlin Rd N opp Marycroft Crt,  43.697846, -79.799779
+00014080,McLaughlin Rd N at Lowry Dr,  43.701125, -79.804280
+00014085,McLaughlin Rd btwn Lowry Dr & Sandalwood Pkwy,  43.703801, -79.807901
+00014090,McLaughlin Rd s/of Sandalwood Pky,  43.706401, -79.811382
+00014100,McLaughlin Rd N at Potters Wheel Gate,  43.709401, -79.815585
+00014110,McLaughlin Rd N n/of Van Scott Dr,  43.713910, -79.821760
+00014135,Tournament Dr at Bissell,  43.725092, -79.817970
+00014140,Tournament Dr at Cresthaven Rd,  43.725844, -79.819308
+00014150,Cresthaven Rd at Zachary Dr - School Only,  43.725935, -79.822829
+00014151,Brinkley Dr at Buffridge Trail - School Only,  43.729536, -79.821468
+00014158,Brinkley Dr at Mapleshade Dr,  43.729033, -79.822370
+00014160,Brinkley Dr e/of Creekwood Dr,  43.727828, -79.823747
+00014170,Cresthaven Rd opp Baccarat Cres (S),  43.728231, -79.826134
+00014190,Robertson Davies Dr at Sundridge St,  43.731166, -79.829537
+00014200,Robertson Davies Dr opp Twin Willow Cres,  43.732412, -79.832178
+00014210,Robertson Davies Dr at Collingwood Ave,  43.733483, -79.833883
+00014220,Collingwood Ave at 21 Collingwood Ave,  43.734565, -79.833086
+00014230,Collingwood Ave at Hurontario St,  43.737272, -79.829999
+00014235,Hurontario St at Mayfield Rd,  43.733942, -79.825552
+00014240,Hurontario St s/of Mayfield Rd,  43.732503, -79.823542
+00014270,Hurontario St btwn Mayfield Rd & Brinkley Dr,  43.731163, -79.821707
+00014280,Hurontario St n/of Brinkley Dr,  43.730532, -79.820781
+00014370,McLaughlin Rd N at Earlsbridge Blvd,  43.713770, -79.822088
+00014380,McLaughlin Rd N opp Potters Wheel Gate,  43.709673, -79.816455
+00014390,McLaughlin Rd n/of Sandalwood Pky,  43.706760, -79.812358
+00014396,McLaughlin Rd btwn Sandalwood Pkwy & Lormel Gate,  43.703890, -79.808392
+00014400,McLaughlin Rd N at Lormel Gate,  43.701253, -79.804915
+00014410,McLaughlin Rd N at Marycroft Crt,  43.698003, -79.800472
+00014420,McLaughlin Rd n/of Bovaird Dr,  43.696125, -79.797939
+00014430,McLaughlin Rd N at Homestead Townhouses,  43.694974, -79.796411
+00014440,McLaughlin Rd n/of Red Maple Dr,  43.691823, -79.792143
+00014450,McLaughlin Rd n/of Williams Pky,  43.688498, -79.787632
+00014470,McLaughlin Rd at Brookview Rd,  43.686799, -79.785308
+00014480,McLaughlin Rd N at 9500 McLaughlin Rd N,  43.685458, -79.783558
+00014490,McLaughlin Rd N at 9446 McLaughlin Rd N,  43.684405, -79.782056
+00014500,McLaughlin Rd at Flowertown Ave,  43.682404, -79.779367
+00014510,McLaughlin Rd N n/of Campbell Dr,  43.680917, -79.777364
+00014520,McLaughlin Rd N opp Amsterdam Cres,  43.680096, -79.776202
+00014530,McLaughlin Rd opp Denison Ave,  43.678537, -79.774084
+00014540,McLaughlin Rd N n/of Horwood Dr,  43.677746, -79.773021
+00014550,McLaughlin Rd N n/of Queen St W,  43.676557, -79.771460
+00014560,McLaughlin Rd S at FCCC Entrance,  43.674312, -79.768543
+00014580,McLaughlin Rd S opp Corona Gate,  43.672486, -79.765969
+00014590,McLaughlin Rd S at 109 McLaughlin Rd,  43.671235, -79.764262
+00014600,McLaughlin Rd at Brown's Ln,  43.668552, -79.760608
+00014610,McLaughlin Rd S opp Curtis Dr,  43.665345, -79.756191
+00014620,McLaughlin Rd S at Elgin St,  43.663708, -79.753967
+00014630,McLaughlin Rd s/of Charolais Blvd,  43.659975, -79.748909
+00014635,McLaughlin Rd S btwn Charolais Blvd & Steeles Ave,  43.657917, -79.746152
+00014690,W Morning Star Dr at Catalpa Rd,  43.720088, -79.643074
+00014700,Morning Star Dr opp Cambrett Dr,  43.717234, -79.645410
+00014710,W Morning Star Dr at Netherwood Rd,  43.716268, -79.645916
+00014720,Morning Star Dr W of Reindeer Dr,  43.714585, -79.646748
+00014730,Morning Star Dr e/of Manion Rd,  43.712573, -79.647765
+00014750,Morning Star - Zum Bovaird Stop NB,  43.710190, -79.650877
+00014760,N Airport Rd at Slough St,  43.712546, -79.653981
+00014770,N Airport Rd at Thamesgate Dr,  43.714753, -79.656948
+00014780,Airport Rd at Driver Rd,  43.720593, -79.664564
+00014790,Steeles - Zum Bovaird Station Stop NB,  43.723431, -79.668367
+00014800,Airport Rd n/of 407 Ramp,  43.729628, -79.676785
+00014820,Airport Rd btwn Intermodal Dr & Clark Blvd,  43.733769, -79.682381
+00014830,Airport Rd s/of Clark Blvd,  43.735731, -79.684928
+00014840,Airport Rd btwn Clark Blvd & Nevets Rd,  43.738779, -79.689107
+00014850,Airport Rd at Nevets Rd,  43.740657, -79.691564
+00014865,Airport Rd at Woodhill Centre (9105 Airport Rd),  43.745835, -79.698518
+00014870,Airport Rd at Maritime Ontario Blvd,  43.747309, -79.700497
+00014875,Airport Rd at 9263 Airport Rd,  43.749214, -79.703059
+00014890,Williams - Zum Bovaird Station Stop NB,  43.754132, -79.709664
+00014900,Airport Rd btwn Williams Pky E & Cottrelle Blvd,  43.756262, -79.712597
+00014905,Cottrelle - Zum Bovaird Station Stop NB,  43.759208, -79.716555
+00014906,Airport Rd at Triple Crown Dr,  43.760898, -79.718806
+00014910,Airport Rd at Castlemore Rd - Rte 30/35 ONLY,  43.762758, -79.721256
+00014915,Airport Rd at Mistymorning Dr,  43.765355, -79.724787
+00014920,Airport Rd n/of Humberwest Pkwy,  43.769352, -79.730224
+00014930,Airport Rd at Braydon Blvd,  43.772806, -79.734922
+00014940,Airport Rd at Brock Dr,  43.778648, -79.742841
+00014950,Airport Rd at Treeline Blvd,  43.780389, -79.745206
+00014960,Airport Rd at Countryside Dr,  43.782969, -79.748709
+00014970,Airport Rd s/of Lacoste Blvd,  43.786528, -79.753535
+00014980,Airport Rd s/of Mayfield Rd,  43.790917, -79.759413
+00014989,12101 Airport Rd,  43.793246, -79.762665
+00014990,Airport Rd n/of Davis Ln,  43.795168, -79.765203
+00015085,Goreway Dr s/of Luross Gate,  43.778521, -79.718913
+00015090,Goreway Dr at Paper Birch Rd,  43.776065, -79.715582
+00015105,Castlemore Rd w/of Goreway Dr,  43.772325, -79.712058
+00015110,Castlemore Rd e/of Crystall Hill Dr,  43.769918, -79.714829
+00015115,Castlemore Rd at Airport Rd,  43.763896, -79.722073
+00015120,Airport Rd s/of Bovaird Dr E,  43.762730, -79.721967
+00015125,Airport Rd s/of Triple Crown Dr,  43.760585, -79.719076
+00015130,North Park - Zum Bovaird Station Stop SB,  43.758815, -79.716722
+00015160,Williams - Zum Bovaird Station Stop SB,  43.752712, -79.708409
+00015162,Airport Rd at 9264 Airport Rd,  43.749385, -79.704030
+00015165,Airport Rd at 9250 Airport Rd,  43.747683, -79.701749
+00015170,Airport Rd n/of Queen St,  43.743711, -79.696474
+00015190,Airport Rd s/of Coventry Rd,  43.740258, -79.691689
+00015210,Airport Rd n/of Clark Blvd,  43.736208, -79.686244
+00015220,Airport Rd btwn Clark Blvd & Woodslea Rd,  43.734097, -79.683366
+00015240,Steeles - Zum Bovaird Station Stop SB,  43.723031, -79.668578
+00015250,Airport Rd n/of Production Rd,  43.720884, -79.665539
+00015260,S Airport Rd at Thamesgate Dr,  43.714859, -79.657702
+00015270,S Airport Rd at Slough St,  43.712449, -79.654169
+00015280,Morning Star Dr at Collett Rd,  43.710064, -79.649655
+00015290,Morning Star Dr at Lancaster Ave,  43.712863, -79.647308
+00015300,Morning Star Dr at Reindeer Dr,  43.714726, -79.646472
+00015310,E Morning Star Dr at Netherwood Rd,  43.716077, -79.645783
+00015320,Morning Star Dr at Cambrett Dr,  43.717313, -79.645172
+00015330,E Morning Star Dr at Catalpa Rd,  43.719881, -79.643053
+00015370,McMurchy Ave S at Keewatin Gate,  43.661726, -79.739173
+00015380,McMurchy Ave S n/of Pagebrook Crt,  43.663685, -79.741785
+00015390,Charolais Blvd w/of McMurchy Ave S,  43.664914, -79.744388
+00015400,Charolais Blvd w/of Keystone Dr,  43.663628, -79.745793
+00015410,Charolais Blvd at Bach Blvd,  43.662859, -79.746636
+00015420,Charolais Blvd e/of McLaughlin Rd,  43.660894, -79.748612
+00015430,Charolais Blvd w/of McLaughlin Rd,  43.659459, -79.750215
+00015440,Moffatt Ave at Plaxton Gate,  43.657768, -79.750066
+00015450,Moffatt Ave opp Banting Cres,  43.656419, -79.748593
+00015460,Moffatt Ave at Talon Gate,  43.654941, -79.748792
+00015470,Duggan Dr n/of Moffatt Ave,  43.652799, -79.751515
+00015480,Duggan Dr s/of Karen Crt,  43.653719, -79.754136
+00015500,Charolais Blvd w/of Duggan Dr,  43.653403, -79.757092
+00015510,Charolais Blvd at Torrance Woods,  43.652078, -79.758430
+00015513,S Chinguacousy Rd at Charolais Blvd,  43.650154, -79.759507
+00015515,Chinguacousy Rd btwn Charolais Blvd & Steeles Ave,  43.648731, -79.757565
+00015517,N Chinguacousy Rd at Charolais Blvd,  43.651162, -79.760129
+00015520,Chinguacousy Rd btwn Charolais Blvd & Drinkwater,  43.653104, -79.762895
+00015540,Drinkwater Rd at St. Augustine S.S.,  43.658359, -79.766158
+00015550,Drinkwater Rd e/of Lockwood Rd,  43.659563, -79.765260
+00015620,Queen St w/of Lockwood Rd,  43.668581, -79.778970
+00015630,Queen St W at Sobey's Entrance (WB),  43.668223, -79.779834
+00015650,Chinguacousy Rd at Burt Dr,  43.670159, -79.786244
+00015660,Chinguacousy Rd at Flowertown Ave,  43.673598, -79.790878
+00015670,Chinguacousy Rd n/of Major William Sharpe Dr,  43.676928, -79.795370
+00015680,Chinguacousy Rd n/of Williams Pky W,  43.682363, -79.802710
+00015690,Chinguacousy Rd n/of Olde Town Rd,  43.684446, -79.805705
+00015695,N Chinguacousy Rd at Bovaird Dr,  43.685889, -79.807686
+00015700,Chinguacousy Rd n/of Bovaird Dr,  43.687024, -79.809262
+00015710,Chinguacousy Rd opp Grovewood Dr,  43.688608, -79.811416
+00015720,Chinguacousy Rd opp Fandor Way,  43.691395, -79.815139
+00015730,Chinguacousy Rd at Duffield Rd,  43.692897, -79.817152
+00015735,Chinguacousy Rd btwn Duffield Rd and Sandalwood Pk,  43.694953, -79.819940
+00015740,Chinguacousy Rd s/of Sandalwood Pky,  43.696611, -79.822166
+00015750,Chinguacousy Rd at Grape Trail,  43.699468, -79.826005
+00015780,Brisdale Dr s/of Botavia Downs,  43.696529, -79.834329
+00015790,Brisdale Dr s/of El Camino Way,  43.694752, -79.831863
+00015800,Brisdale Dr n/of Sandalwood Pky,  43.693563, -79.830249
+00015810,Brisdale Dr s/of McCrimmon Dr,  43.691252, -79.827048
+00015820,Brisdale Dr opp Sandy Beach Rd,  43.689594, -79.824806
+00015835,Fairhill Ave w/of Brisdale Dr,  43.687590, -79.821350
+00015840,Brisdale Dr n/of Continental Rd,  43.687989, -79.820534
+00015845,Brisdale Dr at 120 Brisdale Dr,  43.687276, -79.818217
+00015850,Brisdale Dr at Grovewood Dr,  43.684845, -79.814834
+00015860,Brisdale Dr at Bovaird Dr W,  43.683579, -79.812599
+00015870,Worthington - Zum Bovaird Station Stop WB,  43.681027, -79.814538
+00015875,Bovaird Dr e/of Lagerfeld Dr,  43.673601, -79.821685
+00015880,Mount Pleasant GO Station Route 4C Stop,  43.674525, -79.821909
+00015895,Bovaird Dr e/of Ashby Field Rd,  43.673140, -79.821866
+00015900,Lake Louise - Zum Bovaird Station Stop EB,  43.680984, -79.813953
+00015910,Brisdale Dr n/of Bovaird Dr W,  43.683806, -79.812666
+00015920,Brisdale Dr s/of Grovewood Dr,  43.684830, -79.814572
+00015930,Brisdale Dr s/of Linderwood Dr,  43.686360, -79.816658
+00015940,Brisdale Dr s/of Fairhill Dr,  43.688097, -79.820575
+00016030,Chinguacousy Rd s/of Botavia Downs Dr,  43.701114, -79.828844
+00016040,Chinguacousy Rd opp Grape Trail,  43.699615, -79.826781
+00016050,Chinguacousy Rd n/of Sandalwood Pky,  43.696973, -79.823251
+00016070,Chinguacousy Rd at Fairhill Ave,  43.693156, -79.818080
+00016080,Chinguacousy Rd at Fandor Way,  43.691065, -79.815261
+00016090,Chinguacousy Rd n/of Grovewood Dr,  43.688653, -79.812004
+00016100,S Chinguacousy Rd at Bovaird Dr,  43.686408, -79.808933
+00016110,Chinguacousy Rd s/of Marotta Ave,  43.683642, -79.805169
+00016120,Chinguacousy Rd n/of Williams Pkwy,  43.682024, -79.802937
+00016130,Chinguacousy Rd n/of Valleyway Dr,  43.676571, -79.795542
+00016140,Chinguacousy Rd opp Flowertown Ave,  43.673722, -79.791647
+00016150,Chinguacousy Rd n/of Daviselm Dr,  43.670305, -79.787099
+00016170,Chinguacousy - Zum Queen West Station Stop EB,  43.666850, -79.780859
+00016250,Drinkwater Rd at Ready Crt (St. Augustine S.S.),  43.658270, -79.766349
+00016270,Chinguacousy Rd n/of Charolais Blvd,  43.652645, -79.762855
+00016280,Charolais Blvd at Moffatt Ave (W),  43.651593, -79.758618
+00016290,Charolais Blvd at Duggan Dr,  43.653481, -79.756801
+00016310,Duggan Dr s/of Matterdale Ave,  43.653601, -79.754245
+00016320,Moffatt Ave e/of Duggan Dr,  43.652851, -79.750857
+00016330,Moffatt Ave at Tait Blvd,  43.654528, -79.748989
+00016340,Moffatt Ave at Banting Cres,  43.656088, -79.748310
+00016350,Moffatt Ave at Charolais Blvd,  43.658379, -79.750834
+00016360,Charolais Blvd at McLaughlin Rd,  43.659744, -79.749526
+00016370,Charolais Blvd at Peelton Heights,  43.662346, -79.746915
+00016380,Charolais Blvd e/of Keystone Dr,  43.664087, -79.745027
+00016430,Mount Pleasant GO Station Route 60 Stop,  43.674458, -79.822664
+00016450,Bovaird Dr W e/of Pertosa Dr,  43.683293, -79.811408
+00016460,Chinguacousy - Zum Bovaird Station Stop EB,  43.686607, -79.807843
+00016468,Bovaird Dr at 831 Bovaird Dr W,  43.688171, -79.806176
+00016470,Bovaird Dr W e/of Fletchers Creek Blvd,  43.691751, -79.802232
+00016480,McLaughlin - Zum Bovaird Station Stop EB,  43.696252, -79.796914
+00016490,Bovaird Dr W e/of Royal Orchard Dr,  43.698533, -79.794302
+00016500,Bovaird Dr W at Gillingham Dr,  43.702838, -79.789750
+00016510,Main - Zum Bovaird Station Stop EB,  43.706446, -79.785766
+00016520,Bovaird Dr w/of Yellow Brick Rd,  43.708255, -79.783865
+00016530,Bovaird Dr E at Hinchley Wood Grove,  43.712369, -79.780002
+00016540,Kennedy - Zum Bovaird Station Stop EB,  43.716331, -79.775795
+00016550,Bovaird Dr E w/of Langston Dr,  43.718526, -79.773358
+00016560,Southlake - Zum Bovaird Station Stop EB,  43.721253, -79.769879
+00016565,Bovaird Dr E e/of Nasmith St,  43.730616, -79.759068
+00016570,Great Lakes Dr at Nautical Dr,  43.731140, -79.761122
+00016580,Great Lakes Dr btwn Nautical Dr & Guru Nanak St,  43.732365, -79.763209
+00016600,Bovaird Dr E btwn Nasmith St & Dixie Rd,  43.731720, -79.757841
+00016630,Bovaird Dr E e/of MacKay St,  43.738338, -79.750512
+00016635,Bovaird Dr E btwn Fernforest Dr & Bramalea Rd,  43.740070, -79.748602
+00016645,Bramalea Rd s/of Bovaird Dr E,  43.743671, -79.743495
+00016650,Bovaird Dr w/of Professor's Lake Pkwy,  43.748595, -79.739592
+00016665,Bovaird Dr btwn Professor's Lake Pkwy & Torbram Rd,  43.751592, -79.736841
+00016670,Torbram - Zum Bovaird Station Stop EB,  43.754742, -79.733222
+00016680,Bovaird Dr w/of Sunnyvale Gate,  43.757443, -79.730165
+00016690,Bovaird Dr E btwn Sunnyvale Gate & Airport Rd,  43.759999, -79.726178
+00016700,Airport Road - Zum Bovaird Station Stop EB,  43.762718, -79.722761
+00016710,Castlemore Rd e/of Airport Rd,  43.764171, -79.721012
+00016715,Castlemore Rd w/of Horizon St,  43.767621, -79.716790
+00016720,Castlemore Rd e/of Bayridge Dr,  43.769797, -79.714385
+00016740,Goreway Dr at Cottrelle Blvd,  43.770045, -79.707385
+00016750,Goreway Dr at 9658 Goreway Dr,  43.765667, -79.701461
+00016755,Goreway Dr at 9370 Goreway Dr,  43.760328, -79.694314
+00016760,Goreway Dr opp Yorkland Blvd,  43.758774, -79.692179
+00016770,Goreway Dr at 9186 Goreway Dr,  43.756914, -79.689683
+00016780,Goreway Dr s/of Queen St E,  43.752467, -79.683946
+00016785,Goreway Dr at Auction Lane,  43.751410, -79.682535
+00016790,Goreway Dr n/of Deerhurst Dr,  43.749380, -79.679759
+00016800,Goreway Dr opp Armthorpe Rd,  43.745050, -79.674095
+00016810,Goreway Dr opp 8495 Goreway Dr,  43.743322, -79.671759
+00016820,Goreway Dr at Intermodal Dr,  43.739625, -79.666960
+00016830,Goreway Dr btwn Hwy 407 Ramp & Steeles Ave E,  43.733562, -79.658943
+00016870,Goreway Dr s/of Brandon Gate (7560 Goreway Dr),  43.725101, -79.647496
+00016880,Goreway Dr s/of Brandon Gate (7500 Goreway Dr),  43.723335, -79.645049
+00016890,Westwood Mall Terminal Route 5 Stop,  43.721599, -79.640154
+00016910,Goreway Dr n/of Morning Star Dr (7475 Goreway Dr),  43.722986, -79.644261
+00016930,Goreway Dr n/of Brandon Gate,  43.725854, -79.648112
+00016940,Goreway Dr n/of Kenview Blvd,  43.730750, -79.654595
+00016970,Goreway Dr n/of Intermodal Dr,  43.739841, -79.666633
+00016980,Goreway Dr at 8495 Goreway Dr,  43.742998, -79.670708
+00016990,Goreway Dr at Armthorpe Rd,  43.744738, -79.673008
+00017000,Goreway Dr at btwn Armthorpe Rd & Deerhurst Dr,  43.747700, -79.676910
+00017010,Goreway Dr at Deerhurst Dr,  43.749167, -79.678851
+00017020,Goreway Dr opp Auction Lane,  43.751109, -79.681515
+00017025,Goreway Dr s/of Queen St,  43.752637, -79.683498
+00017030,Humberwest Pky n/of Queen St E,  43.753869, -79.685213
+00017035,Humberwest Pky at Goreway Dr,  43.754933, -79.687458
+00017040,Goreway Dr s/of Halliford Pl,  43.756555, -79.688893
+00017050,Goreway Dr at Yorkland Blvd,  43.758734, -79.691800
+00017060,Goreway Dr at 9400 Goreway Dr,  43.760726, -79.694556
+00017070,Goreway Dr opp 9658 Goreway Dr,  43.765816, -79.701379
+00017075,Goreway Dr n/of Cottrelle Blvd,  43.770524, -79.707765
+00017090,Airport Road - Zum Bovaird Station Stop WB,  43.762611, -79.723553
+00017100,Bovaird Dr E btwn Airport Rd & Mountainash Rd,  43.760286, -79.726476
+00017120,Torbram - Zum Bovaird Station Stop WB,  43.754069, -79.734670
+00017125,Bovaird Dr btwn Torbram Rd and Sunny Meadow Blvd,  43.751865, -79.737158
+00017130,Bovaird Dr w/of Sunny Meadow Blvd,  43.748868, -79.739960
+00017135,Brampton Civic Hospital - Zum Bovaird Stop WB,  43.746890, -79.741728
+00017145,Brampton Civic Hospital - Zum Bovaird Stop EB,  43.746860, -79.741131
+00017150,Bramalea - Zum Bovaird Station Stop WB,  43.744058, -79.744888
+00017155,Bovaird Dr E btwn Bramalea Rd & Fernforest Dr,  43.740804, -79.748436
+00017160,Bovaird Dr E w/of Fernforest Dr,  43.737782, -79.751756
+00017180,Bovaird Dr E at Great Lakes Dr,  43.730541, -79.759797
+00017220,Bovaird Dr E at Richvale Dr S,  43.719716, -79.772423
+00017230,Kennedy - Zum Bovaird Station Stop WB,  43.715386, -79.777406
+00017240,Bovaird Dr E at Conestoga Dr,  43.713417, -79.779518
+00017250,Bovaird Dr E w/of Sunforest Dr,  43.708391, -79.784304
+00017260,Bovaird Dr E e/of Hurontario St,  43.706577, -79.786364
+00017270,Main - Zum Bovaird Station Stop WB,  43.705478, -79.787576
+00017280,Bovaird Dr W w/of Gillingham Dr,  43.703023, -79.790207
+00017290,Bovaird Dr W w/of Van Kirk Dr,  43.697781, -79.795834
+00017310,Bovaird Dr W w/of Edenbrook Hill Dr,  43.691035, -79.803712
+00017320,Chinguacousy - Zum Bovaird Station Stop WB,  43.685958, -79.809124
+00017330,Bovaird Dr W e/of Brisdale Dr,  43.683682, -79.811611
+00017400,W Finch Ave w/of Humber College Blvd,  43.734396, -79.610937
+00017430,W Finch Ave e/of Humberline Dr,  43.735175, -79.617215
+00017435,Humberline Dr opp Claireville Dr (S),  43.738103, -79.618141
+00017440,Humberline Dr at 307 Humberline Dr,  43.739821, -79.618936
+00017460,Humberline Dr opp Huddersfield Rd,  43.743400, -79.620590
+00017470,Humberline Dr opp Claireville Dr (N),  43.745909, -79.621824
+00017490,Albion Rd e/of Steinway Blvd,  43.748115, -79.628376
+00017500,Albion Rd e/of Codlin Cres,  43.747913, -79.632191
+00017520,N Albion Rd s/of Steeles Ave,  43.749698, -79.638919
+00017525,The Gore Rd n/of Highway 50,  43.758399, -79.644485
+00017530,The Gore Rd opp Manswood Cres (S),  43.761226, -79.648296
+00017540,The Gore Rd opp Manswood Cres (N),  43.763650, -79.651570
+00017545,The Gore Rd opp Kelways Circle,  43.764994, -79.653259
+00017550,The Gore Rd n/of Queen St,  43.766442, -79.655656
+00017555,The Gore Rd s/of Fogal Rd,  43.769367, -79.659158
+00017560,The Gore Rd s/of Ebenezer Rd,  43.771825, -79.662653
+00017563,The Gore Rd n/of Ebenezer Rd,  43.773063, -79.664257
+00017565,The Gore Rd s/of Tyler Ave,  43.775803, -79.667782
+00017568,The Gore Rd s/of Eastbrook Way,  43.777800, -79.670480
+00017605,Cottrelle Blvd e/of Westbrook Ave,  43.777084, -79.676822
+00017620,The Gore Rd s/of Panahill Dr,  43.782562, -79.677390
+00017623,The Gore Rd s/of Cottrelle Blvd,  43.779677, -79.672990
+00017625,The Gore Rd s/of Gardenbrooke Trail,  43.782810, -79.677238
+00017627,Castle Oaks w/of Literacy Dr,  43.789204, -79.681022
+00017628,The Gore Rd n/of Cottrelle Blvd,  43.780112, -79.674150
+00017629,The Gore Rd at Eastview Gate,  43.779400, -79.673124
+00017630,The Gore Rd n/of Eastview Gate,  43.777891, -79.671176
+00017675,Via Romano Way btwn Alfredo and Big Moe Cres,  43.778718, -79.658907
+00017680,Via Romano Way at Zia Dodda Cres,  43.780399, -79.660210
+00017690,Via Romano Way btwn Zia Dodda & Youngestar,  43.781720, -79.661881
+00017700,Via Romano Way s/of Rednor Dr,  43.783084, -79.663281
+00017740,The Gore Rd opp Fogal Rd,  43.769219, -79.659492
+00017745,The Gore Rd n/of Royton St,  43.770475, -79.661300
+00017750,The Gore Rd at Queen St,  43.766366, -79.656129
+00017753,The Gore Rd n/of Kelways Circle,  43.765119, -79.653958
+00017755,The Gore Rd n/of Manswood Cres (N),  43.763395, -79.651584
+00017760,The Gore Rd n/of Manswood Cres (S),  43.761755, -79.649332
+00017770,The Gore Rd n/of Hwy 50,  43.757814, -79.643769
+00017820,Humberline Dr n/of Huddersfield Rd,  43.743429, -79.620813
+00017821,Huddersfield Rd w/of Humberline Dr,  43.742907, -79.623010
+00017822,Claireville Dr s/of Huddersfield Rd,  43.741757, -79.625984
+00017823,Claireville Dr at 61 Claireville Dr,  43.739933, -79.625146
+00017824,Claireville Dr at South of 61 Claireville Dr,  43.738484, -79.624095
+00017825,Claireville Dr at 35 Claireville Dr,  43.737240, -79.621780
+00017826,Claireville Dr at 25 Claireville Dr,  43.737936, -79.618811
+00017830,Humberline Dr at 310 Humberline Dr,  43.740483, -79.619529
+00017840,Humberline Dr n/of Claireville Dr (S),  43.738251, -79.618473
+00017853,Humber College Blvd s/of Humberline Dr,  43.731806, -79.608923
+00017855,E Finch Ave e/of Humberline Dr,  43.734847, -79.616937
+00017860,Finch Ave btwn Humberline Dr and Humber College Bl,  43.734476, -79.613816
+00017863,Humber College Blvd w/of Westmore Dr,  43.730777, -79.599601
+00017864,Humber College Blvd w/of Lynmount Rd,  43.731819, -79.596059
+00017865,Humber College Blvd w/of John Garland Blvd,  43.733592, -79.593795
+00017866,John Garland Blvd s/of Finch Ave W,  43.735602, -79.594667
+00017868,Finch Ave w/of Highway 27,  43.734060, -79.604115
+00017869,Finch Ave e/of Woodbine Downs Blvd,  43.733810, -79.606418
+00017870,E Finch Ave w/of Humber College Blvd,  43.734027, -79.610188
+00017900,Woodbine Downs Blvd s/of Carrier Dr,  43.737339, -79.607094
+00017910,Woodbine Downs Blvd at Finch Ave,  43.734138, -79.606709
+00017960,County Court Blvd opp Turtlecreek Blvd,  43.662763, -79.725973
+00017970,County Court Blvd opp Seminole Dr,  43.664241, -79.723870
+00017980,County Court Blvd opp Mossbank Dr (S),  43.663810, -79.721587
+00017990,County Court opp Havelock Dr (E),  43.661710, -79.720480
+00018000,County Court Blvd opp Havelock Dr (W),  43.660455, -79.721449
+00018010,County Court Blvd opp Ray Lawson Blvd,  43.658944, -79.723195
+00018020,Ray Lawson Blvd e/of Malta Ave,  43.656710, -79.725664
+00018021,Ray Lawson Blvd e/of Cherrytree Dr (E),  43.656687, -79.725331
+00018030,Ray Lawson Blvd opp Cherrytree Dr (W),  43.654435, -79.728097
+00018031,Ray Lawson Blvd at Cherrytree Dr (W),  43.654469, -79.727750
+00018040,Ray Lawson Blvd at Timberlane Dr,  43.653284, -79.732414
+00018045,Ray Lawson Blvd at Windmill Blvd - 206 School Only,  43.649893, -79.737586
+00018050,Ray Lawson Blvd at McLaughlin Rd S,  43.651472, -79.736156
+00018053,McLaughlin Rd btwn Ray Lawson Blvd & Kingknoll Dr,  43.652505, -79.738049
+00018055,McLaughlin Rd s/of Sheridan College Dr,  43.653913, -79.739853
+00018060,McLaughlin Rd S s/of Ray Lawson Blvd,  43.650602, -79.735991
+00018070,McLaughlin Rd S at Oaklea Blvd,  43.647993, -79.732500
+00018080,Oaklea Blvd at Pauline Vanier E.S.(56 Oaklea Blvd),  43.646531, -79.733871
+00018100,Oaklea Blvd opp Rodwell Crt,  43.646087, -79.737627
+00018110,Ray Lawson Blvd at Stalbridge Ave,  43.646154, -79.739601
+00018120,Ray Lawson Blvd at Hickory Wood Jr. E.S.,  43.645693, -79.742438
+00018130,Ray Lawson Blvd at Kingknoll Dr,  43.644386, -79.744714
+00018135,Kingknoll Dr n/of Ray Lawson Blvd,  43.644545, -79.745605
+00018150,Kingknoll Dr opp Pennsylvania Ave,  43.646770, -79.747148
+00018170,Kingknoll Dr / Tulip Ave,  43.649432, -79.744753
+00018171,Kingknoll Dr e/of Ortona Dr,  43.650151, -79.744248
+00018175,Kingknoll Dr btwn Creditstone Rd & Pennsylvania Av,  43.647459, -79.746962
+00018180,Kingknoll Dr w/of Windmill Blvd,  43.651506, -79.743115
+00018190,Kingknoll Dr at 45 Kingknoll Dr (w/of McLaughlin),  43.653275, -79.741217
+00018205,Sheridan Rt 53 WB Stop,  43.656442, -79.740551
+00018290,Central Park Dr n/of Hanover Rd,  43.722177, -79.724262
+00018300,Central Park Dr n/of Howden Blvd,  43.724836, -79.727029
+00018310,Central Park Dr e/of Hilldale Cres (W),  43.726374, -79.727756
+00018370,Bramalea Rd n/of Trillium Crt,  43.740591, -79.738900
+00018380,Bramalea Rd at Professor's Lake Pky,  43.741536, -79.740157
+00018425,Bovaird Dr e/of Sunny Meadow Blvd,  43.749794, -79.739275
+00018430,Sunny Meadow Blvd s/of Thunderbird Trail,  43.750370, -79.740928
+00018440,Sunny Meadow Blvd s/of Peter Robertson Blvd,  43.751681, -79.741752
+00018540,Fernforest Dr opp Kimberly Cres (S),  43.741494, -79.754287
+00018550,Fernforest Dr at Softneedle Ave,  43.739289, -79.753081
+00018560,MacKay St N s/of Bovaird Dr E,  43.737630, -79.750503
+00018570,Mackay St N s/of Middleton Way,  43.736462, -79.748493
+00018580,Mackay St N at Mayberry Crt,  43.735736, -79.747250
+00018590,Mackay St N at Ashton Cres,  43.735325, -79.745490
+00018600,Mackay St N opp Morley Cres (S),  43.735246, -79.743929
+00018610,Mackay St S at Mangrove Rd,  43.734403, -79.741308
+00018630,Mackay St S at Maitland St,  43.733307, -79.737456
+00018640,Mackay St S n/of Mayfair Cres,  43.732067, -79.735343
+00018660,Williams Pky E opp Mansfield St (W),  43.727327, -79.739715
+00018670,Williams Pky E opp Mansfield St (E),  43.728898, -79.737316
+00018680,Dixie Rd s/of Williams Pky E,  43.724933, -79.741796
+00018690,Dixie Rd at Lascelles Blvd,  43.723228, -79.739508
+00018700,Dixie Rd opp Crescent Hill Dr (S),  43.721061, -79.736547
+00018710,Dixie Rd at Howden Blvd,  43.719402, -79.734370
+00018720,Dixie Rd at Hazelwood Dr,  43.718208, -79.732758
+00018730,Dixie Rd at Hillside Dr (n/of Queen St E),  43.716109, -79.730022
+00018740,Dixie Rd at Lisa St,  43.713347, -79.726415
+00018870,Hurontario St s/of Perth St,  43.727992, -79.816726
+00018885,Hurontario St s/of Roycrest St,  43.730397, -79.820099
+00018920,Mayfield Rd opp Summer Valley Dr,  43.736164, -79.822183
+00018930,Mayfield Rd w/of Inder Heights Dr,  43.740521, -79.817654
+00018940,Mayfield Rd w/of Kennedy Rd,  43.743348, -79.814669
+00018950,Kennedy Rd N s/of Kenpark Ave,  43.741911, -79.812274
+00018960,Kennedy Rd N at Carnforth Dr,  43.738572, -79.807720
+00018970,Kennedy Rd N opp Christie Dr,  43.737268, -79.805923
+00019060,Sandalwood Pkwy w/of Kennedy Rd,  43.727864, -79.793488
+00019070,Kennedy Rd N opp Piedmont Dr,  43.725764, -79.790272
+00019080,Kennedy Rd N opp Heart Lake Medical Bldg,  43.724146, -79.788020
+00019090,Kennedy Rd N at Ruth Ave,  43.723020, -79.786494
+00019100,Kennedy Rd N btwn Ruth Ave & Wexford Rd,  43.721024, -79.783763
+00019110,Kennedy Rd N at Wexford Rd,  43.719507, -79.781711
+00019120,Kennedy Rd n/of Bovaird Dr,  43.716266, -79.777378
+00019130,Kennedy Rd N btwn Bovaird Dr E & Centre St N,  43.713689, -79.773852
+00019140,Kennedy Rd N at Centre St N,  43.711669, -79.771202
+00019150,Kennedy Rd N btwn Centre St N & Williams Pky E,  43.709789, -79.768588
+00019160,Kennedy Rd n/of Williams Pky,  43.708471, -79.766922
+00019170,Kennedy Rd N at Linkdale Rd,  43.706142, -79.763755
+00019180,Kennedy Rd at Vodden St,  43.702714, -79.759125
+00019190,Kennedy Rd N opp Centennial Mall Private Entrance,  43.701408, -79.757375
+00019200,Kennedy Rd N at Edgemont Dr,  43.700032, -79.755547
+00019210,Kennedy Rd N at McCaul St,  43.698765, -79.753844
+00019220,Kennedy Rd N at Church St E,  43.697750, -79.752485
+00019230,Kennedy Rd S s/of Queen St E,  43.695192, -79.749143
+00019240,Kennedy Rd S s/of Eastern Ave,  43.693340, -79.746606
+00019250,S Kennedy Rd S at Orenda Rd,  43.692361, -79.745272
+00019260,Kennedy Rd n/of Clarence St,  43.689892, -79.742022
+00019270,Kennedy Rd S at Research Rd,  43.687994, -79.739425
+00019280,Kennedy Rd S at Dean St,  43.686851, -79.737877
+00019290,Kennedy Rd S at Tullamore Crt (Tullamore Nursing),  43.684991, -79.735370
+00019300,Kennedy Rd S s/of Tullamore Crt,  43.683713, -79.733642
+00019310,Kennedy Rd S at Chamney Crt,  43.682276, -79.731730
+00019320,Kennedy Rd s/of Chamney Crt,  43.681153, -79.730235
+00019330,Kennedy Rd S s/of Rambler Dr,  43.678763, -79.727026
+00019340,Kennedy Rd S at 365 Kennedy Rd S,  43.677296, -79.725066
+00019350,Kennedy Rd n/of Steeles Ave,  43.676309, -79.723769
+00019360,Kennedy Rd S s/of Steeles Ave E,  43.674920, -79.721916
+00019370,Kennedy Rd S at Hartford Trail,  43.672711, -79.718161
+00019372,Kennedy Rd S at Brampton Golf Club (7700 Kennedy),  43.669734, -79.714209
+00019375,Kennedy Rd at 7580 Kennedy Rd,  43.667935, -79.711814
+00019378,Kennedy Rd opp 7580 Kennedy Rd,  43.667707, -79.711027
+00019390,Kennedy Rd S opp Secretariat Court,  43.659340, -79.700225
+00019400,Kennedy Rd S at Gibraltar Dr,  43.654700, -79.693940
+00019410,Kennedy Rd S at Admiral Blvd,  43.652701, -79.691348
+00019420,Kennedy Rd S at Courtneypark Dr E,  43.647760, -79.684679
+00019440,Courtneypark Dr e/of Innovator Dr,  43.644990, -79.686641
+00019450,Courtneypark Dr btwn Innovator Dr and Edwards Bl,  43.642162, -79.688843
+00019455,Courtneypark Dr at Edwards Blvd,  43.639930, -79.691358
+00019490,Hurontario St n/of Ambassador Dr,  43.639766, -79.697400
+00019500,Hurontario St n/of Superior Blvd,  43.641732, -79.700061
+00019510,Hurontario St n/of Admiral Blvd,  43.644036, -79.703173
+00019530,Derry Rd at Edwards Blvd,  43.648414, -79.703339
+00019540,Derry Rd btwn Edwards Blvd and  Kenderry Gate,  43.650725, -79.700698
+00019550,Derry Rd at Kenderry Gate,  43.652078, -79.699342
+00019560,N Kennedy Rd S n/of Derry Rd,  43.656693, -79.696214
+00019565,Kennedy Rd S at Secretariat Crt,  43.658926, -79.699229
+00019567,S Kennedy Rd S n/of Derry Rd,  43.656437, -79.696367
+00019570,Kennedy Rd S at CAA Centre,  43.666680, -79.709597
+00019575,Kennedy Rd at 7725 Kennedy Rd,  43.669974, -79.714062
+00019610,Kennedy Rd S n/of Steeles Ave E,  43.676230, -79.723212
+00019620,Kennedy Rd S at 370 Kennedy Rd S,  43.677738, -79.725238
+00019630,Kennedy Rd opp Rambler Dr,  43.679023, -79.727019
+00019640,Kennedy Rd S n/of Rambler Dr,  43.680951, -79.729602
+00019650,Kennedy Rd S at Glidden Rd,  43.682130, -79.731177
+00019660,Kennedy Rd S opp Tullamore Rd,  43.684125, -79.733846
+00019670,Kennedy Rd S at Stafford Dr,  43.685561, -79.735787
+00019680,Kennedy Rd S opp Dean St (at 110 Kennedy Rd ),  43.687008, -79.737725
+00019690,Kennedy Rd S opp Research Rd (at 90 Kennedy Rd ),  43.687906, -79.738914
+00019700,Kennedy Rd s/of Clarence St,  43.689537, -79.741097
+00019710,Kennedy Rd S n/of Orenda Rd,  43.693019, -79.745783
+00019720,Kennedy Rd S at Eastern Ave,  43.693939, -79.747006
+00019730,Kennedy Rd S at Queen St E,  43.695344, -79.748798
+00019740,Kennedy Rd N opp Church St,  43.697629, -79.751934
+00019750,Kennedy Rd N opp Edgemont Dr,  43.700271, -79.755425
+00019760,Kennedy Rd N at Centennial Mall,  43.701558, -79.757130
+00019770,Kennedy Rd n/of Vodden St,  43.703186, -79.759346
+00019780,Kennedy Rd N at Townsend Gate,  43.705816, -79.762885
+00019790,Kennedy Rd s/of Williams Pky,  43.708356, -79.766266
+00019800,Kennedy Rd N n/of Williams Pky E,  43.709922, -79.768443
+00019810,Kennedy Rd N at Rutherford Rd N,  43.711603, -79.770600
+00019820,Kennedy Rd N btwn Rutherford Rd N & Bovaird Dr E,  43.713484, -79.773236
+00019830,Kennedy Rd s/of Bovaird Dr,  43.715657, -79.775979
+00019840,Kennedy Rd N at Notre Dame Ave,  43.719166, -79.780852
+00019850,Kennedy Rd N btwn Notre Dame Ave & Cochrane Ave,  43.721192, -79.783648
+00019860,Kennedy Rd N at Cochrane Ave,  43.722820, -79.785819
+00019870,Kennedy Rd N at Heart Lake Medical,  43.724124, -79.787586
+00019880,Kennedy Rd N at Piedmont Dr,  43.725734, -79.789823
+00019890,Kennedy Rd N n/of Piedmont Dr,  43.727067, -79.791622
+00019900,N Kennedy Rd at Sandalwood Pky,  43.727998, -79.792782
+00019928,Heart Lake Terminal Route 7 NB - Arrival,  43.727920, -79.798210
+00019930,Heart Lake Terminal Route 7 / 7A SB - Departure,  43.727939, -79.798234
+00019940,Kennedy Rd S at Ambassador Dr,  43.649809, -79.687449
+00020200,Bramalea Rd n/of Fleetwood Cres,  43.721962, -79.713914
+00020270,Queen St btwn Gateway Blvd & Airport Rd,  43.740380, -79.699158
+00020300,Queen St E e/of Delta Park Blvd,  43.746506, -79.692019
+00020310,Queen St w/of Auction Lane,  43.749832, -79.688064
+00020355,Chrysler Dr s/of Williams Pky E,  43.748287, -79.714160
+00020370,Hwy 7 w/of Roybridge Gate,  43.771787, -79.626013
+00020390,Hwy 7 e/of Hwy 27 EB,  43.773542, -79.619161
+00020400,Hwy 7 e/of Martin Grove Rd,  43.775921, -79.608659
+00020420,Hwy 7 at Kipling Ave,  43.778486, -79.597502
+00020430,Hwy 7 at Islington Ave EB,  43.780468, -79.589553
+00020450,Hwy 7 at (EB) Helen Station,  43.782840, -79.578866
+00020460,Hwy 7 at (EB) Pine Valley Station,  43.784200, -79.572199
+00020480,Hwy 7 at (EB) Ansley Grove Station,  43.787695, -79.555273
+00020500,Hwy 7 at (EB) Weston Station,  43.789596, -79.546402
+00020510,Hwy 7 at (WB) Commerce Station,  43.792083, -79.534404
+00020930,Hwy 7 at (EB) Commerce Station,  43.792380, -79.532665
+00020940,Hwy 7 at (WB) Weston Station,  43.789215, -79.548446
+00020960,Hwy 7 at (WB) Ansley Grove Station,  43.787511, -79.556975
+00020980,Hwy 7 at (WB) Pine Valley Station,  43.783988, -79.573933
+00020985,Hwy 7 at (WB) Helen Station,  43.782625, -79.580427
+00021010,Hwy 7 at Islington Ave WB,  43.780548, -79.590234
+00021020,Hwy 7 w/of Kipling Ave,  43.778903, -79.597045
+00021040,Hwy 7 at Martin Grove Rd,  43.776036, -79.609228
+00021060,Hwy 7 e/of Hwy 27 WB,  43.773557, -79.620324
+00021070,Hwy 7 e/of Vaughan Valley Blvd,  43.772439, -79.624919
+00021085,Queen St & Highway 50 eBus Charger,  43.766877, -79.650723
+00021100,Queen St E w/of Palleschi Dr,  43.765197, -79.661737
+00021135,Queen St e/of Sun Pac Blvd,  43.750946, -79.687392
+00021137,Queen St E at Maritime Ontario,  43.745823, -79.693447
+00021160,Queen St E at Canadian Tire,  43.740465, -79.699715
+00021200,Torbram Rd n/of Queen St E,  43.734883, -79.708062
+00021210,Bramalea Rd at Kensington Rd,  43.723254, -79.716016
+00022620,Bartley Bull Pkwy e/of Main St,  43.667860, -79.734793
+00022640,Bartley Bull Pky at Golf View Dr,  43.670382, -79.732269
+00022650,Bartley Bull Pky at Caldwell Cres (W),  43.672116, -79.729222
+00022660,Bartley Bull Pky at Orchard Dr,  43.673988, -79.726785
+00022670,Bartley Bull Pky opp Kilmanagh Crt,  43.675408, -79.726222
+00022680,Bartley Bull Pky at Rambler Dr,  43.677577, -79.728692
+00022690,Bartley Bull Pky s/of Robert Cres,  43.679334, -79.731476
+00022700,Bartley Bull Pky btwn Roberts Cres & Tullamore Rd,  43.681554, -79.733948
+00022710,Bartley Bull Pky at Tullamore Rd,  43.682312, -79.735576
+00022720,Harper Rd n/of Bartley Bull Pkwy,  43.680833, -79.737858
+00022730,Harper Rd at Jersey Ave,  43.682210, -79.740261
+00022740,Harper Rd s/of Cornwall Rd,  43.683429, -79.742379
+00022760,Sterne Ave n/of Eldomar Ave,  43.684391, -79.743643
+00022770,Sterne Ave at Clarence St,  43.685874, -79.745633
+00022780,Centre St at Hardwick Dr,  43.686598, -79.746809
+00022790,Centre St n/of Ardglen Dr,  43.687919, -79.749145
+00022800,Centre St S at John St,  43.690194, -79.753628
+00022810,Centre St s/of Wilson Ave,  43.691426, -79.755768
+00022820,Centre St N n/of Church St,  43.692887, -79.758267
+00022830,Centre St N at Woodward Ave,  43.693936, -79.760105
+00022840,Centre St N n/of Beech St,  43.696666, -79.762723
+00022850,Centre St N n/of Vodden St E,  43.698040, -79.764510
+00022860,Centre St N n/of Tolton (Sr. John A. McDonald PS),  43.699249, -79.766566
+00022875,Centre St N opp Prouse Dr,  43.702207, -79.770730
+00022880,Centre St N n/of Williams Pky E,  43.703827, -79.772913
+00022890,Centre St N at Claypine Trail,  43.706048, -79.771615
+00022900,Centre St N at Blackthorn Lane (N),  43.708265, -79.771825
+00022910,Centre St N opp Foster Cres,  43.709680, -79.772612
+00022920,Centre St N at Kennedy Rd N,  43.711381, -79.770978
+00022930,Rutherford Rd N e/of Kennedy Rd N,  43.712236, -79.770089
+00022940,Rutherford Rd at Weybridge Trail (W),  43.713494, -79.768538
+00022950,Rutherford Rd N opp Wikander Way,  43.713595, -79.766416
+00022960,Rutherford Rd at Weybridge Trail (E),  43.713857, -79.763677
+00022970,Rutherford Rd opp Carl Dalli Ct,  43.712721, -79.760087
+00022980,Rutherford Rd N at Bruce Beer Dr (S),  43.709452, -79.757554
+00022990,Rutherford Rd N opp Century Gardens Park,  43.707975, -79.756684
+00023000,S Rutherford Rd n/of Vodden St,  43.707010, -79.754762
+00023010,Rutherford Rd N at Reigate Ave,  43.705910, -79.750199
+00023020,Rutherford Rd n/of Madoc Dr,  43.704466, -79.747806
+00023030,Rutherford Rd n/of Archdekin Dr,  43.702860, -79.744642
+00023040,Queen St E w/of Hwy 410 Ramp ( at Burger King ),  43.703170, -79.740688
+00023058,Queen St w/of Dixie Rd,  43.713638, -79.729076
+00023070,Peel Centre Dr e/of BCC Entrance (opp ROP Bldg),  43.717339, -79.723411
+00023140,Team Canada Dr btwn Knightsbridge & Peel Cente Dr,  43.717650, -79.719575
+00023150,Peel Centre Dr at Region of Peel Bldg.,  43.718550, -79.722318
+00023180,Queen St E w/of Hwy 410 (Petro Canada),  43.703861, -79.740470
+00023190,Rutherford Rd N n/of Queen St E,  43.702254, -79.742905
+00023200,Rutherford Rd N n/of Archdekin Dr (S),  43.702996, -79.744509
+00023210,Rutherford Rd s/of Madoc Dr,  43.704396, -79.747285
+00023220,Rutherford Rd N at Herkley Dr,  43.706221, -79.750375
+00023230,Rutherford Rd s/of Vodden St,  43.706955, -79.754044
+00023235,N Rutherford Rd n/of Vodden St,  43.707542, -79.755621
+00023250,Rutherford Rd N at Archdekin Dr (N),  43.709673, -79.757438
+00023260,Rutherford Rd n/of Carl Dalli Ct,  43.712928, -79.759991
+00023265,Rutherford Rd N btwn Williams Pky & Wikander Way,  43.714315, -79.762461
+00023270,Rutherford Rd N w/of Thorson Gate,  43.713679, -79.764687
+00023290,Rutherford Rd e/of Winterfold Dr,  43.713864, -79.767642
+00023300,Rutherford Rd N at Kennedy Rd N,  43.711925, -79.770700
+00023310,Centre St N at Foster Cres,  43.709645, -79.772831
+00023320,Centre St N s/of Dawson Cres,  43.708112, -79.771927
+00023330,Centre St N opp Claypine Trail,  43.706134, -79.771782
+00023340,Centre St N at Williams Pky E,  43.703439, -79.772686
+00023350,S Centre St at Linkdale Rd,  43.701613, -79.770212
+00023360,Centre St N at Tolton Dr,  43.698814, -79.765877
+00023370,Centre St N at Vodden St E,  43.697458, -79.764039
+00023390,Centre St N at Scott St,  43.694067, -79.760579
+00023400,Centre St N at Church St,  43.692600, -79.758031
+00023410,Centre St N at Queen St E,  43.690848, -79.754997
+00023430,Centre St S at Haslemere Ave,  43.687904, -79.749667
+00023440,Centre St n/of Hardwick Dr,  43.686883, -79.747406
+00023450,Sterne Ave s/of Clarence St,  43.685535, -79.745424
+00023460,Sterne Ave at Eldomar Ave,  43.684175, -79.743584
+00023480,Harper Rd n/of Golding Ave,  43.683194, -79.742220
+00023490,Harper Rd opp Jersey Ave,  43.682262, -79.740598
+00023500,Harper Rd at Bartley Bull Pky,  43.680609, -79.737705
+00023510,Bartley Bull Pky opp Tullamore Rd,  43.682152, -79.735896
+00023520,Bartley Bull Pky btwn Tullamore Rd & Roberts Cres,  43.681499, -79.734080
+00023530,Bartley Bull Pky at Roberts Cres,  43.680049, -79.732463
+00023540,Bartley Bull Pky at Watson Cres,  43.678839, -79.731113
+00023550,Bartley Bull Pky at Caledon Cres,  43.677465, -79.728722
+00023560,Bartley Bull Pky s/of Kilmanagh Crt,  43.675222, -79.726336
+00023570,Bartley Bull Pky opp Orchard Dr,  43.674261, -79.726625
+00023580,Bartley Bull Pky opp Caldwell Cres (W),  43.672379, -79.729075
+00023590,Bartley Bull Pky at Erindale Cres,  43.671002, -79.730691
+00023600,W Bartley Bull Pky at Bartley Bull Pky,  43.670525, -79.733391
+00023610,Bartley Bull Pkwy at Main St S,  43.668885, -79.734048
+00023635,Williams Pky e/of Murray St,  43.697633, -79.778835
+00023840,Central Park Dr at Bramalea Rd,  43.729402, -79.724686
+00023880,Central Park Dr at Hilldale Cres (E),  43.729000, -79.725544
+00023890,Central Park Dr at Hilldale Cres (W),  43.726173, -79.728052
+00023900,Central Park Dr s/of Howden Blvd,  43.723767, -79.726294
+00023910,Central Park Dr s/of Hanover Rd,  43.721034, -79.723103
+00024260,Jordan Blvd at Jayfield Rd,  43.739942, -79.727017
+00024430,S Jordan Blvd at Williams Pky,  43.738641, -79.725683
+00024830,Vodden St E at Ken Whillans Dr,  43.694522, -79.767531
+00024840,Vodden St w/of Centre St,  43.697552, -79.764311
+00024850,Vodden St E at Post Rd,  43.698843, -79.762875
+00024855,Vodden St E at Cumberland Dr,  43.701046, -79.760485
+00024860,Vodden St w/of Kennedy Rd,  43.702217, -79.759065
+00024870,Vodden St w/of Hansen Rd,  43.703880, -79.757290
+00024880,Vodden St w/of Rutherford Rd,  43.706805, -79.754401
+00024890,Vodden St E e/of Robwill Crt,  43.707836, -79.753264
+00024900,Vodden St E w/of Archdekin Dr,  43.709843, -79.750947
+00024910,Vodden St E at 399 Vodden St E,  43.711296, -79.749248
+00024920,Vodden St E e/of Lansdowne Dr,  43.713036, -79.744585
+00024930,Vodden St E at Laurelcrest St,  43.714253, -79.742371
+00024940,Vodden St E at Howden Blvd,  43.716291, -79.741712
+00024980,Howden Blvd e/of Hedgeson Crt (Howden Rec Centre),  43.722311, -79.730324
+00024990,Howden Blvd w/of Heathcliffe Square,  43.723700, -79.728331
+00025030,Central Park Dr at Gleneaden Crt,  43.731830, -79.721927
+00025050,Central Park Dr opp Greenbriar Rec Centre,  43.735185, -79.715658
+00025060,Central Park Dr at Torbram Rd,  43.738204, -79.713008
+00025080,Corporation Dr at Bramkay St,  43.740272, -79.710355
+00025090,Chrysler Dr n/of Corporation Dr,  43.743568, -79.707448
+00025095,Chrysler Dr at 255 Chrysler Dr,  43.744977, -79.709366
+00025120,Chrysler Dr at Williams Pky E,  43.748523, -79.714059
+00025130,Williams Pkwy at 1995 Williams Pkwy,  43.751504, -79.710815
+00025140,Williams Pky E at Airport Rd,  43.753497, -79.708398
+00025150,Williams Pky E at Spar Dr,  43.754586, -79.707172
+00025160,Williams Pky E at 2021 Williams Pky E,  43.756971, -79.704441
+00025170,Williams Pky E w/of Sun Pac Blvd,  43.759083, -79.702008
+00025175,Williams Pkwy at Sun Pac Blvd,  43.760359, -79.700553
+00025180,Sun Pac Blvd at 10 Sun Pac Blvd.,  43.759311, -79.698226
+00025320,Williams Pkwy at 2500 Williams Pkwy,  43.758759, -79.702810
+00025330,Williams Pky E at 2150 Williams Pky E,  43.756398, -79.705506
+00025340,W Williams Pky at Automatic Rd,  43.754638, -79.707596
+00025350,W Williams Pky E at Airport Rd,  43.752994, -79.709506
+00025360,Williams Pky E at Chrysler Dr,  43.749114, -79.714600
+00025370,Chrysler Dr at Bramtree Crt,  43.746279, -79.711419
+00025375,Chrysler Dr at 395 Chrysler Dr,  43.746401, -79.711255
+00025380,Chrysler Dr at 250 Chrylser Dr,  43.744889, -79.709554
+00025390,Chrysler Dr at Corporation Dr,  43.743194, -79.707352
+00025400,Corporation Dr at Precidio Crt,  43.740771, -79.710003
+00025410,Corporation Dr at Torbram Rd,  43.738836, -79.712568
+00025415,Central Park Dr btwn Greenmount and Torbram Rd,  43.737565, -79.713994
+00025420,Central Park Dr at Greenbriar Rec Centre,  43.735699, -79.715427
+00025440,Central Park Dr btwn Grenoble Blvd & Glenforest Rd,  43.731759, -79.722345
+00025450,Central Park Dr e/of Bramalea Rd,  43.730118, -79.724264
+00025480,Howden Blvd at Hunt Club Dr,  43.724043, -79.727847
+00025490,Howden Blvd at Horton Cres (W),  43.722493, -79.730485
+00025500,Howden Blvd e/of Highview Trail,  43.720879, -79.731858
+00025530,Vodden St E w/of Howden Blvd,  43.716312, -79.741922
+00025535,Vodden St E at Leeward Dr,  43.714903, -79.742399
+00025540,Vodden St E w/of Lakeridge Dr,  43.713227, -79.745438
+00025550,Vodden St E at Hwy 410,  43.712106, -79.748600
+00025560,Vodden St E at Archdekin Dr,  43.710250, -79.750785
+00025570,Vodden St E at Century Gardens,  43.708367, -79.752971
+00025580,Vodden St e/of Rutherford Rd,  43.707294, -79.754216
+00025590,Vodden St e/of Hansen Rd,  43.704412, -79.757049
+00025600,Vodden St e/of Kennedy Rd,  43.703225, -79.758335
+00025610,Vodden St E w/of Kennedy Rd N,  43.702127, -79.759573
+00025620,Vodden St E at Garfield Cres (E),  43.700693, -79.761163
+00025640,Vodden St e/of Centre St,  43.697976, -79.764140
+00025650,Vodden St E opp Ken Whillans Dr,  43.694600, -79.767776
+00025700,Sun Pac Blvd at Ward Rd,  43.757986, -79.696528
+00025710,Sun Pac Blvd at Progress Crt,  43.756039, -79.693974
+00025720,Sun Pac Blvd btwn Progress Crt & Exchange Dr,  43.754704, -79.692164
+00025740,Sun Pac Blvd btwn Exchange Dr & Progress Crt,  43.754702, -79.691870
+00025750,Sun Pac Blvd opp Progress Crt,  43.756488, -79.694281
+00025760,Sun Pac Blvd opp Ward Rd,  43.758169, -79.696508
+00025770,Sun Pac Blvd s/of Williams Pkwy,  43.760084, -79.698967
+00025840,Mount Pleasant GO Station  Route 29/ 215 Stop,  43.674516, -79.822201
+00025890,Williams Pky W at Chinguacousy Rd,  43.681427, -79.802774
+00025900,Williams Pky W at Withers Way,  43.682906, -79.799580
+00025910,Williams Pky W at Oxtail Lane,  43.682919, -79.794791
+00025920,Williams Pkwy W e/of Fletchers Creek Blvd,  43.684759, -79.790409
+00025950,E Williams Pky W at Vodden St,  43.690693, -79.784504
+00025960,Williams Pky W w/of Burton Park,  43.693990, -79.781027
+00025980,Williams Pky w/of Murray St,  43.697180, -79.778918
+00025990,Williams Pky at Main St,  43.698499, -79.777498
+00026000,Williams Pky E at Elderwood Place,  43.701316, -79.773847
+00026010,Williams Pky E w/of Centre St N,  43.702829, -79.772400
+00026020,Williams Pky E btwn Centre St N & Kennedy Rd N,  43.705547, -79.769540
+00026030,Williams Pky w/of Kennedy Rd,  43.708133, -79.766708
+00026040,Williams Pkwy btwn Kennedy Rd & Rutherford Rd,  43.710507, -79.764108
+00026050,Williams Pky w/of Rutherford Rd,  43.713279, -79.761063
+00026060,Williams Pky opp Southlake Blvd,  43.714091, -79.758113
+00026070,E Williams Pky w/of Hwy 410,  43.714062, -79.755189
+00026075,Williams Pky E e/of Hwy 410,  43.717075, -79.749893
+00026080,Williams Pkwy w/of Howden Blvd,  43.719957, -79.746845
+00026090,Williams Pky E at Dixie Rd,  43.724957, -79.742608
+00026100,Williams Pky E at Mansfield St (W),  43.726838, -79.739977
+00026110,Williams Pky E at Mansfield St (E),  43.728486, -79.737571
+00026120,Williams Pky E btwn Mansfield St and Mackay St S,  43.730028, -79.734691
+00026150,Williams Pky E e/of Bramalea Rd,  43.734310, -79.729630
+00026155,Williams Pkwy e/of Glenridge Rd,  43.736310, -79.727322
+00026160,Williams Pky E at Grenoble Blvd,  43.738326, -79.725352
+00026170,Williams Pky E at Graymar Rd,  43.740967, -79.723049
+00026180,Williams Pky E at Torbram Rd,  43.743421, -79.720947
+00026190,Williams Pky E at Bramtree Crt,  43.746015, -79.717801
+00026200,Williams Pky E w/of Chrysler Dr,  43.748444, -79.715005
+00026450,Williams Pky E opp Bramtree Crt,  43.746583, -79.717653
+00026460,Williams Pky E w/of Torbram Rd,  43.743754, -79.720986
+00026470,Williams Pky E opp Graymar Rd,  43.741309, -79.723139
+00026480,Williams Pky E w/of Jordan Blvd,  43.738266, -79.725767
+00026490,Williams Pky E at Chinguacousy S.S.,  43.736810, -79.727164
+00026500,Williams Pky E w/of Bramalea Rd,  43.733798, -79.730629
+00026540,Williams Pky E w/of Dixie Rd,  43.725109, -79.742811
+00026550,Williams Pkwy w/of North Park Dr,  43.720079, -79.747206
+00026552,Williams Pky at GO Carpool Parking Lot,  43.716962, -79.750391
+00026570,Williams Pky at Southlake Blvd,  43.714330, -79.757434
+00026580,Williams Pky e/of Rutherford Rd,  43.713802, -79.760693
+00026590,Williams Pkwy btwn Rutherford Rd & Kennedy Rd,  43.711035, -79.763957
+00026600,Williams Pky e/of Kennedy Rd,  43.708825, -79.766368
+00026605,Williams Pkwy btwn Kennedy Rd & Centre St,  43.705705, -79.769824
+00026610,Williams Pky E e/of Centre St N,  43.703704, -79.771997
+00026620,Williams Pky E at Baronwood Crt,  43.701089, -79.774533
+00026630,Williams Pky w/of Main St,  43.698572, -79.777822
+00026650,Williams Pky W at Harridine Rd,  43.695907, -79.780289
+00026655,Williams Pky W w/of Harridine Rd,  43.694443, -79.781009
+00026660,Williams Pky W w/of Railway Crossing,  43.693015, -79.782304
+00026700,Williams Pky W opp Oxtail Lane,  43.683161, -79.794712
+00026710,Williams Pky W e/of Whitewash Way,  43.683474, -79.797026
+00026720,Williams Pky W at Whitewash Way,  43.683306, -79.798986
+00026730,Williams Pky W w/of Chinguacousy Rd,  43.681657, -79.802950
+00026735,Williams Pky W btwn Whitewash Way & Chinguacousy,  43.682887, -79.800895
+00026790,County Court South - Zum Main Station Stop NB,  43.659121, -79.723637
+00026792,HWY 407 Park and Ride,  43.652177, -79.711583
+00026800,County Court North - Zum Main Station Stop NB,  43.662216, -79.727771
+00026807,Hurontario St at Longside Dr,  43.643707, -79.703220
+00026810,Hurontario St at Kingsway Dr,  43.647342, -79.708150
+00026815,Hurontario St at Derry Rd (Zum),  43.646173, -79.706549
+00027000,The Gore Rd opp Strathdale Rd,  43.784955, -79.680279
+00027010,The Gore Rd n/of Castle Oaks Crossing,  43.787436, -79.683410
+00027013,The Gore Rd opp Castlemore School,  43.789934, -79.686862
+00027020,The Gore Rd s/of Castlemore Rd,  43.791810, -79.689370
+00027040,Castlemore Rd w/of Bloom Dr,  43.794120, -79.687039
+00027045,Castlemore Rd w/of Gardenbrooke Tr,  43.796528, -79.684240
+00027050,Gardenbrooke Tr s/of Snowpass St,  43.795716, -79.682743
+00027080,Castle Oaks Cross at Cardinal Ambrozic S.S.,  43.788107, -79.681968
+00027200,The Gore Rd s/of Strathdale Rd,  43.784360, -79.679903
+00027205,Gardenbrooke Tr s/of Academy Dr,  43.794121, -79.681612
+00027206,Gardenbrooke Tr n/of Bliss St,  43.793331, -79.680646
+00027207,Gardenbrooke Tr n/of Castle Oaks Cross,  43.791249, -79.678844
+00028005,Superior Blvd e/of Hurontario St,  43.641728, -79.698548
+00028007,Edwards Blvd n/of Superior Blvd,  43.643874, -79.697572
+00028010,Edwards Blvd n/of Admiral Blvd,  43.645576, -79.700112
+00028012,Longside Dr e/of Maritz Dr,  43.641398, -79.704934
+00028014,Maritz Dr n/of Skyway Dr,  43.639676, -79.703574
+00028016,Skyway Dr w/of Hurontario St,  43.640108, -79.700431
+00028020,Edwards Blvd at Capital Crt,  43.646968, -79.701368
+00028030,Edwards Blvd at Derry Rd,  43.648550, -79.702865
+00028040,Edwards Blvd btwn Export Blvd & Statesman Dr,  43.650127, -79.706723
+00028050,Edwards Blvd at Statesman Dr,  43.651083, -79.708259
+00028060,Hurontario St at Courtneypark Dr - NB (Zum Main),  43.637827, -79.694764
+00028070,Hurontario St at Derry Rd - NB (Zum Main),  43.645828, -79.705565
+00028075,Hurontario St at Eglinton Ave - NB (Zum Main),  43.607447, -79.653539
+00028080,Hurontario St at Bristol Rd - NB (Zum Main),  43.614466, -79.663173
+00028085,Hurontario St at Matheson Blvd - NB (Zum Main),  43.619233, -79.669661
+00028090,Hurontario St at Britannia Rd - NB (Zum Main),  43.626277, -79.679223
+00028110,Hurontario St at Courtneypark Dr - SB (Zum Main),  43.637231, -79.694567
+00028120,Hurontario St at Britannia Rd - SB (Zum Main),  43.625232, -79.678440
+00028130,Hurontario St at Matheson - SB (Zum Main),  43.619533, -79.670732
+00028140,Hurontario St at Bristol Rd - SB (Zum Main),  43.614501, -79.663854
+00028150,Hurontario St at Eglinton Ave - SB (Zum Main),  43.605981, -79.652147
+00028180,City Centre Transit Terminal - Platform L,  43.594021, -79.647347
+00028190,City Centre Transit Terminal - Arrival,  43.593406, -79.647906
+00030012,Commuter Dr n/of Signal Lane,  43.677275, -79.824659
+00030015,Mount Pleasant Village - Route 23 Stop,  43.675501, -79.821880
+00030020,Bleasdale Ave s/of Clenston Rd,  43.677819, -79.823201
+00030025,Bleasdale Ave s/of Haverty Tr,  43.678849, -79.826298
+00030030,Bleasdale Ave s/of Creditview Rd,  43.679400, -79.827904
+00030035,Creditview Rd s/of Fairhill Ave,  43.681875, -79.827295
+00030100,Brampton Gateway Terminal Route 4/4C/104 Stop,  43.664950, -79.734601
+00030101,Brampton Gateway Terminal Route 53 Stop,  43.665191, -79.734310
+00030102,Brampton Gateway Terminal Route 11/511/511C WB,  43.665420, -79.734069
+00030106,Brampton Gateway Terminal Route 57 Stop,  43.665258, -79.734394
+00030107,Brampton Gateway Terminal Route 3/3A Stop,  43.665436, -79.734216
+00030108,Brampton Gateway Terminal Route 11/11A EB Stop,  43.665614, -79.734039
+00030109,Brampton Gateway Terminal Route 511/511C EB,  43.665820, -79.733960
+00030110,Brampton Gateway Terminal Route 502 NB Stop,  43.666027, -79.733956
+00030111,Brampton Gateway Terminal Route 2 NB Stop,  43.666280, -79.733988
+00030112,Brampton Gateway Terminal Route 52 Stop,  43.666454, -79.734319
+00030113,Brampton Gateway Terminal Route 54 / 199 Stop,  43.666673, -79.734587
+00030117,Brampton Gateway Terminal Route 2/502 SB,  43.666184, -79.733628
+00040030,Cottrelle Blvd w/of Redwillow Rd,  43.773078, -79.700656
+00040035,Cottrelle Blvd at Eastway St - School Only,  43.762457, -79.711633
+00040036,Cottrelle Blvd at Dwyer Dr - School Only,  43.760267, -79.714164
+00040037,Cottrelle Blvd e/of Airport Rd - School Only,  43.759015, -79.715728
+00040040,Cottrelle Blvd w/of Valleycreek Dr,  43.772155, -79.704167
+00040050,Cottrelle Blvd at Goreway Dr,  43.770263, -79.706897
+00040070,Sandalwood Pky w/of Cedarcliff Trail,  43.766232, -79.746227
+00040080,Sandalwood Pky E e/of Pine Landing Trail,  43.766351, -79.739954
+00040090,Sandalwood Pky w/of Mountainash Rd,  43.766428, -79.737664
+00040094,Sandalwood Pky at Soaring Rock Crt,  43.767555, -79.734446
+00040100,Sandalwood Pky E at Ice Fields Rd,  43.767848, -79.732816
+00040105,Sandalwood Pky E at Airport Rd,  43.768314, -79.730953
+00040120,Sandalwood Pky E at Revelstoke (w/of Airport Rd),  43.768236, -79.732050
+00040130,Sandalwood Pky E at Hidden Peak Dr,  43.767956, -79.734008
+00040140,Sandalwood Pky e/of Mountainash Rd,  43.766896, -79.737201
+00040150,Sandalwood Pky E at Pine Landing Trail,  43.766633, -79.740268
+00040160,Sandalwood Pky e/of Cedarcliff Trail,  43.766615, -79.745650
+00040170,Sandalwood Pky e/of Torbram Rd,  43.765532, -79.748410
+00040180,Sandalwood Pky E at Sugarcane Ave,  43.763379, -79.751163
+00040190,Sandalwood Pky E at Chapparal Dr,  43.761766, -79.752420
+00040195,Sandalwood Pky E at Blackcherry Lane,  43.759794, -79.753234
+00040200,Sandalwood Pky E at Sunny Meadow Blvd,  43.757672, -79.754481
+00040210,Sandalwood Pky e/of Queen Mary Dr,  43.704817, -79.814670
+00040220,Sandalwood Pky W btwn Queen Mary Dr & Edenbrook H,  43.701003, -79.818505
+00040230,Sandalwood Pky e/of Edenbrook Hill Dr,  43.699551, -79.819789
+00040240,Sandalwood Pky w/of Chinguacousy Rd,  43.696377, -79.823740
+00040250,Sandalwood Pky W at St. Edmund Campion,  43.694344, -79.829138
+00040253,Sandalwood Pkwy w/of Brisdale Dr,  43.693086, -79.830514
+00040255,Sandalwood Pkwy e/of Crown Victoria Dr,  43.691228, -79.832774
+00040257,W Sandalwood Pkwy w/of Sunnyview Rd,  43.689947, -79.834213
+00040260,Sandalwood Pky W at Fidelity Ave,  43.695130, -79.827455
+00040270,Sandalwood Pky W at Virtues Ave,  43.695530, -79.825599
+00040280,E Sandalwood Pky at Chinguacousy Rd,  43.696364, -79.823132
+00040290,Sandalwood Pky w/of Edenbrook Hill Dr,  43.698938, -79.820072
+00040300,Sandalwood Pky W btwn Sheepberry Tr & Queen Mary,  43.700560, -79.818455
+00040330,Brisdale Dr s/of Sugarhill Dr,  43.700057, -79.836894
+00040340,Brisdale Dr n/of Sugarhill Dr,  43.700110, -79.836754
+00040350,Brisdale at Jessop Dr,  43.697455, -79.835363
+00040360,Brisdale Dr opp Jessop Dr (at Buick Blvd),  43.697571, -79.835770
+00040370,Queen Mary Dr at Earlsbridge Blvd,  43.710997, -79.823998
+00040380,Queen Mary Dr at Kanata Rd,  43.709219, -79.821373
+00040390,Queen Mary Dr opp Echoridge Dr,  43.707713, -79.819311
+00040395,Queen Mary Dr n/of Thimbleberry St,  43.705812, -79.817535
+00040400,Queen Mary Dr at Sandalwood Pky W,  43.704463, -79.815204
+00040410,Van Scott Dr at Wandering Trail Dr,  43.714895, -79.819965
+00040420,Van Scott Dr at Brambirch Cres,  43.714638, -79.820021
+00040440,Earlsbridge Blvd at McLaughlin Rd N,  43.713328, -79.821774
+00040450,Earlsbridge Blvd at Queen Mary Dr,  43.711266, -79.823506
+00040460,Earlsbridge Blvd e/of Queen Mary Dr,  43.711300, -79.823312
+00040470,Earlsbridge Blvd at Lockburn Cres,  43.708261, -79.823617
+00040480,Earlsbridge Blvd at Clarion Rd,  43.707630, -79.824231
+00040490,Earlsbridge Blvd e/of Cipriano Crt,  43.706848, -79.824856
+00040510,Earlsbridge Blvd e/of Edenbrook Hill Dr,  43.705878, -79.825930
+00040520,Earlsbridge Blvd at Florence Dr,  43.702985, -79.827850
+00040555,Creditview Rd s/of Sandalwood Pky,  43.688405, -79.835217
+00040560,Creditview Rd s/of McCrimmon Dr,  43.685500, -79.831299
+00040561,Creditview Rd n/of Fairhill Ave,  43.682471, -79.827785
+00040562,Creditview Rd n/of Bleasdale Ave,  43.679816, -79.828221
+00040563,Creditview Rd btwn Bleasdale Ave & Veterans Dr,  43.677604, -79.829353
+00040564,Ganton Heights opp Bevington Rd,  43.676470, -79.826326
+00040566,Ganton Heights w/of Commuter Dr,  43.676794, -79.824713
+00040610,Creditview Rd n/of McCrimmon Dr,  43.686224, -79.831841
+00040620,Creditview Rd n/of Sandalwood Pkwy,  43.689247, -79.835926
+00040625,E Sandalwood Pkwy w/of Sunnyview Rd,  43.690722, -79.832888
+00040627,Sandalwood Pkwy at Brisdale Dr,  43.693143, -79.830026
+00040630,Creditview Rd n/of El Camino Way,  43.691342, -79.838788
+00040660,Ray Lawson Blvd at Mavis Rd,  43.642686, -79.746519
+00040670,Clementine Dr w/of Mavis Rd,  43.642980, -79.750636
+00040680,Clementine Dr n/of Nathaniel Cres,  43.642072, -79.752800
+00040690,Clementine Dr at Maddybeth Cres,  43.642962, -79.754847
+00040700,Clementine Dr at Steeles Ave W,  43.644175, -79.756742
+00040710,Mavis Rd s/of Clementine Dr,  43.643100, -79.749606
+00040715,Ray Lawson Blvd e/of Mavis Rd,  43.642545, -79.746301
+00040720,McLaughlin Rd s/of Kingknoll Dr,  43.653569, -79.739986
+00040725,McLaughlin Rd btwn Kingknoll Dr & Ray Lawson Blvd,  43.652322, -79.738250
+00040750,Mountainash Rd opp Ice Fields Rd,  43.766149, -79.737163
+00040770,Mountainash Rd n/of Sandalwood Pky,  43.766883, -79.737647
+00040780,Mountainash Rd at Rockstep Crt,  43.769077, -79.739236
+00040860,Heart Lake Rd n/of Birchcliffe Dr,  43.734679, -79.778737
+00040870,Heart Lake Rd at Copperfield Rd,  43.731597, -79.774573
+00040875,Heart Lake Rd s/of New Pines Trail,  43.725691, -79.771058
+00040880,Sandalwood Pky E btwn Fernforest Dr and Pinecone W,  43.751102, -79.761828
+00040885,Heart Lake Rd at Bovaird Dr,  43.722613, -79.771285
+00040890,Van Kirk Dr n/of Sandalwood Pkwy,  43.709526, -79.810692
+00040900,Creditview Rd n/of Buick Blvd,  43.692986, -79.841053
+00040910,Creditview Rd n/of Crown Victoria Dr,  43.695292, -79.844165
+00040920,Wanless Dr w/of Thornbush Blvd,  43.697921, -79.844313
+00040930,Brisdale Dr s/of Wanless Dr,  43.701725, -79.839141
+00040940,Chinguacousy Rd s/of Queen St,  43.666008, -79.781202
+00040950,Chinguacousy Rd s/of Bonnie Braes Dr,  43.660876, -79.774088
+00040960,Chinguacousy Rd s/of Dusk Dr,  43.655959, -79.767415
+00040970,N Chinguacousy Rd at Queen St,  43.666330, -79.780859
+00040980,Chinguacousy Rd n/of Sterritt Dr,  43.661804, -79.774663
+00040982,Chinguacousy Rd btwn Drinkwater & Sterritt,  43.659371, -79.771405
+00040984,Wanless Dr e/of Thornbush Blvd,  43.698695, -79.843869
+00040985,Chinguacousy Rd btwn Sterritt Dr & Queen St,  43.663750, -79.777373
+00040988,Creditview Rd opp Crown Victoria Dr,  43.694556, -79.843628
+00040990,Creditview Rd s/of Buick Blvd,  43.692320, -79.840581
+00040995,Creditview Rd s/of Tribune Dr,  43.690623, -79.838254
+00041120,Aiport Rd btwn Sandalwood Pky & Bovaird Dr,  43.766333, -79.726719
+00041180,Sandalwood Pky E w/of Torbram Rd,  43.764781, -79.749442
+00041955,Maisonneuve Blvd n/of Leparc Rd,  43.794180, -79.752189
+00042000,Maisonneuve Blvd n/of Sofitel Rd,  43.793221, -79.750940
+00042010,Maisonneuve Blvd n/of Mount Royal Cir,  43.792015, -79.749284
+00042045,Sandalwood Pky opp Fidelity Ave,  43.695543, -79.826865
+00042050,Mount Royal Circle n/of Lacoste Blvd,  43.789801, -79.749389
+00042055,Lacoste Blvd e/of Leparc Rd,  43.788370, -79.751051
+00042060,Lacoste Blvd e/of Airport Rd,  43.787166, -79.753326
+00042070,Airport Rd s/of Countryside Dr,  43.782670, -79.748806
+00042080,Airport Rd at Yellow Avens Blvd,  43.778868, -79.743690
+00042085,Airport Rd at Camrose St,  43.777434, -79.741776
+00042090,Airport Rd at Eagle Plains Dr,  43.775611, -79.739323
+00042095,Airport Rd at Sandalwood Pky E,  43.769383, -79.730870
+00042100,Airport Rd at Stonecrest Dr,  43.773058, -79.735835
+00042150,Peter Robertson Blvd e/of Velvet Grass Ln,  43.748650, -79.744721
+00042160,Peter Robertson Blvd e/of Dusty Star Rd,  43.750677, -79.743076
+00042170,Sandalwood Pky W w/of McLaughlin Rd N,  43.706412, -79.812489
+00042205,Financial Dr s/of Steeles Ave W,  43.631666, -79.770001
+00042210,Financial Dr n/of Coastline Dr,  43.630741, -79.768869
+00042220,Financial Dr n/of Seapines St,  43.627624, -79.764540
+00042230,Financial Dr at Hallstone Rd,  43.626228, -79.762725
+00042250,Bramalea Rd s/of Hwy 407,  43.697274, -79.680466
+00042255,S Bramalea Rd n/of Drew Rd,  43.693877, -79.675912
+00042260,Bramalea Rd at 7655 Bramalea Rd,  43.696609, -79.679066
+00042270,Bramalea Rd at Drew Rd,  43.689905, -79.670519
+00042275,Bramalea Rd at Norampac (7447 Bramalea Rd),  43.692765, -79.673913
+00042280,N Bramalea Rd n/of Drew Rd,  43.690593, -79.670802
+00042290,Bramalea Rd at Boylen Rd,  43.687289, -79.666991
+00042295,Bramalea Rd s/of Logistics Dr,  43.687126, -79.666472
+00042300,Bramalea Rd at Derry Rd,  43.685139, -79.664011
+00042310,Derry Rd e/of Telford Way,  43.680296, -79.668808
+00042311,Telford Way at Tranmere Dr,  43.681031, -79.670070
+00042320,Tranmere Dr at 7075 Tranmere Dr,  43.684168, -79.666452
+00042330,Tranmere Dr at Boylen Rd,  43.686076, -79.667924
+00042335,Tranmere Dr n/of Gage Crt,  43.686789, -79.668838
+00042340,Tranmere Dr at Drew Rd,  43.688389, -79.670987
+00042395,Heart Lake Terminal Route 28/28A/201 Stop,  43.728052, -79.797909
+00042400,Hurontario St at 11975 Hurontario St,  43.733486, -79.824336
+00042980,S Airport Rd s/of Derry Rd,  43.701886, -79.640382
+00043011,Airport Rd s/of Hwy 409,  43.686005, -79.609114
+00043013,N Airport Rd at American Dr,  43.689592, -79.622035
+00043015,N Airport Rd n/of American Dr,  43.691062, -79.625190
+00043017,Airport Rd s/of Orlando Rd,  43.692983, -79.627678
+00043019,Airport Rd at Orlando Rd,  43.694895, -79.630240
+00043021,Airport Rd s/of Northwest Dr,  43.696461, -79.632388
+00043023,N Airport Rd at Northwest Dr,  43.698821, -79.635524
+00043025,Airport Rd n/of Northwest Dr,  43.700560, -79.637905
+00043300,S Airport Rd at Northwest Dr,  43.699049, -79.636487
+00043303,Airport Rd at Silver Dart Rd,  43.695015, -79.631217
+00043305,Airport Rd s/of Silver Dart,  43.692972, -79.628273
+00043307,S Airport Rd at American Dr,  43.689184, -79.621808
+00043309,Airport Rd at Jetliner Rd,  43.685767, -79.607308
+00044000,Fernforest Dr opp Hartwell Gate,  43.754031, -79.769496
+00044002,S Fernforest Dr s/of Abitibi Lake Dr,  43.757245, -79.775015
+00044005,Fernforest Dr n/of Father Tobin Rd,  43.756538, -79.773338
+00044010,Father Tobin Rd at Fairservice Dr (w/of Bramalea),  43.757928, -79.770719
+00044020,Father Tobin Rd opp Moira Creek Dr,  43.753739, -79.776026
+00044030,Father Tobin Rd w/of Fernforest Dr,  43.756110, -79.773218
+00044033,Fernforest Dr n/of Kerrigan Dr,  43.755422, -79.771785
+00044040,Fernforest Dr at Hartwell Gate,  43.754026, -79.769826
+00044045,Fernforest Dr at Octillo Blvd,  43.752873, -79.767517
+00044047,Bramalea Rd btwn Father Tobin Rd & Dewside Dr,  43.758990, -79.764106
+00044050,Bramalea Rd at Dewside Dr,  43.757426, -79.761985
+00044060,Bramalea Rd n/of Sandalwood Pky,  43.754291, -79.757862
+00044061,Bramalea Rd btwn Dewside Dr & Father Tobin Rd,  43.759616, -79.764463
+00044065,Bramalea Rd at Father Tobin Rd,  43.761031, -79.766403
+00044080,Father Tobin Rd at Tundra Swan Rd,  43.772270, -79.754562
+00044090,Father Tobin Rd at Polar Bear Place,  43.773196, -79.753255
+00044110,Mountainash Rd at Good Hope Rd,  43.774087, -79.749181
+00044120,Mountainash Rd s/of Grey Whale Rd,  43.773144, -79.746225
+00044130,Mountainash Rd at Kamloops Dr,  43.771717, -79.742773
+00044140,Lexington Dr at Long Meadow Rd - 214,  43.774098, -79.700054
+00044150,Lexington Rd btwn Long Meadow & Calderstone - 214,  43.775364, -79.698163
+00044151,Lexington Ave e/of Calderstone Dr,  43.775669, -79.698082
+00044170,Cottrelle Blvd at Maple Valley St (w/of McVean Dr),  43.771797, -79.690439
+00044180,Cottrelle Blvd at Calderstone Rd,  43.771128, -79.693013
+00044190,Cottrelle Blvd at Prince Edward Blvd,  43.772277, -79.696166
+00044195,Cottrelle Blvd e/of Goreway Dr,  43.770335, -79.706357
+00044200,Cottrelle Blvd at Valleycreek Dr,  43.772081, -79.703738
+00044210,Mayfield Rd e/of Airport Rd,  43.791487, -79.759413
+00044220,The Gore Rd n/of Don Minaker Dr,  43.775942, -79.668557
+00044237,S The Gore Rd s/of Don Minaker Dr,  43.772959, -79.664555
+00044240,Williams Pky at Pertosa Dr,  43.680376, -79.804756
+00044243,Williams Pkwy n/of James Potter Rd,  43.674836, -79.806586
+00044245,Williams Pkwy e/of Valleyway Dr,  43.672183, -79.805593
+00044250,James Potter Rd w/of Williams Pky W,  43.674502, -79.806980
+00044260,James Potter Rd e/of Chudleigh Ave,  43.674104, -79.809488
+00044270,James Potter Rd e/of Georgian Rd,  43.673068, -79.813670
+00044280,James Potter Rd btwn Georgian Rd & Ashby Field Rd,  43.670997, -79.815961
+00044290,James Potter e/of Ashby Field Rd,  43.669172, -79.818961
+00044300,Ashby Field Rd s/of Fandango Dr,  43.670886, -79.820210
+00044303,Ashby Field Rd s/of Bovaird Dr,  43.672830, -79.821931
+00044310,Ashby Field Rd n/of Crumlin Cres (S),  43.671362, -79.820840
+00044315,Ashby Field Rd n/of James Potter Rd,  43.669499, -79.819728
+00044320,James Potter Rd w/of Alister Dr,  43.670273, -79.816349
+00044330,James Potter Rd w/of Creditview Dr,  43.672336, -79.814074
+00044340,James Potter Rd w/of Bonavista Dr,  43.673800, -79.810373
+00044350,James Potter Rd at Williams Pky E,  43.674176, -79.806876
+00044355,Williams Pky W n/of James Potter Rd,  43.675345, -79.806403
+00044360,Williams Pky opp Pertosa Dr,  43.679913, -79.804908
+00044370,S Financial Dr at Legendary Cir,  43.624327, -79.760127
+00044385,Financial Dr s/of Westbridge Dr,  43.616227, -79.752555
+00044390,Financial Dr at Meadowvale Blvd,  43.614536, -79.751383
+00044393,Financial Dr at Derry Rd,  43.611906, -79.749588
+00044400,Mississauga Rd at Meadowvale Blvd,  43.612132, -79.754679
+00044405,Mississauga Rd at 7333 Mississauga Rd (GSK Bldg),  43.614157, -79.757287
+00044406,Lisgar GO Station - Route 11/511 Stop,  43.591826, -79.788421
+00044410,Castlemore Rd e/of Valleycreek Dr,  43.776051, -79.707495
+00044420,Castlemore Rd e/of Redwillow Rd,  43.778622, -79.704482
+00044430,E Castlemore Rd w/of McVean Dr,  43.781654, -79.700892
+00044435,McVean Dr opp Moonland Rd,  43.780241, -79.697786
+00044440,McVean Dr at Lexington Rd,  43.777824, -79.694581
+00044445,McVean Dr opp Poppy Hills Rd,  43.775919, -79.692052
+00044450,McVean Dr s/of Cottrelle Blvd,  43.772822, -79.687950
+00044455,McVean Dr s/of Moonland Rd,  43.780091, -79.697112
+00044460,McVean Dr s/of Huntspoint Dr,  43.770976, -79.685509
+00044470,McVean Dr opp Dunegrass Way,  43.769085, -79.683041
+00044475,McVean Dr opp Riverstone Dr,  43.764967, -79.677443
+00044480,E Ebenezer Rd e/of McVean Dr,  43.762970, -79.673266
+00044490,Ebenezer Rd at Don Minaker Dr,  43.764565, -79.671439
+00044500,Ebenezer Rd at Attmar Dr,  43.767229, -79.668523
+00044510,Ebenezer Rd at Palleschi Dr,  43.770030, -79.665418
+00044520,Ebenezer Rd at The Gore Rd,  43.771576, -79.663631
+00044523,McVean Dr btwn Queen St & Ebenezer Rd,  43.762294, -79.673414
+00044525,McVean Dr n/of Riverstone Dr,  43.765134, -79.677250
+00044530,McVean Dr at Dunegrass Way,  43.769393, -79.683018
+00044535,McVean Dr n/of Islington Dr,  43.771756, -79.686121
+00044540,McVean Dr n/of Cottrelle Blvd,  43.773599, -79.688544
+00044545,McVean Dr s/of Poppy Hills,  43.775654, -79.691208
+00044550,McVean Dr opp Lexington Rd,  43.778139, -79.694505
+00044560,W Castlemore Rd w/of McVean Dr,  43.781975, -79.701119
+00044570,Castlemore Rd w/of Evergreen Ave,  43.778183, -79.705539
+00044580,Castlemore Rd at Goreway Dr-WB,  43.773223, -79.711020
+00044590,Goreway Dr at Luana Crt,  43.775905, -79.714927
+00044592,Goreway Dr at Luross Gt,  43.779289, -79.719614
+00044755,Heart Lake Rd n/of Bovaird Dr,  43.722259, -79.770278
+00044765,Heart Lake Rd s/of Brussels Ave,  43.734541, -79.778110
+00044770,Heart Lake Rd n/of Copperfield Rd,  43.731891, -79.774571
+00044775,Heart Lake Rd n/of Brussels Ave,  43.729770, -79.771690
+00044790,Conestoga Dr s/of Evalene Crt,  43.723211, -79.791369
+00044818,Ebenezer Rd e/of The Gore Rd,  43.772849, -79.662245
+00044820,Ebenezer Rd w/of Nexus Ave,  43.774063, -79.660847
+00044825,Westcreek Blvd btwn 80 and 100 Westcreek Blvd,  43.680848, -79.705005
+00044830,Westcreek Blvd btwn 150 and 200 Westcreek Blvd,  43.679111, -79.702946
+00044840,Westcreek Blvd n/of 201 Westcreek Blvd,  43.676983, -79.699815
+00044850,Westcreek Blvd opp 150 and 200 Westcreek Blvd,  43.679325, -79.702969
+00044860,Westcreek Blvd opp Steelwell Rd,  43.682608, -79.703856
+00044870,Sunny Meadow Blvd btwn Red River Dr & Shady Oak Ln,  43.756436, -79.750448
+00044880,Sunny Meadow Blvd at Mint Leaf Blvd,  43.756839, -79.752333
+00044890,Sunny Meadow Blvd at Feather Reed Way,  43.756916, -79.752982
+00044900,Sunny Meadow btwn Mint Leaf Blvd & Larkspur Rd,  43.756345, -79.750350
+00044910,Father Tobin Rd w/of Moldovan Dr,  43.769833, -79.757905
+00044920,Father Tobin Rd opp Sugarcane Ave,  43.767803, -79.759045
+00044930,Father Tobin Rd at Sunny Meadow Blvd,  43.766141, -79.761383
+00044945,Sunny Meadow Blvd n/of Resserville St,  43.767622, -79.765286
+00044950,Countryside Dr e/of Sunny Meadow Blvd,  43.768760, -79.766548
+00044960,Countryside Dr at Moldovan Dr,  43.771707, -79.763760
+00044995,S Torbram Rd at Sandalwood Pky,  43.765504, -79.749274
+0004500,Mayfield Secondary School,  43.773593, -79.781701
+00045070,Father Tobin Rd w/of Torbram Rd,  43.770777, -79.756650
+00045080,Father Tobin Rd e/of Tennant Dr,  43.768523, -79.758173
+00045090,Father Tobin Rd opp Pape Dr (Hewson P.S.),  43.766849, -79.760151
+00045110,Father Tobin Rd at Wall St,  43.763925, -79.763943
+00045120,Father Tobin Rd at Bramalea Rd,  43.761741, -79.766339
+00045150,Father Tobin Rd w/of Moira Creek Dr,  43.753655, -79.776293
+00045160,Father Tobin Rd e/of Dixie Rd,  43.752260, -79.778025
+00045170,Father Tobin Rd w/of Bramalea Rd,  43.760760, -79.767141
+00045175,Father Tobin Rd e/of Bramalea Rd,  43.761641, -79.766234
+00045180,Father Tobin Rd at Severin St,  43.763657, -79.764039
+00045185,Father Tobin Rd e/of Sunny Meadow Blvd,  43.766060, -79.761252
+00045186,Dixie Rd n/of Naperton Dr,  43.750555, -79.776515
+00045190,Dixie Rd opp Octillo Blvd,  43.748248, -79.773360
+00045200,Charolais Blvd at Chinguacousy Rd,  43.651066, -79.759552
+00045210,James Potter Rd at Solidarity Crt,  43.648233, -79.761339
+00045212,James Potter Rd opp Pefferlaw Cir,  43.647028, -79.760793
+00045220,James Potter Rd at Krakow St,  43.645443, -79.759421
+00045258,James Potter Rd at Charolais Blvd,  43.648724, -79.761497
+00045260,James Potter Rd btwn Pefferlaw Cir and Oblate Cres,  43.647107, -79.760531
+00045262,James Potter Rd at Arizona Dr,  43.645540, -79.759135
+00045270,Charolais Blvd w/of Chinguacousy Rd,  43.650198, -79.760103
+00045280,Castlemore Rd at Goreway Dr-EB,  43.772309, -79.711425
+00045290,Fernforest Dr s/of Father Tobin Rd,  43.756256, -79.772731
+00045505,Downtown Terminal Route 1/1A EB,  43.686739, -79.763001
+00045510,Downtown Terminal Route 1/1A WB /561 Stop,  43.686892, -79.763022
+00045520,S Downtown Terminal Rt 52 Stop,  43.687064, -79.762237
+00045528,Bramalea Terminal Route 1/1A WB - Departure,  43.719117, -79.720436
+00045533,Bramalea Terminal Route 1/1A EB - Departure,  43.718761, -79.720816
+00045538,N Bramalea Terminal Rt 18 NB,  43.719136, -79.720610
+00045543,Bramalea Terminal Route 18 SB Stop,  43.719021, -79.720749
+00045545,Bramalea Terminal Route 15/15A SB Stop,  43.718914, -79.720875
+00045550,Bramalea Terminal Route 15/15A NB Stop,  43.719243, -79.720496
+00045555,Bramalea Terminal Route 12 / 205 / 217,  43.718969, -79.720154
+00045560,Bramalea Terminal Route 9 WB/19/208 Stop,  43.718880, -79.720255
+00045565,Bramalea Terminal Route 9 EB/17/207 Stop,  43.718792, -79.720369
+00045570,Bramalea Terminal Route 10/16 Stop,  43.718694, -79.720483
+00045575,Bramalea Terminal Route 115 Stop,  43.718713, -79.720569
+00045580,Bramalea Terminal Route 13/20 Stop,  43.718980, -79.720278
+00045585,Bramalea Terminal Route 8 Stop,  43.719060, -79.720189
+00045590,Ganton Heights e/of Bevington Rd,  43.676741, -79.825811
+00045595,Ganton Heights e/of Stemford Rd,  43.676418, -79.827462
+00046000,Torbram Rd s/of Countryside Dr,  43.773870, -79.760568
+00046010,Torbram Rd s/of Father Tobin Rd,  43.770608, -79.756195
+00046020,Torbram Rd at Australia Dr,  43.767718, -79.752304
+00046050,Bramalea Rd s/of Father Tobin Rd,  43.760791, -79.766556
+00047000,Cottrelle Blvd e/of Redwillow Rd,  43.773047, -79.699450
+00047010,Cottrelle Blvd s/of Prince Edward Blvd,  43.772034, -79.696232
+00047020,Cottrelle Blvd w/of Huntspoint Dr,  43.771093, -79.694264
+00047021,Cottrelle Blvd e/of Huntspoint Dr - 214 ONLY,  43.770950, -79.692432
+00047030,Cottrelle Blvd w/of Maple Valley St,  43.771383, -79.690704
+00047040,Cottrelle Blvd at McVean Dr,  43.772642, -79.688776
+00047051,Cottrelle Blvd w/of Midsummer Dr,  43.774471, -79.685409
+00047060,Cottrelle Blvd w/of Westbrook Ave,  43.774898, -79.680648
+00047070,E Cottrelle Blvd e/of The Gore Rd,  43.780295, -79.673117
+00047080,E Cottrelle Blvd at Thorndale Rd,  43.781683, -79.671489
+00047090,E Cottrelle Blvd w/of Clarkway Dr,  43.783436, -79.667984
+00047100,E Cottrelle Blvd at Via Romano Way,  43.783678, -79.663962
+00047110,Clarkway Dr btwn Goreridge Cres & Brunetta Way,  43.781594, -79.661936
+00047120,Via Romano Way btwn Brunetta Way & Modesto Cr,  43.779316, -79.659527
+00047130,Ebenezer Rd at Maybrook Way,  43.776725, -79.657823
+00047140,Hwy 50 s/of Ebenezer Rd,  43.777909, -79.654921
+00047143,Highway 50 at 8950 Highway 50,  43.776167, -79.653932
+00047145,Highway 50 s/of Fogal Rd,  43.773076, -79.652218
+00047150,W Cottrelle Blvd at Clarkway Dr,  43.783889, -79.664269
+00047160,W Cottrelle Blvd w/of Clarkway Dr,  43.783534, -79.668767
+00047170,W Cottrelle Blvd at Thorndale Rd,  43.782408, -79.671150
+00047180,Cottrelle Blvd at The Gore Rd,  43.779690, -79.674247
+00047190,Cottrelle Blvd w/of Skyvalley Dr,  43.776510, -79.677917
+00047200,Cottrelle Blvd e/of Midsummer Dr,  43.775129, -79.680766
+00047210,Cottrelle Blvd at Midsummer Dr,  43.774652, -79.685703
+00047220,W Cottrelle Blvd e/of McVean Dr,  43.773533, -79.688029
+00047500,Clarkway Dr at 3918 Cottrelle Blvd,  43.784561, -79.663427
+00047510,Clarkway Dr n/of Passfield Tr,  43.785638, -79.663574
+00047520,N Clarkway Dr at Ugrasen St,  43.787899, -79.663793
+00047530,N Clarkway Dr at Bellchase Tr,  43.790824, -79.664700
+00047535,Clarkway Dr n/of Cottrelle Blvd,  43.784270, -79.663661
+00047536,Clarkway Dr n/of Clearfield Dr,  43.786247, -79.663945
+00047537,S Clarkway Dr at Oklahoma Dr,  43.788445, -79.664152
+00047538,S Clarkway Dr n/of Oklahoma Dr,  43.790104, -79.664536
+00047553,Castlemore Rd w/of Drummondville Dr,  43.798660, -79.681782
+00049000,Williams Pky e/of Personna Cir,  43.669110, -79.806256
+00049010,Williams Pky e/of Elbern Markell Dr,  43.663720, -79.811746
+00049020,Royalwest Dr s/of Williams Pkwy W,  43.659138, -79.812848
+00049030,Royalwest Dr s/of Beachville Cir,  43.656487, -79.810636
+00049040,Mississauga Rd n/of Beacon Hill Dr,  43.654356, -79.812149
+00049050,Mississauga Rd at Credit Ridge Commons,  43.655836, -79.814293
+00049070,Williams Pky e/of Elbern Markell Dr,  43.663909, -79.811106
+00049080,Williams Pky opp Brentwick Dr,  43.665113, -79.809796
+00049090,Williams Pky e/of Abbotsbury Dr,  43.669016, -79.805910
+00049100,Williams Pky at Valleyway Dr,  43.671330, -79.805046
+00050100,Downtown Terminal Zum Queen Stop,  43.686870, -79.762467
+00050102,Centre - Zum Queen Station Stop EB,  43.690953, -79.754373
+00050104,Kennedy - Zum Queen Station Stop EB,  43.695967, -79.748863
+00050106,Rutherford - Zum Queen Station Stop EB,  43.701453, -79.742624
+00050108,West - Zum Queen Station Stop EB,  43.709439, -79.733718
+00050110,Dixie - Zum Queen Station Stop EB,  43.715382, -79.727162
+00050112,Bramalea - Zum Queen Station Stop EB,  43.724972, -79.716576
+00050114,Finchgate - Zum Queen Station Stop EB,  43.728553, -79.712565
+00050116,Torbram - Zum Queen Station Stop EB,  43.734538, -79.705890
+00050118,Gateway - Zum Queen Station Stop EB,  43.738380, -79.701478
+00050120,Airport Road - Zum Queen Station Stop EB,  43.743893, -79.695058
+00050122,Goreway - Zum Queen Station Stop EB,  43.753586, -79.683614
+00050124,McVean - Zum Queen Station Stop EB,  43.761826, -79.672266
+00050126,Gore Zum Queen Stop EB,  43.765937, -79.654724
+00050128,Highway 50 - Zum Queen Stop EB,  43.767120, -79.647313
+00050150,Highway 50 - Zum Queen Station Stop WB,  43.767120, -79.649676
+00050152,Gore Zum Queen Stop WB,  43.765988, -79.656708
+00050154,McVean - Zum Queen Station Stop WB,  43.761528, -79.673772
+00050156,Goreway - Zum Queen Station Stop WB,  43.752459, -79.685609
+00050158,Airport Road - Zum Queen Station Stop WB,  43.742944, -79.696843
+00050160,Chrysler - Zum Queen Station Stop WB,  43.738194, -79.702309
+00050162,Torbram - Zum Queen Station Stop WB,  43.733374, -79.707822
+00050164,Glenvale - Zum Queen Station Stop WB,  43.727724, -79.714151
+00050166,Bramalea - Zum Queen Station Stop WB,  43.723989, -79.718285
+00050168,Dixie - Zum Queen Station Stop WB,  43.714308, -79.728958
+00050170,Laurelcrest - Zum Queen Station Stop WB,  43.708580, -79.735318
+00050172,Rutherford - Zum Queen Station Stop WB,  43.701541, -79.743109
+00050174,Kennedy - Zum Queen Station Stop WB,  43.695367, -79.750006
+00050176,Centre - Zum Queen Station Stop WB,  43.690964, -79.754764
+00050193,Bramalea Terminal- Zum Queen 501 WB-Departure,  43.719019, -79.720563
+00050198,Bramalea Terminal- Zum Queen 501 EB-Departure,  43.718887, -79.720727
+00051000,McLaughlin Rd n/of Gurdwara Gate,  43.648294, -79.732347
+00051020,McLaughlin Rd n/of Ray Lawson Blvd,  43.651549, -79.736725
+00051100,Kennedy - Zum Steeles Station Stop EB,  43.676199, -79.721745
+00051101,Kennedy - Zum Steeles Station Stop WB,  43.675124, -79.723551
+00051102,First Gulf - Zum Steeles Station Stop EB,  43.680964, -79.716446
+00051103,Rutherford - Zum Steeles Station Stop WB,  43.680313, -79.717849
+00051104,Tomken - Zum Steeles Station Stop EB,  43.690866, -79.705683
+00051105,West Drive - Zum Steeles Station Stop WB,  43.690065, -79.707133
+00051106,Dixie - Zum Steeles Station Stop EB,  43.695813, -79.700153
+00051107,Dixie - Zum Steeles Station Stop WB,  43.694648, -79.702146
+00051110,Torbram - Zum Steeles Station Stop EB,  43.714725, -79.678979
+00051111,Torbram - Zum Steeles Station Stop WB,  43.714029, -79.680455
+00051112,Airport Road - Zum Steeles Station Stop EB,  43.724305, -79.668113
+00051113,Airport Road - Zum Steeles Station Stop WB,  43.723292, -79.669948
+00051114,Goreway - Zum Steeles Station Stop EB,  43.733614, -79.657437
+00051115,Goreway - Zum Steeles Station Stop WB,  43.732831, -79.658904
+00051116,Finch - Zum Steeles Station Stop EB,  43.742042, -79.646615
+00051117,Finch - Zum Steeles Station Stop WB,  43.742528, -79.647898
+00055560,Bramalea Rd at Smart Centres,  43.770778, -79.779661
+00055565,EB Smart Centres - Walmart Plaza,  43.771727, -79.778715
+00055575,Bramalea Rd n/of Countryside Dr,  43.764443, -79.771510
+00090100,Dixie Rd at Countryside Dr,  43.754055, -79.781221
+00090300,Kennedy Rd N at Mayfield Rd - School Only,  43.743742, -79.813952
+00090400,Mayfield Rd at Kennedy Rd - School Only,  43.744277, -79.814289
+00090410,Inder Heights Dr at Eddystone Cr - 201 School Only,  43.737321, -79.812422
+00090415,Inder Heights Dr at Ravinder Crt - 201 School Only,  43.738729, -79.815927
+00090420,Inder Heights Dr opp Mohan Crt - 201 School Only,  43.736503, -79.813794
+00090425,Inder Heights Dr at Redtail Crt - 201 School Only,  43.737387, -79.815254
+00090500,Braidwood Lake Rd at Ridelle Crt - School Only,  43.726795, -79.811872
+00090600,Cresthaven Rd w/of Buffridge Trail - 202 School,  43.726807, -79.818851
+00090601,Van Kirk Dr n/of Wanless Dr,  43.718498, -79.821973
+00090610,Van Kirk Dr at Bramtrail Gate,  43.720774, -79.824473
+00090620,Van Kirk Dr at Game Creek Cres,  43.721983, -79.826461
+00090621,Van Kirk Dr at Perkins Dr,  43.722305, -79.827112
+00090630,Van Kirk Dr n/of Begonia Cres,  43.723972, -79.829138
+00090641,Van Kirk Dr s/of Mayfield Rd,  43.725903, -79.832397
+00090645,Van Kirk Dr at Mayfield Rd,  43.726027, -79.832335
+00090650,Cresthaven Rd at Hurontario St,  43.727896, -79.817431
+00090652,Cresthaven  Rd at Torada Crt,  43.725283, -79.821568
+00090660,Tournament Dr s/of Cresthaven Rd,  43.725489, -79.818873
+00090670,Tournament Dr at Masters Green Cres,  43.724453, -79.817091
+00090690,Christie Dr e/of Archer Crt - School Only,  43.740077, -79.802649
+00090695,Christie Dr at Iris Cres - School Only,  43.739515, -79.803061
+00090700,Christie Dr at Hacienda Crt - School Only,  43.738337, -79.804649
+00090800,Cresthaven Rd at Banington Cres,  43.726092, -79.823351
+00090801,Cresthaven Rd at Mayfield Rd - School Special,  43.729942, -79.828034
+00090900,Windmill Blvd at Steeles Ave W,  43.653530, -79.746588
+00090950,Windmill Blvd n/of Ortana Dr,  43.652748, -79.745595
+00091000,Ray Lawson Blvd w/of McLaughlin Rd S,  43.650766, -79.736459
+00091010,Ray Lawson Blvd opp Acadian Heights,  43.648042, -79.737545
+00091050,Ray Lawson Blvd w/of Woodsend Run,  43.645938, -79.740017
+00091100,Queen St W w/of Drinkwater Rd,  43.670077, -79.777261
+00091350,Queen St W e/of Major William Sharpe,  43.670675, -79.777034
+00091360,James Potter - Zum Queen West Station Stop WB,  43.662863, -79.785716
+00091365,Queen St W opp Angelgate Rd,  43.660969, -79.787841
+00091370,Creditview - Zum Queen West Station Stop WB,  43.656476, -79.792832
+00091375,Queen St opp Links Lane,  43.654256, -79.795260
+00091380,Queen St w/of Elbern Markell Dr,  43.651734, -79.797903
+00091600,Christie Dr e/of Kennedy Rd,  43.737742, -79.805287
+00091610,Kenpark Ave opp Starling Crt,  43.743460, -79.811299
+00091611,Kenpark Ave w/of Kingfisher Crt - 202 School Only,  43.744392, -79.811194
+00091655,Royal West Dr s/of Beacon Hill Dr,  43.655031, -79.809748
+00091660,Royal West Dr btwn Beacon Hill Dr & Williams Pkwy,  43.658122, -79.811042
+00091670,Royal West Dr btwn Balin Cres & Balin Cres,  43.654522, -79.809401
+00091675,Royal West Dr at Lunogo Park,  43.651676, -79.805382
+00091680,Royal West Dr n/of Queen St W,  43.650054, -79.800794
+00091690,Queen St e/of Royal West Dr,  43.650553, -79.798814
+00092000,Chinguacousy - Zum Queen West Station Stop WB,  43.666174, -79.782134
+00092300,Royal West Dr at Williams Pkwy W,  43.659993, -79.814977
+00092465,McLaughlin - Zum Queen West Station Stop EB,  43.675526, -79.771063
+00092470,Queen St W w/of Academic Dr,  43.672278, -79.774720
+00092475,Queen St opp Elbern Markell Dr,  43.652312, -79.796936
+00092480,Queen St W w/of Links Lane,  43.653692, -79.795412
+00092485,Creditview - Zum Queen West Station Stop EB,  43.656482, -79.792445
+00092490,Queen St W w/of Angelgate Rd,  43.660227, -79.788276
+00092495,James Potter - Zum Queen West Station Stop EB,  43.662941, -79.785277
+00093000,N Financial Dr n/of Steeles Ave,  43.632796, -79.771196
+00093005,Financial Dr n/of Antamina St,  43.633598, -79.773346
+00093040,Financial Dr s/of Westbridge Way,  43.616335, -79.752313
+00093045,N Financial Dr s/of Grouse Lane,  43.623834, -79.759124
+00093050,Financial Dr s/of Hallstone Rd,  43.625894, -79.761917
+00093055,Financial Dr s/of Miner St,  43.627477, -79.764052
+00093060,Financial Dr s/of Cooperage St,  43.630655, -79.768446
+00093505,Financial Dr n/of Plentywood Dr,  43.634791, -79.778540
+00093510,Financial Dr n/of Shediac Rd,  43.633641, -79.776999
+00093515,Financial Dr n/of Olivia Marie Rd,  43.633418, -79.775097
+00093520,Financial Dr opp Antamina St,  43.633367, -79.773016
+00093530,S Hereford St s/of Steeles Ave,  43.621436, -79.780228
+00093545,Mississauga Rd n/of Hereford St,  43.621373, -79.768252
+00093550,Derry Rd w/of Financial Dr,  43.611444, -79.749414
+00093800,Castlemore Rd e/of Goreway Dr,  43.773433, -79.710232
+00093805,McVean Dr s/of Castlemore Rd,  43.781850, -79.700002
+00093810,E Clarkway Dr s/of Castlemore Rd,  43.800545, -79.678234
+00093815,Clarkway Dr n/of Almond St,  43.799475, -79.676745
+00093820,Clarkway Dr n/of Riseborough Dr,  43.797905, -79.674622
+00093825,S Clarkway Dr n/of Castle Oaks Crossing,  43.795666, -79.671598
+00093830,Clarkway Dr n/of Daden Oaks Dr,  43.794010, -79.669349
+00093835,Clarkway Dr n/of Valerian St,  43.792615, -79.667420
+00093840,S Clarkway Dr at Bellchase Tr,  43.791228, -79.665579
+00093845,Clarkway Dr s/of Bluffmeadow St,  43.792323, -79.666605
+00093850,Clarkway Dr s/of Singletree Rd,  43.793760, -79.668555
+00093855,Clarkway Dr s/of Castle Oaks Crossing,  43.795360, -79.670717
+00093860,Clarkway Dr s/of Altura Way,  43.797620, -79.673787
+00093865,Clarkway Dr s/of Caliper Rd,  43.799186, -79.675894
+00093870,Castlemore Rd w/of Clarkway Dr,  43.800853, -79.679373
+00093875,Castlemore Rd opp Drummondville Dr,  43.799418, -79.681525
+00093880,Castlemore Rd opp Gardenbrooke Trail,  43.797221, -79.684074
+00093885,Castlemore Rd opp Bloom Dr,  43.794835, -79.686848
+00093890,Castlemore Rd at The Gore Rd,  43.792393, -79.689704
+00093950,Humberwest Pkwy s/of Exchange Dr,  43.754603, -79.687557
+00094000,Chinguacousy Rd s/of Earlsbridge Blvd,  43.701262, -79.828437
+00094005,Chinguacousy Rd s/of Sugarhill Dr,  43.703740, -79.831826
+00094010,Wanless Dr w/of Chinguacousy Rd,  43.705846, -79.835826
+00094015,W Wanless Dr e/of Brisdale Dr,  43.702477, -79.839452
+00094025,Chinguacousy Rd s/of Wanless Dr,  43.705639, -79.834887
+00094030,Chinguacousy Rd n/of Sugarhill Dr,  43.703918, -79.832551
+00094035,James Potter Rd s/of Teal Crest Cir,  43.664617, -79.788260
+00094040,James Potter Rd s/of Queen St W,  43.662662, -79.784641
+00094045,James Potter Rd s/of Beechmont Dr,  43.659229, -79.782737
+00094050,James Potter Rd s/of Bonnie Braes Dr,  43.654822, -79.779453
+00094055,James Potter Rd s/of Arrowpoint Dr,  43.653660, -79.775938
+00094060,James Potter Rd s/of Leadership Dr,  43.653511, -79.772862
+00094065,James Potter Rd n/of Leadership Dr,  43.653611, -79.773815
+00094070,James Potter btwn Bittersweet Rd and Ingleside Rd,  43.654180, -79.776838
+00094075,James Potter Rd n/of Bonnie Braes Dr,  43.655421, -79.780399
+00094080,James Potter Rd n/of Timbercrove Rd,  43.660107, -79.782506
+00094085,James Potter Rd n/of Queen St W,  43.663823, -79.785616
+00094090,James Potter Rd s/of Daviselm Dr,  43.664863, -79.788876
+00094100,Williams Pkwy e/of Brentwick Dr,  43.665903, -79.809358
+00094105,McLaughlin Rd at 9720 McLaughlin Rd,  43.690078, -79.789733
+00094115,Dusk Dr e/of Hatton Crt,  43.655581, -79.768636
+14090101,Castle Oaks Crossing e/of Long Branch Trail,  43.793881, -79.673564
+14090102,Castle Oaks Crossing opp Bellchase Trail,  43.792388, -79.676098
+14090103,Castle Oaks Crossing e/of Gardenbrook Trail,  43.791386, -79.678553
+14090107,Steeles Ave w/of Paget Rd,  43.734825, -79.656024
+14090108,Paget Rd n/of Kenview Blvd,  43.734050, -79.652143
+14090109,Production Rd at Production Rd cul-de-sac,  43.718303, -79.668275
+14090110,Production Rd w/of Airport Rd,  43.720318, -79.665547
+14090111,Driver Rd w/of Pedigree Crt,  43.722650, -79.662747
+14090112,Driver Rd at 30 Driver Rd,  43.723563, -79.661999
+14090113,Driver Rd e/of Airport Rd,  43.721104, -79.664862
+14090114,Cherrytree Dr n/of Rembrandt Crt (N),  43.654093, -79.726714
+14090115,Cherrytree Dr n/of Waterloo Crt,  43.653071, -79.724007
+14090116,Cherrytree Dr n/of Sparrow Crt,  43.652094, -79.721758
+14090117,Cherrytree Dr s/of Redwood Place,  43.654881, -79.720395
+14090118,Cherrytree Dr n/of 20 Cherrytree Dr,  43.655944, -79.723294
+14090120,Mount Pleasant Village - Route 26 Stop,  43.675226, -79.823156
+14090125,N Robert Parkinson Dr n/of Sandalwood Pkwy,  43.687113, -79.838418
+14090126,Robert Parkinson Dr s/of Tribune Dr,  43.689276, -79.840596
+14090129,Castlemore Rd e/of Humberwest Pkwy,  43.767077, -79.718073
+14090130,Humberwest Pkwy s/of Fairlawn Blvd,  43.769799, -79.725791
+14090131,Humberwest Pkwy s/of Crystal Hill Dr,  43.768584, -79.721308
+14090132,Mount Pleasant GO Station - 5/5A/505 Zum Bovaird,  43.674849, -79.822789
+14090133,McLaughlin- Zum Bovaird Station Stop WB,  43.695746, -79.798173
+14090134,Heart Lake - Zum Bovaird Station Stop WB,  43.721291, -79.770466
+14090135,Trinity Common Terminal-5/5A EB/ 505 EB Stop,  43.730758, -79.763801
+14090136,Trinity Common Terminal - 5/5A WB/ 505 WB/17 Stop,  43.730653, -79.764333
+14090137,Dixie - Zum Bovaird Station Stop EB,  43.735252, -79.753906
+14090138,Dixie - Zum Bovaird Station Stop WB,  43.734315, -79.755618
+14090139,Bramalea - Zum Bovaird Station Stop EB,  43.743875, -79.744408
+14102701,Airport Rd n/of Mayfield Rd,  43.791728, -79.760508
+14102702,James Potter Rd n/of Dusk Dr,  43.653539, -79.770182
+15010501,Heart Lake Rd at 10111 Heart Lake Rd (Lowe's),  43.724183, -79.771506
+15010502,Ray Lawson Blvd w/of Timberlane Dr,  43.653034, -79.733113
+15010503,Royal West Dr s/of Williams Pkwy W,  43.659347, -79.812969
+15021601,Steeles Ave e/of Resolution Dr,  43.678640, -79.719094
+15033001,Sheridan College Term - 3/3A/4/4C/11/511/104 WB,  43.655817, -79.741824
+15033002,Sheridan College Terminal - 11/511/511C EB,  43.656078, -79.741521
+15033003,Malta - Zum Steeles Station Stop EB,  43.661270, -79.738079
+15033004,Chinguacousy - Zum Steeles Station Stop WB,  43.646368, -79.755308
+15033005,Financial - Zum Steeles Station Stop EB,  43.632914, -79.769518
+15033006,Hereford - Zum Steeles Station Stop EB,  43.622682, -79.780800
+15033007,Rivermont - Zum Steeles Station Stop WB,  43.622035, -79.782019
+15033008,Gore Meadows CC - Route 5A/35 NB Stop,  43.793338, -79.696070
+15051801,Heart Lake Rd s/of Sprucewood Rd,  43.727923, -79.771143
+15051802,Bramalea Rd s/of Inspire Blvd,  43.769536, -79.777967
+15051803,Financial Dr n/of Meadowvale,  43.614770, -79.751176
+15051804,The Gore Rd n/of Castlemore Rd,  43.791967, -79.690244
+15051805,Castlemore Rd e/of The Gore Rd,  43.792238, -79.689280
+15051806,Creditview Rd s/of Aylesbury Rd,  43.683911, -79.829250
+15051807,Queen St w/of Chinguacousy Rd,  43.665332, -79.782636
+15051808,Wanless Dr e/of Creditview Rd,  43.696810, -79.845586
+15051809,Creditview Rd s/of Wanless Dr,  43.695991, -79.845492
+15051810,Castlemore Rd e/of Honeyview Trail,  43.783900, -79.698403
+15062901,Castlemore Rd w/of Julian Dr,  43.788377, -79.693681
+15090504,Dixie Rd s/of Dolbyhill Dr,  43.756319, -79.783867
+15090711,Mount Pleasant GO Station - Route 1 / 561 Stop,  43.674774, -79.822827
+15090712,James Potter Rd n/of Fahey Dr,  43.651977, -79.767236
+15090713,James Potter Rd opp Young Dr,  43.650003, -79.763774
+15090714,Steeles Ave w/of Mavis Rd,  43.646217, -79.754830
+15090715,Mavis Rd s/of Ray Lawson Blvd,  43.641652, -79.746422
+15090716,Mavis Rd s/of Knotty Pines Grove,  43.636751, -79.727334
+15090717,Mavis Rd n/of Envoy Dr,  43.635641, -79.725337
+15090718,Derry Rd w/of McLaughlin Rd,  43.636151, -79.717017
+15090719,Derry Rd w/of Maritz Dr,  43.643129, -79.709259
+15090720,E Derry Rd w/of Hurontario St,  43.645689, -79.706253
+15090721,Derry Rd e/of McLaughlin Rd,  43.636950, -79.716752
+15090722,Mavis Rd s/of Kaiser Dr,  43.635582, -79.724597
+15090723,Mavis Rd s/of Twain Ave,  43.637364, -79.727903
+15090724,Mavis Rd at Ray Lawson Blvd,  43.641985, -79.746461
+15090725,Mavis Rd opp Clementine Dr,  43.643436, -79.749552
+15090726,James Potter Rd s/of Young Dr,  43.650169, -79.763621
+15090727,James Potter Rd opp Fahey Dr,  43.651709, -79.766599
+15090728,James Potter Rd s/of Dusk Dr,  43.653405, -79.768851
+15090729,Spar Dr s/of Williams Pkwy,  43.754006, -79.705231
+15090730,Spar Dr n/of Ward Rd,  43.752522, -79.702982
+15090731,Ward Rd at 73 Ward Rd,  43.755892, -79.698537
+15090732,Edvac Dr n/of Williams Pkwy,  43.761162, -79.701432
+15090733,Edvac Dr at 13 Edvac Dr,  43.762180, -79.704627
+15090734,Automatic Rd w/of Edvac Dr,  43.762167, -79.707079
+15090735,Automatic Rd at 38 Automatic Rd,  43.760392, -79.708991
+15090736,Automatic Rd at 26 Automatic Rd,  43.758820, -79.710720
+15090737,Automatic Rd at 16 Automatic Rd,  43.756928, -79.710750
+15090738,Automatic Rd at 6 Automatic Rd,  43.755556, -79.708895
+15090739,Derry Rd w/of Vicar Gate,  43.633009, -79.721307
+15090740,Derry Rd w/of St. Barbara Blvd,  43.639010, -79.713845
+15090741,Derry Rd e/of St. Barbara Blvd,  43.639578, -79.713826
+15090742,Derry Rd e/of Mavis Rd,  43.633204, -79.721807
+15090743,E Ward Rd e/of Spar Dr,  43.753452, -79.701361
+15090744,Derry Rd e/of Derrycrest Dr,  43.644087, -79.708739
+15090745,Fernforest Dr s/of Sahara Trail,  43.751122, -79.764901
+15090746,Fernforest Dr n/of Dewside Dr,  43.752754, -79.767142
+15090750,Countryside Dr e/of Blackstone River Dr,  43.756810, -79.779258
+15090756,Ganton Heights e/of Creditview Rd,  43.676196, -79.828631
+15090757,Veterans Dr s/of Aylesbury Dr,  43.676953, -79.833812
+15090758,Veterans Dr opp Tysonville Cir,  43.679124, -79.838247
+15090759,Veterans Dr n/of Battalion Rd,  43.681233, -79.841322
+15090760,Robert Parkinson Dr n/of Buick Blvd,  43.691050, -79.842900
+15090761,Robert Parkinson Dr s/of Bannister Cres,  43.691945, -79.844451
+15090762,Robert Parkinson Dr s/of Polstar Rd,  43.693667, -79.846417
+15090763,Robert Parkinson Dr s/of Wanless Dr,  43.694583, -79.847776
+15090764,Robert Parkinson Dr s/of Remembrance Rd,  43.696350, -79.850534
+15090767,Robert Parkinson Dr s/of Eckford Lane,  43.693392, -79.846213
+15090768,Robert Parkinson Dr n/of Allium Rd,  43.691954, -79.844697
+15090769,Robert Parkinson Dr at Buick Blvd,  43.690919, -79.842967
+15090770,Robert Parkinson Dr n/of Giltspur Rd,  43.689496, -79.840964
+15090771,Robert Parkinson Dr n/of Killick Rd,  43.688088, -79.839931
+15090773,Veterans Dr s/of Dufay Rd,  43.680681, -79.840988
+15090774,Veterans Dr s/of Tysonville Cir,  43.678890, -79.837936
+15090775,Veterans Dr n/of Dublin Rd,  43.677041, -79.834295
+15090776,Ganton Heights w/of Butterworth Rd,  43.676098, -79.827991
+15090777,Creditview Rd opp Aylesbury Dr,  43.684168, -79.829180
+15090801,Humber College Terminal - Route 50 / 50A Stop,  43.728943, -79.604405
+15090802,Humber College Terminal- Zum Steeles 511/511A/511C,  43.729155, -79.605278
+15090803,Humber College Terminal - Route 11/11A Stop,  43.729016, -79.604922
+15090804,Williams - Zum Queen West Station Stop SB,  43.658335, -79.818246
+15090805,Mississauga Rd opp Credit Ridge Commons,  43.655933, -79.814968
+15090806,Mississauga Rd s/of Settlers Field Rd,  43.653649, -79.811790
+15090807,Mississauga Rd s/of Ostrander Blvd,  43.650391, -79.807309
+15090808,Mississauga Rd s/of Queen St,  43.647150, -79.802417
+15090809,Mississauga Rd n/of Embleton Rd,  43.644594, -79.799482
+15090810,Mississauga Rd n/of Lionhead Golf Club Rd,  43.637859, -79.790439
+15090811,Mississauga Rd s/of Olivia Marie Rd,  43.629107, -79.778451
+15090816,Mississauga Rd s/of Hallstone Rd,  43.621064, -79.766966
+15090817,Mississauga Rd opp Edgeware Rd,  43.623160, -79.769992
+15090818,Mississauga Rd n/of Steeles,  43.627906, -79.776196
+15090819,Mississauga Rd n/of Olivia Marie Rd,  43.630119, -79.779163
+15090820,Mississauga Rd n/of Wardsville Dr,  43.633408, -79.783714
+15090821,Mississauga Rd n/of Financial Dr,  43.635809, -79.787030
+15090822,Mississauga Rd opp Lionhead Golf Club Rd,  43.638210, -79.790373
+15090823,Mississauga Rd opp Embleton Rd,  43.644186, -79.798550
+15090824,Mississauga Rd at Queen St,  43.647254, -79.801894
+15090825,Mississauga Rd n/of Adamsville Rd,  43.651233, -79.807886
+15090826,Williams - Zum Queen West Station Stop NB,  43.658624, -79.818007
+15090838,Chinguacousy Rd n/of Drinkwater Rd,  43.656829, -79.767917
+15090839,Chinguacousy Rd btwn Queen St & Bonnie Braes Dr,  43.663192, -79.777202
+15090840,Chinguacousy Rd btwn Bonnie Braes Dr & Dusk Dr,  43.659006, -79.771503
+15090843,N Bloomsbury Ave n/of Latania Blvd,  43.782703, -79.727969
+15090844,N Bloomsbury Ave s/of Richgrove Dr,  43.784399, -79.731006
+15090846,Humberwest Pkwy at Airport Rd,  43.769265, -79.729366
+15090847,Humberwest Pkwy n/of Castlemore Rd,  43.767288, -79.718958
+15090848,Humberwest Pkwy n/of Crystal Hill Dr,  43.769308, -79.721813
+15090849,Humberwest Pkwy w/of Fairlawn Blvd,  43.770101, -79.727132
+15090850,Humberwest Pkwy e/of Airport Rd,  43.769483, -79.729620
+15090856,Havelock Dr n/of Merganser Cres (N),  43.658611, -79.719853
+15090857,Havelock Dr w/of Kesteven Cres (W),  43.657353, -79.717163
+15090858,Havelock Dr w/of Plover Place,  43.659336, -79.714591
+15090859,Havelock Dr s/of Bloomingdale Dr,  43.661521, -79.716388
+15090860,S Chinguacousy Rd n/of Steeles Ave,  43.647154, -79.755477
+15090862,Charolais Blvd e/of James Potter Rd,  43.649152, -79.761698
+15090863,Dusk Dr w/of Chinguacousy Rd,  43.655684, -79.768317
+15090864,Drinkwater Rd n/of Vivians Cres (N),  43.661471, -79.764787
+15090865,Drinkwater Rd s/of Ripley Cres (S),  43.662682, -79.766321
+15090866,Drinkwater Rd n/of White Tail Cres (S),  43.663807, -79.768714
+15090867,Drinkwater Rd s/of Sunley Cres (N),  43.665827, -79.771153
+15090868,Drinkwater Rd opp Herkes Dr,  43.667150, -79.772239
+15090869,Drinkwater Rd s/of McCleave Cres (N),  43.668469, -79.773627
+15090870,Drinkwater Rd s/of Colonel Frank Ching Cres,  43.669444, -79.775505
+15090871,Drinkwater Rd at 709 Queen St,  43.670189, -79.776683
+15090872,Academic Dr s/of Queen St,  43.672257, -79.773571
+15090873,Drinkwater Rd s/of Queen St,  43.669760, -79.776244
+15090874,Drinkwater Rd n/of Ventura Ave,  43.668697, -79.774253
+15090875,Drinkwater Rd s/of Herkes Dr,  43.667047, -79.772341
+15090876,Drinkwater Rd n/of Sterritt Dr,  43.665155, -79.770757
+15090877,Drinkwater Rd opp White Tail Cres (S),  43.663504, -79.768393
+15090878,Drinkwater Rd s/of Spalding Gate,  43.662514, -79.766357
+15090879,Drinkwater Rd opp Vivians Cres (N),  43.661398, -79.764923
+15090880,Drinkwater Rd at Lockwood Rd,  43.659524, -79.765503
+15110201,Mississauga Rd s/of Howard Stewart Rd,  43.632496, -79.783139
+15110202,Sandalwood Pkwy e/of Creditview Rd,  43.689118, -79.834828
+15110204,Steeles Ave opp Polonia Ave,  43.641643, -79.759935
+15110205,E Wanless Dr e/of Brisdale Dr,  43.702247, -79.839254
+16021501,Airport Rd opp Treeline Blvd,  43.780736, -79.746168
+16050901,Dixie Rd n/of Templehill Rd,  43.752145, -79.778675
+16050902,Mavis Rd n/of Clementine Dr,  43.644281, -79.751280
+16050903,WB Smart Centres - Walmart Plaza,  43.771790, -79.778920
+16050904,Biscayne Cres e/of First Gulf Blvd (S),  43.677005, -79.712323
+16050905,Biscayne Cres e/of Clipper Crt,  43.677918, -79.709951
+16050906,Biscayne Cres at 150 Biscayne Cres,  43.680029, -79.710925
+16050907,Biscayne Cres e/of First Gulf Blvd (N),  43.680620, -79.714190
+16050908,N Bramalea at Balmoral 115,  43.715362, -79.705014
+16050909,S Bramalea at Balmoral 115,  43.715545, -79.705676
+16062708,Sandalwood Pkwy w/of Sunny Meadow Blvd,  43.755392, -79.755727
+16062709,Sandalwood Pkwy e/of Bramalea Rd,  43.755163, -79.756464
+16090501,Bovaird - Zum Queen West Station Stop SB,  43.666395, -79.829022
+16090502,Mississauga Rd - Zum Queen West Station Stop EB,  43.648416, -79.801026
+16090503,Mississauga Rd - Zum Queen West Station Stop WB,  43.648293, -79.801803
+16090504,Bovaird - Zum Queen West Station Stop EB,  43.667532, -79.828847
+16090506,Ebenezer Rd e/of Royal Country Dr,  43.770674, -79.665114
+16090507,Ebenezer Rd e/of Alfonso Cres,  43.767900, -79.668228
+16090508,Ebenezer Rd e/of Don Minaker Dr,  43.765173, -79.671138
+16090512,Remembrance Rd w/of Clinton St,  43.716709, -79.829758
+16090513,Wanless Dr w/of McLaughlin Rd,  43.715525, -79.825110
+16090514,Queen Mary Dr s/of Wanless Dr,  43.712604, -79.826545
+16090516,Ferforest Dr s/of Black Oak Dr,  43.744906, -79.757006
+16090517,Hereford St s/of Edgeware Rd,  43.616825, -79.773509
+16090519,Veterans Dr s/of Kempsford Cres (S),  43.683948, -79.844933
+16090520,Veterans Dr n/of Buick Blvd,  43.685501, -79.847649
+16090523,Veterans Dr s/of Buick Blvd,  43.685071, -79.847222
+16090524,Veterans Dr n/of Fann Dr,  43.684152, -79.845689
+16090525,Veterans Dr s/of Sandalwood Pkwy,  43.681479, -79.842111
+16090527,Squire Ellis Dr btwn Quintette Cl & Belladonna Cir,  43.813276, -79.724638
+16090531,Ray Lawson Blvd e/of Rollingwood Dr,  43.644275, -79.744566
+16090532,Ray Lawson Blvd e/of Falstaff Dr,  43.645436, -79.742629
+16090537,Elbern Markell Dr opp Valleyway Dr,  43.665436, -79.816756
+16090538,Elbern Markell Dr n/of Canary Close,  43.664318, -79.815016
+16090549,E Bonnie Braes Dr e/of Creditview,  43.651151, -79.783248
+16090550,E Bonnie Braes Drive btwn Seabrook Pl and Fallmeadow,  43.652957, -79.781641
+16090551,James Potter Rd s/of Queen St,  43.663106, -79.784550
+16090568,Elbern Markell Dr s/of Kalmia Rd,  43.663975, -79.813281
+16090569,Elbern Markell Dr s/of Valleyway Dr,  43.665146, -79.816076
+16090570,Elbern Markell Dr s/of Elwin Rd,  43.666622, -79.817472
+16090574,Braidwood Lake Rd s/of Petworth Rd,  43.723164, -79.807395
+16090575,Kenpark Ave opp Burtree Dr (S),  43.743377, -79.805362
+16090576,Kenpark Ave n/of Burtree Dr (S),  43.743584, -79.805529
+16090577,Mayfield Rd e/of Summer Valley Dr,  43.736682, -79.821945
+16090578,Cresthaven Rd w/of Tournament Dr,  43.725854, -79.819692
+16090579,Braidwood Lake Rd opp Shadywood Dr,  43.725932, -79.811181
+16090580,Braidwood Lake Rd n/of Petworth Rd,  43.723230, -79.807762
+16090581,University of Toronto Mississauga Campus Stop,  43.547850, -79.664834
+16103101,Peel Memorial Hospital - Route 8 / 25 WB,  43.690966, -79.752355
+16103103,Mississauga Rd s/of Financial Dr,  43.634201, -79.785501
+16103104,Peel Memorial Hospital - Route 8 EB / 24 WB,  43.691043, -79.752487
+17010203,James Potter Rd btwn Bonnie Braes & Timbercove,  43.657124, -79.782095
+17010204,James Potter Rd btwn Beechmont & Bonnie Braes,  43.656866, -79.782345
+17010205,Robert Parkinson Dr at Humberstone Cres,  43.701310, -79.857768
+17030601,Heart Lake Rd s/of Kayak Heights,  43.730002, -79.772384
+17030602,James Potter Rd s/of Borrelli Dr,  43.661423, -79.782911
+17030606,Creditview Rd s/of Remembrance Rd,  43.698094, -79.848354
+17030607,Creditview Rd s/of Kilkarrin Rd,  43.701280, -79.852681
+17030608,Ray Lawson Blvd at 300 Ray Lawson Blvd,  43.653416, -79.730590
+17030610,S Timberlane Dr s/of Ray Lawson Blvd,  43.652564, -79.732580
+17030614,Timberlane Dr btwn Garden Gate Cir & Gurdwara Gate,  43.648939, -79.731717
+17050103,Wanless Dr btwn Brisdale Dr and Thornbush Blvd,  43.699921, -79.842543
+17090503,Dixie Rd s/of Countryside Dr,  43.754401, -79.781267
+17090507,Russell Creek Dr n/of Inspire Blvd,  43.762222, -79.781820
+17090508,Russell Creek Dr s/of Dolbyhill Dr,  43.759660, -79.779062
+17090509,Countryside Dr w/of Russell Creek Dr,  43.758400, -79.777530
+17090511,12203 Airport Rd (Prologis Caledon),  43.800533, -79.760607
+17103008,Gordon Randle Dr n/of Layton St,  43.804008, -79.740559
+17103009,Gordon Randle Dr n/of Erintown Cir (N),  43.802639, -79.736524
+17103010,Gordon Randle Dr n/of Snaresbrook Cir (N),  43.800804, -79.733093
+17103013,James Potter Rd s/of Semley St,  43.665933, -79.792724
+17103014,James Potter Rd s/of Richmead Rd,  43.667887, -79.795447
+17103015,James Potter Rd n/of Kirkbridge Crt,  43.670339, -79.798294
+17103016,James Potter Rd s/of Valleyway Dr,  43.672711, -79.800088
+17103017,James Potter Rd s/of Roundstone Dr,  43.674454, -79.802700
+17103018,James Potter Rd btwn Ashby Field Rd and Bovaird Dr,  43.669766, -79.822374
+17103019,James Potter Rd s/of Bovaird Dr,  43.670880, -79.824221
+17103020,Creditview Rd s/of Lagerfeld Dr,  43.672269, -79.826501
+17103021,Creditview Rd s/of Ganton Heights,  43.675651, -79.828606
+17103022,Mount Pleasant Village - Route 6 Stop,  43.675440, -79.822085
+17103023,Creditview Rd s/of Veterans Dr,  43.675499, -79.829001
+17103024,Creditview Rd n/of Lagerfeld Dr,  43.672636, -79.827561
+17103025,James Potter Rd at Bovaird Dr,  43.670690, -79.824507
+17103026,James Potter Rd btwn Bovaird Dr and Ashby Field Rd,  43.669596, -79.822587
+17103027,James Potter Rd n/of Ashby Field Rd,  43.668858, -79.819983
+17103028,James Potter Rd opp Roundstone Dr,  43.674420, -79.803366
+17103029,James Potter Rd n/of Valleyway Dr,  43.672812, -79.800734
+17103030,James Potter Rd opp Kirkbridge Crt,  43.670519, -79.798878
+17103031,James Potter Rd opp Richmead Rd,  43.668099, -79.796354
+17103032,James Potter Rd n/of Antibes Dr,  43.666229, -79.793587
+18010802,Financial Dr opp Shediac Rd,  43.633688, -79.776289
+18010803,Financial Dr opp Plentywood Dr,  43.634387, -79.777826
+18010804,Financial Dr s/of Sacramento Rd,  43.635833, -79.779227
+18010805,Financial Dr s/of Tilsonburg Ave,  43.636895, -79.780646
+18010806,Financial Dr s/of Mastersview Dr,  43.637523, -79.783770
+18010807,Financial Dr at Mississauga Rd,  43.635672, -79.786468
+18010808,Financial Dr e/of Elysian Fields Cir,  43.633456, -79.792530
+18010809,Financial Dr e/of Lower Thames Dr,  43.632931, -79.794342
+18010811,Lionhead Golf Club Rd e/of Lower Thames Dr,  43.635075, -79.797367
+18010812,Lionhead Golf Club Rd w/of Bushfield Cir (E),  43.636613, -79.793576
+18010813,Lionhead Golf Club Rd w/of Mississauga Rd,  43.637311, -79.790335
+18010814,Financial Dr e/of Mississauga Rd,  43.635657, -79.786068
+18010815,Financial Dr w/of Stonecrop Rd,  43.637031, -79.784474
+18010816,Financial Dr n/of Noble Oaks Rd,  43.637208, -79.781652
+18010817,Financial Dr n/of Wardsville Dr,  43.636171, -79.780047
+18010818,Sunnyvale Gate opp Pennyroyal Cres,  43.757314, -79.729430
+18010819,Sunnyvale Gate n/of Blue Diamond Dr,  43.756132, -79.727316
+18010820,Blue Diamond Dr e/of Village Lake Cir (E),  43.753497, -79.729480
+18010821,Blue Diamond Dr w/of Saffron Cir (W),  43.753219, -79.729492
+18010822,Sunnyvale Gate n/of Pennyroyal Cir (S),  43.756286, -79.727273
+18010823,Sunnyvale Gate s/of Bovaird Dr,  43.757726, -79.729631
+18010824,Hwy 7 at (EB) Vaughan Metropolitan Centre Station,  43.793234, -79.527869
+18010827,Hwy 7 at (WB) Vaughan Metropolitan Centre Station,  43.793486, -79.527994
+18030502,Darcel - Zum Steeles Stop,  43.733391, -79.634147
+18030503,Winston Churchill Blvd at Maple Lodge Farms,  43.614037, -79.806360
+18030504,Queen - Zum Bovaird Station Stop NB,  43.744174, -79.696358
+18030505,Queen - Zum Bovaird Station Stop SB,  43.742497, -79.694847
+18043001,Winston Churchill Blvd n/of Steeles Ave,  43.608244, -79.798382
+18043002,Templehill Rd e/of Naperton Dr,  43.750934, -79.779872
+18043003,Ross Dr n/of Templehill Rd,  43.750037, -79.781704
+18043006,Financial Dr btwn Coastline Dr & Seapines St,  43.629350, -79.766985
+18043008,Chinguacousy Wellness Centre,  43.749212, -79.741808
+18043009,S Ashby Field Rd e/of Elbern Markell Dr,  43.668066, -79.819609
+18090401,Veterans Dr btwn Fann Dr & Sandalwood Pkwy,  43.683003, -79.843954
+18090402,Brampton Gateway Terminal Route 8 Stop,  43.665139, -79.734572
+18090403,Morning Star - Zum Bovaird Stop SB,  43.709370, -79.650200
+18090406,Veterans Dr n/of Monument Tr,  43.686743, -79.849811
+18090412,Robert Parkinson Dr s/of Mayfield Rd,  43.702097, -79.859054
+18090413,Edenbrook Hill Dr opp Mincing Trail,  43.715369, -79.842031
+18090414,Edenbrook Hill Dr n/of Clockwork Dr,  43.714498, -79.840902
+18090415,Clockwork Dr btwn Edenbrook Hill and Chinguacousy,  43.713079, -79.842330
+18090421,Veterans Dr n/of Hogan Manor Dr,  43.687338, -79.851189
+18090422,Veterans Dr n/of Gambia Rd,  43.686230, -79.849257
+18090423,Sandalwood Pkwy w/of Creditview Rd,  43.688562, -79.836161
+18090424,Remembrance Rd e/of Creditview Rd,  43.698822, -79.848042
+18090425,Remembrance Rd w/of Thornbush Blvd,  43.700042, -79.846821
+18090426,Remembrance Rd w/of Lloyd Cres,  43.701530, -79.845279
+18090427,Remembrance Rd w/of Brisdale Dr,  43.703700, -79.843259
+18090429,N Creditview Rd n/of Wanless Dr,  43.697014, -79.846342
+18090430,Remembrance Rd w/of Creditview Rd,  43.698252, -79.849032
+18090431,Robert Parkinson Dr n/of Wanless Dr,  43.694781, -79.848371
+18090432,Deerhurst Dr at 510 Deerhurst Dr,  43.749845, -79.678604
+18090433,Deerhurst Dr at 420 Deerhurst Dr,  43.748777, -79.674438
+18090434,Deerhurst Dr n/of Armthorpe Rd,  43.746730, -79.671287
+18090435,Deerhurst Dr s/of Wentworth Crt,  43.744487, -79.667927
+18090436,Deerhurst Dr at Intermodal Dr,  43.740518, -79.664565
+18090438,N Goreway Dr s/of Intermodal Dr,  43.739358, -79.665878
+18090439,Deerhurst Dr n/of Intermodal Dr,  43.740976, -79.664504
+18090440,Deerhurst Dr at Wentworth Crt,  43.744559, -79.667765
+18090441,Deerhurst Dr opp Armthorpe Rd,  43.746498, -79.670664
+18090442,Deerhurst Dr at 419 Deerhurst Dr,  43.749214, -79.674754
+18090443,Deerhurst Dr at Goreway Dr,  43.749626, -79.679187
+18090451,Kingknoll Dr n/of Derby Rd,  43.645376, -79.747114
+18090452,Mountainash Rd n/of Judson Gate,  43.776534, -79.752265
+18090453,Mountainash Rd s/of Welland Rd,  43.777730, -79.753885
+18090454,Countryside Dr opp Frobischer Dr,  43.776842, -79.758370
+18090455,Smart VMC Terminal - Route 501 Zum Queen WB,  43.797030, -79.527931
+18090456,Heritage Rd at Amazon Fulfillment Centre YYZ4,  43.617782, -79.787268
+18090458,Sandalwood Pkwy e/of Robert Parkinson Dr,  43.686991, -79.837661
+18090459,Sandalwood Pkwy w/of Robert Parkinson Dr,  43.686553, -79.838394
+18090460,Mavis Rd at Rollingwood walkway,  43.641440, -79.743217
+18102902,Highway 7 w/of Gibraltar Rd,  43.768313, -79.641639
+18102903,Highway 7 e/of New Huntington Rd,  43.768719, -79.641243
+19010701,Elbern Markell Dr n/of Waterwide Cres (N),  43.666887, -79.818168
+19030401,Bovaird Dr w/of Elbern Markell Dr,  43.668788, -79.827396
+19030402,McLaughlin Rd btwn Horwood Dr & Queen St,  43.676970, -79.771969
+19090300,Veterans Dr s/of Merrybrook Tr,  43.687981, -79.851966
+19090302,Veterans Dr s/of Farringdon Cres (N),  43.692536, -79.859030
+19090303,Veterans Dr opp Goderich Dr,  43.694486, -79.861435
+19090304,Veterans Dr s/of Goderich Dr,  43.694326, -79.861498
+19090305,Veterans Dr at Benhurst Cres (N),  43.692640, -79.859332
+19090306,Veterans Dr s/of Wanless Dr,  43.688642, -79.853559
+19090307,Robert Parkinson Dr n/of Guildhouse Dr,  43.697905, -79.853027
+19090308,Robert Parkinson Dr s/of Kilkarrin Rd,  43.699287, -79.854946
+19090309,Mount Pleasant Village - Route 27/28/28A Stop,  43.675564, -79.821579
+19090310,Remembrance Rd e/of Bucksaw St,  43.705389, -79.841999
+19090311,Remembrance Rd w/of Cohoe St,  43.706728, -79.840969
+19090312,E Wanless Dr e/of Chinguacousy Rd,  43.706394, -79.834751
+19090313,Wanless Dr w/of Edenbrook Hill Dr,  43.707728, -79.833332
+19090314,Sandalwood Loop - Route 3 / 81 Stop,  43.720653, -79.809058
+19090315,Wanless Dr e/of Queen Mary Dr,  43.713634, -79.827226
+19090317,Remembrance Rd w/of Hawtrey Rd,  43.707290, -79.840648
+19090318,Remembrance Rd e/of Brisdale Rd,  43.704143, -79.843172
+19090319,Remembrance Rd w/of Antoine St,  43.702082, -79.844985
+19090320,Remembrance Rd e/of Quasar St,  43.700038, -79.847091
+19090321,Kennedy Rd s/of Abbotside Way,  43.751182, -79.822209
+19090322,N Kennedy Rd s/of Larson Peak Rd,  43.754419, -79.823974
+19090323,Kennedy Rd s/of Dougall Ave,  43.755890, -79.826012
+19090324,Kennedy Rd s/of Twistleston St,  43.757506, -79.830124
+19090325,Kennedy Rd n/of Learmont Ave,  43.758608, -79.833891
+19090326,Kennedy Rd n/of Stowmarket St,  43.757293, -79.830695
+19090327,Kennedy Rd n/of Dougall Ave,  43.755839, -79.826717
+19090328,S Kennedy Rd s/of Larson Peak Rd,  43.754214, -79.824086
+19090329,Kennedy Rd opp Abbotside Way,  43.751522, -79.822478
+19090330,Kennedy Rd n/of Snellview Blvd,  43.745558, -79.817267
+19090331,Kennedy Rd n/of Mayfield Rd,  43.743885, -79.814976
+19090332,Creditview Rd n/of Veterans Dr,  43.676229, -79.829153
+19090337,Torbram Rd at Father Tobin Rd,  43.770881, -79.756004
+19090339,Mississauga Rd s/of Royal West Dr,  43.662160, -79.822665
+19102800,Castlemore Rd e/of McVean Dr,  43.782915, -79.700105
+20010500,Mississauga Rd at 7330 Mississauga Rd,  43.614127, -79.757803
+20030200,Van Kirk Dr n/of Whitepoppy Dr,  43.724242, -79.829727
+20030201,Van Kirk Dr n/of Bramtrail Gate,  43.720884, -79.824985
+20090800,Williams Pkwy w/of Edvac Dr,  43.760332, -79.700999
+20090801,Clark Blvd e/of Dixie Rd,  43.711093, -79.722411
+20090803,Veterans Dr opp Remembrance Rd,  43.690206, -79.856078
+20110200,The Gore Rd n/of Alovera St,  43.813638, -79.719612
+21062800,James Potter Rd n/of Beechmont Dr,  43.661226, -79.783149
+21062802,Mountainash Rd n/of Father Tobin Rd,  43.775407, -79.750734
+21062803,Mountainash Rd s/of Father Tobin Rd,  43.774891, -79.750240
+21062804,Remembrance Rd w/of McLaughlin Rd,  43.717911, -79.827937
+21090600,Veterans Dr n/of Nightjar Dr,  43.691222, -79.857659
+21090601,Veterans Dr s/of Elverton Cres (S),  43.691074, -79.857168
+21090602,Castlemore Rd opp Valleycreek Dr,  43.775490, -79.708585
+21110100,Bramalea Rd n/of Inspire Blvd,  43.769792, -79.778812
+22010300,Bovaird Dr w/of Creditview Rd,  43.670845, -79.825693
+22042500,Highway 50 s/of Gibraltar Rd,  43.754882, -79.641874
+22080100,Bramalea Rd n/of Avondale Blvd,  43.708959, -79.696923
+22080101,Bramalea Rd at Dearbourne Blvd,  43.709305, -79.696858
+22080103,Steeles Ave e/of Bramalea Rd,  43.705198, -79.689823
+22080104,Bramalea GO Station - Route 13/16 Stop,  43.701954, -79.691084
+22080105,Bramalea GO Station - Route 115 NB / 301,  43.701911, -79.691354
+22080106,Bramalea GO Station - Route 15 SB/115 SB Stop,  43.701857, -79.691638
+22080107,Bramalea GO Station - Route 15/15A NB Stop,  43.701803, -79.691894
+22080108,Bramalea GO Station-Route 11/11A/511/A/C WB Stop,  43.701996, -79.692158
+22080109,Bramalea GO Station-Route 11/11A/511/A/C EB Stop,  43.702159, -79.692426
+22080600,S The Gore Rd n/of Countryside Dr,  43.811863, -79.717214
+22080601,The Gore Rd n/of Grafton Cres,  43.805754, -79.708919
+22080602,The Gore Rd n/of Edgeforest Dr,  43.802343, -79.704264
+22080604,Creditview Rd s/of Mayfield Rd,  43.704138, -79.856497
+22103101,Viscount Rd s/of American Dr,  43.691311, -79.618871
+22103102,Viscount Station - Route 505 Stop,  43.689663, -79.615685
+22103103,American Dr w/of Viscount Rd,  43.691071, -79.619941
+22103104,N Airport Rd s/of Derry Rd,  43.702088, -79.640133
+22103106,Squire Ellis Dr w/of Landview Rd,  43.812261, -79.729213
+22103107,E Squire Ellis Dr w/of Martin Byrne Dr,  43.812562, -79.727201
+23010900,Mississauga Rd n/of Steeles Ave,  43.627783, -79.776819
+23030600,Countryside Dr w/of The Gore Rd,  43.811483, -79.717127
+23030601,Countryside Dr opp Everglade Dr,  43.807519, -79.721516
+23030602,Countryside Dr e/of Martin Byrne Dr,  43.806276, -79.722824
+23050101,Queen St e/of Cherrycrest Dr,  43.763426, -79.669314
+23050102,The Gore Rd at Castlemore School,  43.790069, -79.687501
+23090400,Countryside Dr w/of Naperton Dr,  43.752374, -79.783635
+23090401,Dixie Rd s/of Inspire Blvd,  43.758202, -79.786466
+23090402,Dixie Rd s/of George Gray Dr,  43.760166, -79.789080
+23090403,Dixie Rd s/of Mayfield Rd,  43.762189, -79.791721
+23090404,Dixie Rd at UPS (Caledon),  43.767661, -79.801137
+23090405,Mayfield Rd w/of Russell Creek Dr,  43.766321, -79.787912
+23090406,Russell Creek Dr s/of Seymour Rd,  43.764744, -79.785248
+23090407,Edenbrook Hill Dr btwn Wanless Dr & Dolucci Cres,  43.709150, -79.834121
+23090408,Edenbrook Hill Dr s/of Remembrance Rd,  43.711321, -79.835954
+23090409,Edenbrook Hill Dr s/of Mincing Tr (South Leg),  43.713297, -79.839031
+23090410,Edenbrook Hill Dr n/of Minna Tr,  43.714356, -79.840475
+23090411,Edenbrook Hill Dr n/of Mincing Tr (North Leg),  43.715634, -79.842201
+23090412,Mayfield Rd w/of Queen Mary Dr,  43.720704, -79.838727
+23090413,Queen Mary Dr s/of Callahan Cl,  43.720431, -79.837590
+23090414,Queen Mary Dr opp Wainwright Dr,  43.719188, -79.834895
+23090415,Queen Mary Dr n/of Iguana Tr,  43.717501, -79.832792
+23090416,S Queen Mary Dr s/of Remembrance Rd,  43.715887, -79.830825
+23090417,Queen Mary Dr n/of Wanless Dr,  43.713424, -79.827683
+23090418,Clockwork Dr btwn Fuitvale Cir & Boathouse Rd,  43.709566, -79.845831
+23090419,Clockwork Dr e/of Brisdale Dr,  43.707157, -79.848049
+23090420,Remembrance Rd e/of Chinguacousy Rd,  43.708906, -79.838421
+23090421,Remembrance Rd w/of Edenbrook Hill Dr,  43.711199, -79.836415
+23090422,Remembrance Rd w/of Emily St,  43.712726, -79.835194
+23090423,Remembrance Rd w/of Abercrombie Cres,  43.714153, -79.833764
+23090424,Remembrance Rd at Queen Mary Dr,  43.715917, -79.831085
+23090425,Remembrance Rd e/of McLaughlin Rd,  43.717933, -79.828365
+23090426,Remembrance Rd w/of Queen Mary Dr,  43.716009, -79.831282
+23090427,Remembrance Rd w/of Iguana Tr,  43.714262, -79.833935
+23090428,Remembrance Rd e/of Divers Rd,  43.713211, -79.835060
+23090429,Remembrance Rd e/of Edenbrook Hill Dr,  43.711720, -79.836256
+23090430,The Gore Rd s/of Castle Oaks Crossing,  43.786687, -79.682895
+23090431,McVean Dr at 9987 McVean Dr,  43.781999, -79.699647
+23090432,McVean Dr s/of Carl Finlay Dr,  43.805185, -79.731033
+23090433,McVean Dr s/of Squire Ellis Dr,  43.808492, -79.735339
+23090435,Countryside Dr w/of McVean Dr,  43.801928, -79.727248
+23090437,Gore Meadows CC - Routes 50A NB Stop,  43.793525, -79.695830
+23103001,Wanless Dr e/of McLaughlin Rd,  43.716209, -79.824330
+23103002,Remembrance Rd w/of Chinguacousy Rd,  43.708624, -79.839110
+24010800,Countryside Dr e/of John Carroll Dr,  43.804467, -79.724819
+24010801,John Carroll Dr s/of Carl Finlay Dr,  43.807308, -79.728427
+24010802,John Carroll Dr btwn Cloverhaven Rd and Venue Rd,  43.810434, -79.731804
+24042902,Veterans Dr s/of Remembrance Rd,  43.690083, -79.855599
+24042903,Exchange Blvd e/of Sun Pac Blvd,  43.753264, -79.689581
+24042904,Westmore Dr n/of Finch Avve,  43.735240, -79.601110
+24042905,Westmore Dr btwn Finch Ave and Carrier Dr,  43.737790, -79.602240
+24042906,Carrier Dr e/of Highway 27,  43.739260, -79.605100
+24042907,McVean Dr n/of Countryside Dr,  43.802645, -79.727596
+24042908,Highway 50 n/of Langstaff Rd,  43.785648, -79.658821
+24042909,Highway 50 n/of Rutherford Rd,  43.803756, -79.669319
+24042910,Mayfield GO Park & Ride - Route 41 NB,  43.846667, -79.697022
+24042911,George Bolton Pkwy at 12476 Hwy 50,  43.857045, -79.707889
+24042912,George Bolton Pkwy at Coleraine Dr,  43.848117, -79.717877
+24042913,Coleraine Dr at 12691 Coleraine Dr,  43.853045, -79.725042
+24042914,N Coleraine Dr at 12880 Coleraine Dr,  43.855655, -79.728662
+24042915,Holland Dr e/of Coleraine Dr,  43.866092, -79.742284
+24042916,Holland Dr n/of Browning Crt,  43.864291, -79.730883
+24042917,Healey Rd w/of Highway 50,  43.863071, -79.717492
+24042918,Highway 50 s/of Queensgate Blvd,  43.868939, -79.723165
+24042919,Highway 50 s/of Allan Dr,  43.871925, -79.727228
+24042920,Highway 50 s/of Downey Dr,  43.875275, -79.732061
+24042921,Highway 50 s/of King St,  43.879282, -79.737679
+24042922,N Highway 50 at Hickman St,  43.881301, -79.740485
+24042923,Highway 50 s/of Bolton Heights Dr,  43.887390, -79.748896
+24042924,Highway 50 at Caledon Recreation Centre,  43.890792, -79.753490
+24042925,Kingsview Dr at Rotarian Way,  43.892836, -79.752187
+24042926,Kingsview Dr at Thornbury Rd,  43.891666, -79.748952
+24042927,Kingsview Dr n/of Bolton Heights Rd,  43.890501, -79.746736
+24042928,S Highway 50 at Hickman St,  43.881341, -79.740879
+24042929,Highway 50 at King St,  43.879654, -79.738474
+24042930,Highway 50 n/of William St,  43.875335, -79.732537
+24042931,Highway 50 n/of Wilton Dr,  43.872078, -79.727901
+24042932,Highway 50 n/of Queensgate Blvd,  43.869104, -79.723778
+24042933,Highway 50 n/of Healey Rd,  43.864102, -79.716906
+24042934,Holland Dr opp Browning Crt,  43.864383, -79.730865
+24042935,Coleraine Dr s/of Holland Dr,  43.865357, -79.742199
+24042936,S Coleraine Dr at 12880 Coleraine Dr,  43.855754, -79.729240
+24042937,Coleraine Dr at 12724 Coleraine Dr,  43.853159, -79.725662
+24042938,George Bolton Pkwy e/of Coleraine Dr,  43.848334, -79.717337
+24042939,George Bolton Pkwy w/of Highway 50,  43.857134, -79.707697
+24042940,Mayfield GO Park & Ride - Route 41 SB,  43.846854, -79.696636
+24042941,Highway 50 s/of Castlemore Rd,  43.802186, -79.668956
+24042942,Highway 50 s/of Cottrelle Blvd,  43.784132, -79.658500
+24062400,Healey Rd e/of Piercey Rd,  43.863526, -79.726479
+24062401,Healey Rd w/of Piercey Rd,  43.863595, -79.726820
+24062402,Highway 50 s/of Bolton Heights Rd,  43.887013, -79.748722
+24062403,Highway 50 n/of Ebenezer Rd,  43.779178, -79.655121
+24062404,Highway 50 s/of Trade Valley Dr,  43.791842, -79.662413
+24062405,W George Bolton Pkwy w/of Simpson Rd,  43.850977, -79.715154
+24062406,Coleraine Dr s/of Healey Rd,  43.858971, -79.733037
+24062407,Coleraine Dr n/of Healey Rd,  43.859074, -79.733696
+24062408,E George Bolton Pkwy w/of Simpson Rd,  43.851222, -79.714502
+24062409,Highway 50 n/of Bellchase Tr,  43.792394, -79.663277
+24062410,Kennedy Rd opp Snellview Blvd,  43.745747, -79.817064
+24062411,Clockwork Dr e/of Thornbush Blvd,  43.704347, -79.850550
+24062412,Creditview Rd n/of Clockwork Dr,  43.702043, -79.853300
+24062413,Clockwork Dr w/of Thornbush Blvd,  43.703821, -79.850679
+24062414,Clockwork Dr w/of Brisdale Dr,  43.706730, -79.848293
+24062415,Clockwork Dr btwn Hawtrey Rd and Benjamin Thorne Rd,  43.709548, -79.845653
+24062416,Edwards Blvd n/of Export Blvd,  43.649560, -79.705257
+24062417,W Derry Rd w/of Hurontario St,  43.645763, -79.706757
+24072906,Heart Lake Rd s/of Sandalwood Pkwy,  43.736205, -79.780357
+24072907,Heart Lake Rd s/of Ecopark Cl,  43.747904, -79.796392
+24102800,Financial Dr w/of Mississauga Rd,  43.634772, -79.787469
+24102801,Financial Dr at Rivermont Rd,  43.631056, -79.797161
+24102802,Financial Dr at Heritage Rd,  43.628353, -79.799892
+24102803,Heritage Rd at Merrimac Dr,  43.634858, -79.809378
+24102805,Rivermont Rd s/of Merrimac Dr,  43.637383, -79.805914
+24102806,Rivermont Rd s/of Fordham Rd,  43.636585, -79.803583
+24102807,Rivermont Rd n/of Ferdinand Dr,  43.635528, -79.801803
+25010600,S Rivermont Rd s/of Gladmary Dr,  43.638065, -79.807832
+25042801,Petch Ave s/of Hessy Rd,  43.721935, -79.839850
+25042802,Petch Ave n/of Madawaska Rd,  43.723415, -79.841100
+25042803,Petch Ave s/of Tweedhill Ave,  43.724226, -79.841875
+25042804,Petch Ave n/of Calabria Dr,  43.725893, -79.844413
+25042805,Petch Ave s/of Tim Manley Ave,  43.726987, -79.846121
+25042806,Tim Manley Ave w/of McLaughlin Rd,  43.729656, -79.843773
+25042807,McLaughlin Rd s/of Tim Manley Ave,  43.729592, -79.843333
+25042808,McLaughlin Rd n/of Tweedhill Ave,  43.727308, -79.840257
+25042809,McLaughlin Rd n/of Madawaska Rd,  43.725174, -79.837370
+25042810,McLaughlin Rd n/of Mayfield Rd,  43.724027, -79.835807
+25090100,Brisdale Dr n/of Remembrance Rd,  43.704175, -79.843700
+25090101,Clockwork Dr e/of Chinguacousy Rd,  43.711743, -79.843626
+25090102,Chinguacousy Rd n/of Remembrance Rd,  43.708987, -79.839449
+25090103,Kennedy Rd at CAA Centre,  43.666081, -79.709515
+25090104,Heritage Rd at Lionhead Golf Club Rd,  43.630253, -79.803067
+25102700,Pet Valu at 10750 Highway 50,  43.827580, -79.688630
+25102701,Highway 50 at Pet Valu,  43.828060, -79.683950
+25102702,Brisdale Dr s/of Block Rd,  43.706436, -79.846836
+25102703,Wanless Dr at Edenbrook Hill Dr,  43.708542, -79.832887
+25102704,Richgrove Dr at Goreway Dr,  43.785804, -79.729173
+26030200,Airport Rd at NLS,  43.796626, -79.767835
+26030201,Tomken Rd n/of Westcreek Blvd,  43.686048, -79.701197
+26030202,Westcreek Blvd at Steelwell Rd,  43.683351, -79.703568
+26042701,S Bramalea Rd at Duxbury Rd,  43.767633, -79.775866
+26042702,S Bramalea Rd n/of Claremont Dr,  43.765806, -79.773391
+26042703,S Veterans Dr s/of Mayfield Rd,  43.696270, -79.864120
+26042704,W Ebenezer Rd at The Gore Rd,  43.771718, -79.663909
+26042705,N Creditview Rd s/of Wanless Dr,  43.696535, -79.845659
+26062900,W Edgeware Rd w/of Hereford St,  43.618096, -79.776557
+26062901,W Edgeware Rd e/of Heritage Rd,  43.615781, -79.783597
+26062902,S Hereford St n/of Edgeware Rd,  43.618557, -79.776229
+26062903,N Hereford St opp Ironbridge Rd,  43.619854, -79.768454
+26062905,N Royal Bank Dr n/of Syntex Ct,  43.609320, -79.749632
+26062906,S Financial Dr n/of Syntex Ct,  43.610294, -79.748089
+26062907,S Financial Dr at 6880 Financial Dr,  43.609345, -79.745250
+26062908,E Financial Dr at 6752 Financial Dr,  43.609571, -79.741205
+26062909,N Financial Dr at 6660 Financial Dr,  43.611838, -79.738692
+26062910,W Derry Rd w/of Meadowvale Blvd,  43.613286, -79.746380
+26062911,N Mississauga Rd s/of Derry Rd,  43.609748, -79.751374
+26062912,N Airport Rd n/of Derry Rd,  43.704110, -79.642840
+26062913,S Airport Rd n/of Hull St,  43.704306, -79.643514
+26062914,E Hereford St opp Loblaws Companies Ltd,  43.617031, -79.768086
+26062915,N Hereford St s/of Edgeware Rd,  43.616744, -79.773629
+26062916,N Creditview Rd at Mayfield Rd,  43.704213, -79.856366
+26062917,N Veterans Dr at Mayfield Rd,  43.696684, -79.864548
+26062918,S Financial Dr s/of Legendary Cir,  43.623590, -79.759242
+26062919,N Financial Dr at Legendary Cir,  43.625033, -79.760738
+26062920,N Ashby Field Rd e/of Elbern Markell Dr,  43.668279, -79.819424
+26070700,Gore Meadows CC - Route 35 SB Stop,  43.793208, -79.696274
+26080303,W Queen St w/of The Gore Rd,  43.765779, -79.657884
+26080304,N The Gore Rd at Castlemore Rd - Farside,  43.792255, -79.690050
+26080305,NIU_Viscount Station - Route 505 Drop Off Only,  43.689273, -79.616184
+26080307,E Bonnie Braes Dr at James Potter Rd,  43.654810, -79.779944
+place_4CRN,Downtown Terminal,  43.686933, -79.762487
+place_BLGO,Bramalea GO Station,  43.701862, -79.691934
+place_CITY,Bramalea Terminal,  43.718956, -79.720601
+place_GATE,Brampton Gateway Terminal,  43.666101, -79.733925
+place_GOMD,Gore Meadows Community Centre,  43.793618, -79.695630
+place_HTLK,Heart Lake Terminal,  43.727947, -79.798172
+place_HUMA,Hurontario St & Mayfield Rd,  43.732754, -79.823648
+place_JPCH,James Potter Rd & Charolais Blvd,  43.648724, -79.761497
+place_JPQU,James Potter Rd & Queen St,  43.663271, -79.785096
+place_LISGO,Lisgar GO Station,  43.591836, -79.788374
+place_MCCT,Mississauga CC Terminal,  43.594242, -79.647150
+place_MIST-W,Mississauga Rd and Steeles Ave - WB,  43.626747, -79.776721
+place_MNGO,HWY 407 Park and Ride,  43.652091, -79.711593
+place_MPGO,Mount Pleasant GO Station,  43.674543, -79.822225
+place_MPVL,Mount Pleasant Village,  43.675423, -79.822310
+place_PMH,Peel Memorial Hospital,  43.691003, -79.752419
+place_QU50-W,Queen St & Highway 50 - WB,  43.767099, -79.649650
+place_SCBT,Smart Centres Bus Terminal,  43.796960, -79.528006
+place_SHER,Sheridan College,  43.656212, -79.741109
+place_SPTE,Trinity Common Terminal,  43.731090, -79.763603
+place_SWLP,Sandalwood Loop,  43.720987, -79.808504
+place_WAMG,Wanless Dr & McLaughlin Rd,  43.715545, -79.824774
+place_WMAL,Westwood Mall Terminal,  43.721525, -79.640533
+00040790,N Mountainash Rd at Stonecrest Rd,  43.770121, -79.740019
+00040800,N Mountainash Rd n/of Kamloops Dr,  43.771787, -79.742642
+00045020,N Mountainash Rd at Klondike Trail,  43.773286, -79.746224
+00045030,N Mountainash Rd opp Good Hope Rd,  43.773789, -79.748489
+00045035,N Mountainash Rd at Father Tobin Rd,  43.775118, -79.750289
+00045040,W Father Tobin Rd at Sled Dog Rd,  43.773547, -79.753033
+00045050,W Father Tobin Rd at Snowshoe Lane,  43.772720, -79.754150
+00045130,W Father Tobin Rd at Helman Rd,  43.759881, -79.768364
+00045140,W Father Tobin Rd at Fernforest Dr,  43.756554, -79.772830
+20030202,W Father Tobin Rd e/of Fairservice Dr,  43.758268, -79.770457

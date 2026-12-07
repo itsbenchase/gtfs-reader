@@ -1,0 +1,2 @@
+can;qc-stl;STL (Laval, QC);https://www.stlaval.ca/datas/opendata/GTF_STL.zip
+can;qc-rtc;RTC (Quebec City, QC);https://cdn.rtcquebec.ca/Site_Internet/DonneesOuvertes/googletransit.zip
