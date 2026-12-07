@@ -134,5 +134,7 @@ gta;on-oakville;Oakville Transit (Oakville);https://www.arcgis.com/sharing/rest/
 gta;on-ttc;TTC (Toronto);http://opendata.toronto.ca/toronto.transit.commission/ttc-routes-and-schedules/OpenData_TTC_Schedules.zip
 gta;on-yrt;York Region Transit (York Region);https://www.yrt.ca/google/google_transit.zip
 can;edmonton;ETS (Edmonton);https://gtfs.edmonton.ca/TMGTFSRealTimeWebService/GTFS/gtfs.zip
+can;qc-rtc;RTC (Quebec City);https://cdn.rtcquebec.ca/Site_Internet/DonneesOuvertes/googletransit.zip
+can;qc-stl;STL (Laval, QC);https://www.stlaval.ca/datas/opendata/GTF_STL.zip
 can;stm;STM (Montreal);https://www.stm.info/sites/default/files/gtfs/gtfs_stm.zip
 can;translink;Translink (Vancouver);https://gtfs-static.translink.ca/gtfs/google_transit.zip
