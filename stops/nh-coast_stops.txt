@@ -323,6 +323,7 @@ stop_som1045,High St. (Holy Trinity Church),43.23736365,-70.88040889
 stop_som1048,High St. / Stackpole Rd.,43.24010374,-70.8785054
 stop_som1051,High / Laurier Sts.,43.24471633,-70.87598425
 stop_som1054,High St. / Indigo Hill Rd. (CVS Pharmacy),43.24834166,-70.87344313
+stop_som1055,High St. / Midway Park,43.23348612,-70.88203383
 stop_som1056,High St. (Dollar Tree),43.23123,-70.882393
 stop_som1057,High St. / Bartlett Ave. Northbound,43.25000136,-70.87227644
 stop_som1060,High / Horne Sts. (Cumberland Farms),43.2531472,-70.87050248
@@ -356,7 +357,7 @@ stop_som2675,NH 108 (Kelley's Row),43.26911139,-70.90994179
 stop_som8388,High / Noble Sts.,43.259132,-70.867041
 stop_som8393,High St. / Memorial Dr.,43.255487,-70.869144
 stop_som9041,NH 108 (Barclay Square),43.25788688,-70.902348
-stop_som9061,NH 108 (Goodwin Community Health),43.25777018,-70.90196749
+stop_som9061,NH 108 (Greater Seacoast Health),43.25777018,-70.90196749
 stop_som9117,High St. (WalMart),43.23437266,-70.87981243
 stop_som9125,Market / Winter Sts. (Stateline Minimart),43.26516849,-70.8647904
 stop_dov3066,County Farm Rd. (Pope Memorial Humane Society),43.21859681,-70.93441756

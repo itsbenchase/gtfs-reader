@@ -135,7 +135,7 @@
 1157,Main / Huntington,  42.115867, -72.606594
 1158,Clyde / Sanderson,  42.115783, -72.617591
 116,Amherst College,  42.373071, -72.518820
-1161,Mercy Medical Center,  42.116215, -72.593446
+1161,Baystate Mercy Hospital,  42.116215, -72.593446
 1162,Wilbraham / Park (2),  42.116634, -72.521076
 1167,Wilbraham / Park (1),  42.116419, -72.521685
 1168,Bay / Dartmouth,  42.116231, -72.567012
@@ -302,7 +302,7 @@
 1378,Westfield / Cedar,  42.106814, -72.645425
 1379,Westfield / Elm,  42.106851, -72.623682
 138,Logtown Road (W),  42.356848, -72.482410
-1380,Elm / Central,  42.106130, -72.622451
+1380,Elm / Central,  42.106153, -72.622410
 1381,Walnut / State (1),  42.107338, -72.576106
 1382,Westfield / Van Horn,  42.106546, -72.650924
 1383,Westfield / Cedar,  42.106605, -72.645114
@@ -344,7 +344,7 @@
 1427,Westfield / Silver,  42.104973, -72.641055
 1428,Park / Union,  42.105459, -72.619172
 1429,King / Logan,  42.105644, -72.561248
-143,Leeds,  42.353511, -72.699849
+143,Front / Florence,  42.353511, -72.699849
 1431,Westfield / Laurel,  42.104687, -72.663463
 1432,Westfield / Mercury,  42.104910, -72.629831
 1433,Westfield / Sherwood,  42.104519, -72.664843
@@ -504,7 +504,7 @@
 1627,Locust / Darwell,  42.092711, -72.570621
 1628,Orange / Wigwam (2),  42.092753, -72.567490
 1629,Mill / Pine,  42.092174, -72.575107
-163,Main / State Hwy 9,  42.344365, -72.682348
+163,Look Park (E),  42.344365, -72.682348
 1630,Orange / Earl,  42.092684, -72.560365
 1631,Maple / Orchard,  42.091869, -72.637114
 1632,Orange / Wigwam (1),  42.092666, -72.566593
@@ -544,7 +544,7 @@
 167,Crocker Farm School (S),  42.344973, -72.520549
 1670,Mill / Locust (N),  42.090679, -72.577215
 1671,Mill / Locust,  42.090742, -72.577781
-1672,Sumner / Allen,  42.091036, -72.533094
+1672,Sumner / Allen,  42.091039, -72.533638
 1673,White / Scott,  42.090898, -72.553796
 1674,Dickinson/Euclid,  42.090782, -72.566748
 1675,Allen / Harkness,  42.091076, -72.530254
@@ -847,7 +847,7 @@
 207,Chestnut / Main,  42.335024, -72.667592
 208,Maple/Main (Outbound),  42.334857, -72.672050
 2087,Atkins Farm Storefront,  42.318952, -72.528760
-209,Florence Center (Inbound),  42.335083, -72.670152
+209,Florence Center (E),  42.335083, -72.670152
 21,Mill Hollow Apts / Puffer's Pond,  42.416164, -72.520370
 210,Straw / Berkshire (1),  42.334487, -72.663950
 211,Straw / Berkshire (2),  42.334982, -72.663599
@@ -872,8 +872,8 @@
 231,Gulf Road (W),  42.329634, -72.448141
 232,Gulf Road (E),  42.329529, -72.448197
 233,King/Church (KFC Taco Bell),  42.328426, -72.633418
-234,Elm/Connecting Road (Childs Park),  42.326146, -72.649699
-235,Elm/Connecting Road (Northampton High School),  42.325189, -72.649393
+234,N Elm / Elm,  42.326146, -72.649699
+235,Elm / Woodlawn,  42.325189, -72.649393
 236,Hampshire College,  42.326192, -72.532065
 237,Florence Heights,  42.323804, -72.676688
 238,Northampton Post Office (opposite),  42.321701, -72.627153
@@ -893,7 +893,7 @@
 25,Cushman Center,  42.412980, -72.508322
 250,Holland Glen (E),  42.321760, -72.428180
 251,Smith College,  42.319578, -72.637590
-252,Prospect Street,  42.320007, -72.638098
+252,Elm / Prospect,  42.320007, -72.638098
 254,Main / Gothic (Courthouse),  42.319327, -72.630251
 255,Atkins Farm / Bay Road (W),  42.319954, -72.529493
 256,Thornes Market (R44 Only),  42.318440, -72.631088
@@ -924,8 +924,8 @@
 280,Granby Heights Condominiums (N),  42.289103, -72.535438
 281,Sargent / Baystate Medical,  42.287570, -72.398921
 282,Easthampton Post Office,  42.285111, -72.665041
-283,Oneil St (2),  42.284965, -72.656217
-284,Oneil St (1),  42.284954, -72.656100
+283,Oneil St (S),  42.284965, -72.656217
+284,Oneil St (N),  42.284954, -72.656100
 286,Lyn Drive (S),  42.282486, -72.553576
 287,Lyn Drive (N),  42.282355, -72.553612
 288,Easthampton CVS,  42.279969, -72.671171
@@ -995,7 +995,7 @@
 38,University Village,  42.403206, -72.529163
 380,Essex / Sycamore,  42.208618, -72.619719
 383,Britton / Hudson,  42.208516, -72.573677
-386,Sullivan School,  42.207075, -72.646239
+386,Jarvis / Sullivan School (N),  42.207075, -72.646239
 387,High / Dwight,  42.206937, -72.607659
 388,Lyman / Summer,  42.207042, -72.595889
 39,Sheerman Lane,  42.402190, -72.515324
@@ -1033,15 +1033,15 @@
 419,High / Essex,  42.203870, -72.610678
 42,Fairfield Street,  42.398210, -72.528163
 4201,Cumberland Farms (Flag Stop),  42.390931, -72.724110
-4202,Williamsburg Hwy Dept. (Flag Stop),  42.391055, -72.726466
-4204,Leeds Elementary School (IB),  42.351761, -72.699263
+4202,Williamsburg Highway Department (Flag Stop),  42.391055, -72.726466
+4204,Leeds Elementary School (S),  42.351761, -72.699263
 422,Hampshire / Pine,  42.203937, -72.617269
 423,Beech / Sargeant,  42.203521, -72.619292
 424,Hampshire / Walnut,  42.203503, -72.616692
 425,Cherry / Dale,  42.203029, -72.645526
 426,Northampton / Pinehurst,  42.203127, -72.631010
 427,Cherry / Maple Crest,  42.202933, -72.645241
-4270,VA Hospital Vet's Way & Lot O,  42.349677, -72.685915
+4270,Veterans Way,  42.349677, -72.685915
 43,College of Education,  42.397630, -72.527947
 430,High / Cabot,  42.202889, -72.611652
 4301,Russell / Stop & Shop Gas,  42.364754, -72.537269
@@ -1157,7 +1157,7 @@
 5066,Main St (Flag Stop),  42.381314, -72.709636
 5067,Haydenville / Linda Manor,  42.361005, -72.693003
 5068,Leonard / Upland,  42.355720, -72.695085
-5069,Florence / Arch (Flag Stop),  42.349989, -72.692467
+5069,Florence / Heffernan (E),  42.349989, -72.692467
 507,Memorial / Jamrog (1),  42.192703, -72.575923
 5070,N Main / E Florence (Flag Stop),  42.349327, -72.689603
 5071,Locust / Hatfield (Flag Stop),  42.332720, -72.657230
@@ -1243,7 +1243,7 @@
 545,Meadow / Alden,  42.183737, -72.610520
 546,Kmart Plaza Drive South,  42.183452, -72.632912
 549,Grattan / Philathea (2),  42.182765, -72.609933
-55,Williamsburg Center (Grange Hall),  42.392008, -72.729710
+55,Williamsburg Center (E),  42.392008, -72.729710
 550,Grattan / Philathea (1),  42.182712, -72.610258
 551,Whiting Farms / Autumn,  42.181670, -72.638543
 552,Chicopee / Warregan (1),  42.181423, -72.615452
@@ -1337,9 +1337,9 @@
 611,Chicopee / Marshall,  42.168033, -72.623676
 612,State Hwy 141 / Grattan,  42.167543, -72.592594
 613,Meeting House / Meadow (1),  42.167965, -72.615063
-6134,Locust / Berkshire (1),  42.334469, -72.663622
-6135,Florence Center (Outbound),  42.335255, -72.669988
-6138,Locust / Berkshire (2),  42.334361, -72.663647
+6134,Locust / Straw,  42.334469, -72.663622
+6135,Florence Center (W),  42.335255, -72.669988
+6138,Locust / Berkshire,  42.334361, -72.663647
 6139,Crafts / Main,  42.317784, -72.631811
 614,Meeting House / Meadow (2),  42.167927, -72.614776
 6140,Mountain Farms (West),  42.355459, -72.552146
@@ -1369,8 +1369,8 @@
 626,MiraVista,  42.165913, -72.633589
 6260,Old South / Conz (McDonald House),  42.315742, -72.631698
 6261,Tobin Manor (Maple / Middle),  42.333890, -72.672067
-6262,Atwood Drive (Southbound),  42.302886, -72.622026
-6265,Oneil / Northampton (2),  42.288183, -72.661305
+6262,Atwood Drive (Route 5),  42.302886, -72.622026
+6265,Oneil / Northampton (S),  42.288183, -72.661305
 6266,Union / High,  42.269515, -72.671822
 6268,Cottage / Pine,  42.264676, -72.666338
 6269,Cottage / Adams,  42.264736, -72.666291
@@ -1378,15 +1378,15 @@
 6270,Easthampton Senior Center,  42.269612, -72.671792
 6271,Pleasant / Hill (E),  42.272289, -72.667431
 6272,Pleasant / Eastworks (E),  42.273169, -72.663789
-6273,Oneil / Northampton (1),  42.288039, -72.660885
+6273,Oneil / Northampton (N),  42.288039, -72.660885
 6274,South / Dewey,  42.314236, -72.633195
-6275,Elm / Franklin,  42.322175, -72.644098
+6275,Elm / Harrison,  42.322175, -72.644098
 6276,Elm / Franklin,  42.322267, -72.643978
 6277,Locust / Hatfield (2),  42.332865, -72.657049
 6278,Park / Meadow,  42.335136, -72.673540
 6279,Main / Chestnut,  42.334627, -72.667394
 628,Columba / Grattan,  42.165898, -72.590874
-6280,Main / Locust,  42.334728, -72.667105
+6280,Main / Chestnut (W),  42.334728, -72.667105
 6281,Springfield / Mountain,  42.107654, -72.703851
 6282,140 Cottage St,  42.143169, -72.547594
 6284,Carew / Newbury,  42.127681, -72.581750
@@ -1482,7 +1482,7 @@
 6466,Pine / Windsor Street,  42.096733, -72.573627
 6467,Pine / Pine Court,  42.098116, -72.573088
 647,Chicopee / Ramp (1),  42.160855, -72.614732
-6470,University Park Apartments / Jarvis,  42.217985, -72.641304
+6470,Jarvis / University Park Apartments (N),  42.217985, -72.641304
 6471,Jarvis / University Park Apartments (S),  42.218202, -72.641306
 6473,Pine/Windsor (across),  42.096898, -72.573705
 6474,Island Pond / Roosevelt,  42.104009, -72.546157
@@ -1646,7 +1646,7 @@
 746,Center / School,  42.146835, -72.607245
 747,Springfield / Pearl,  42.146491, -72.605037
 748,Broadway / Theodore,  42.146993, -72.579650
-7481,Atwood Drive (Northbound),  42.303279, -72.623704
+7481,Atwood Drive (Parking Lot),  42.303279, -72.623704
 7482,Lyman / Elm,  42.210686, -72.607754
 7483,McNulty Park,  42.214280, -72.616958
 749,Broadway / Theodore,  42.146966, -72.579786
@@ -1753,7 +1753,6 @@
 832,Page / Haumont,  42.138796, -72.562137
 835,Page / Saint James,  42.138647, -72.562282
 838,Parker / Frederic,  42.139093, -72.495996
-84,Green Lot 33 (E),  42.382284, -72.532163
 840,Five Mile Pond Park,  42.138847, -72.509775
 841,Boston / Shumway,  42.138669, -72.508970
 842,Springfield Plaza,  42.137939, -72.579038
@@ -1865,8 +1864,8 @@
 9150,State / Benton,  42.116326, -72.549461
 9151,Putnam High School (Blunt Park Road),  42.119096, -72.547953
 916,Springfield / Atwater (2),  42.131411, -72.600328
-9160,Crafts Avenue / Peter Pan,  42.316730, -72.631595
-9161,Look Park OB,  42.344156, -72.681959
+9160,Crafts Avenue,  42.316730, -72.631595
+9161,Look Park (W),  42.344156, -72.681959
 917,Bay / Central High School,  42.131723, -72.549467
 9177,Church / Pine (Thorndike),  42.190842, -72.331544
 918,Springfield / Atwater (3),  42.131206, -72.600226

@@ -796,7 +796,7 @@
 799902,North Pearl St and Healey Ter,42.094947,-71.065042
 799903,Good Samaritan Rd at Oak St,42.09975701438648,-71.06230539612018
 799904,Oak St at Church Entrance,42.101013,-71.058157
-799905,"WalMart (Oak St,,42.098481
+799905,WalMart (Oak St,,42.098481
 799906,Campanelli Dr at Ocean State Job Lot,42.099334,-71.052589
 799907,Campanelli Dr and Westgate Dr,42.097746,-71.052517
 799908,Westgate Dr at Westgate Dialysis,42.096508,-71.054561
