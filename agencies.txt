@@ -128,6 +128,7 @@ south;miami-dade;Miami-Dade Transit (Miami);https://www.miamidade.gov/transit/go
 gta;on-brampton;Brampton Transit (Brampton);https://www.arcgis.com/sharing/rest/content/items/a355aabd5a8c490186bdce559c9c75fb/data
 gta;on-burlington;Burlington Transit (Burlington);https://opendata.burlington.ca/gtfs-rt/GTFS_Data.zip
 gta;on-drt;Durham Region Transit (Durham Region);https://maps.durham.ca/OpenDataGTFS/GTFS_Durham_TXT.zip
+gta;on-guelph;Guelph Transit (Guelph);https://github.com/itsbenchase/feeds/raw/refs/heads/main/guelph.zip
 gta;on-hsr;Hamilton Street Railway (Hamilton);https://opendata.hamilton.ca/GTFS-Static/google_transit.zip
 gta;on-miway;MiWay (Mississauga);https://www.miapp.ca/GTFS/google_transit.zip
 gta;on-oakville;Oakville Transit (Oakville);https://www.arcgis.com/sharing/rest/content/items/d78a1c1ad6a940009de8b68839a8f606/data
