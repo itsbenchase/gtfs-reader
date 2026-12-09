@@ -56,6 +56,7 @@ midwest;clerta;RTA (Cleveland);https://www.riderta.com/sites/default/files/gtfs/
 midwest;mi-smart;SMART (Detroit);https://apps1.smartbus.org/gtfs/smart_gtfs.zip
 midwest;oh-sorta;SORTA (Cincinnati);https://www.go-metro.com/uploads/GTFS/google_transit_info.zip
 midwest;mi-rapid;The Rapid (Grand Rapids);https://connect.ridetherapid.org/InfoPoint/gtfs-zip.ashx
+midatl;va-art;ART (Arlington, VA);https://github.com/itsbenchase/feeds/raw/refs/heads/main/va-art.zip
 midatl;ny-beeline;Bee-Line (Westchester County);https://westchester-gmv.itoworld.com/production/ito_westchester_county_gtfs.zip
 midatl;va-bt;Blacksburg Transit (Blacksburg, VA);https://www.bt4uclassic.org/gtfs/google_transit.zip
 midatl;ny-ctran;C-TRAN (Elmira, NY);https://s3.amazonaws.com/datatools-511ny/public/Chemung_C_TRAN.zip
