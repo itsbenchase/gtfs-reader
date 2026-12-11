@@ -124,7 +124,7 @@ function findTrips(result) {
       for (let l = 0; l < tripIds.length; l++) {
         for (let k = 0; k < fullTripStopIds[l].length; k++) { // Fixed: length check on the specific sub-array
           if (stopId[i] == fullTripStopIds[l][k]) {
-            
+            console.log(route);
             // route optionally specified
             if (route !== "no data")
             {
