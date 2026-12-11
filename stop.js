@@ -33,7 +33,6 @@ function funct()
   agency = parsedUrl.searchParams.get(paramName2);
   var paramName3 = 'route';
   route = parsedUrl.searchParams.get(paramName3);
-  console.log(route);
 
   // 1. Define the URL for your agency's trips file
   const testAgencyUrl = ("trips/" + agency + "_trips.txt");
@@ -125,9 +124,9 @@ function findTrips(result) {
       for (let l = 0; l < tripIds.length; l++) {
         for (let k = 0; k < fullTripStopIds[l].length; k++) { // Fixed: length check on the specific sub-array
           if (stopId[i] == fullTripStopIds[l][k]) {
-            console.log(route);
+
             // route optionally specified
-            if (route !== "no data")
+            if (route !== null)
             {
               if (route === tripRoute[l])
               {
