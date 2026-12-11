@@ -33,6 +33,7 @@ function funct()
   agency = parsedUrl.searchParams.get(paramName2);
   var paramName3 = 'route';
   route = parsedUrl.searchParams.get(paramName3);
+  console.log(route);
 
   // 1. Define the URL for your agency's trips file
   const testAgencyUrl = ("trips/" + agency + "_trips.txt");
