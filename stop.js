@@ -20,6 +20,7 @@ const fullTripStopTimes = [];  // New: Stores the arrays of stop times
 
 var result = "no data";
 var agency = "no data";
+var route = "no data";
 
 function funct()
 {
@@ -30,6 +31,8 @@ function funct()
   result = parsedUrl.searchParams.get(paramName);
   var paramName2 = 'agency';
   agency = parsedUrl.searchParams.get(paramName2);
+  var paramName3 = 'route';
+  route = parsedUrl.searchParams.get(paramName3);
 
   // 1. Define the URL for your agency's trips file
   const testAgencyUrl = ("trips/" + agency + "_trips.txt");
@@ -122,37 +125,83 @@ function findTrips(result) {
         for (let k = 0; k < fullTripStopIds[l].length; k++) { // Fixed: length check on the specific sub-array
           if (stopId[i] == fullTripStopIds[l][k]) {
             
-            // 1. CALCULATE STATS & TIME
-            const tripDetails = calculateTripStats(fullTripStopIds[l], fullTripStopTimes[l], allStopsMap);
-            let timeStr = fullTripStopTimes[l][k]; 
-            let [hrs, mins] = timeStr.split(':').map(Number);
-            let totalMins = (hrs * 60) + mins;
-            let headsign = tripHeadsign[l];
-            
-            // add route to stop
-            if (!stopRoutes.includes(tripRoute[l]))
+            // route optionally specified
+            if (route !== "no data")
             {
-              stopRoutes.push(tripRoute[l]);
+              if (route === tripRoute[l])
+              {
+                // 1. CALCULATE STATS & TIME
+                const tripDetails = calculateTripStats(fullTripStopIds[l], fullTripStopTimes[l], allStopsMap);
+                let timeStr = fullTripStopTimes[l][k]; 
+                let [hrs, mins] = timeStr.split(':').map(Number);
+                let totalMins = (hrs * 60) + mins;
+                let headsign = tripHeadsign[l];
+                
+                // add route to stop
+                if (!stopRoutes.includes(tripRoute[l]))
+                {
+                  stopRoutes.push(tripRoute[l]);
+                }
+
+                // 2. CREATE A TRIP OBJECT
+                const tripObj = {
+                  timeMins: totalMins, // Used for sorting
+                  html: `<td><a href="trip.html?agency=${agency}&trip=${tripIds[l]}&from=${stopId[i]}">${timeStr}</a></td>
+                        <td><a class=route href="route.html?agency=${agency}&route=${tripRoute[l]}">${tripRoute[l]}</a></td>
+                        <td>${headsign}</td>
+                        <td>${tripDetails.duration} min</td><td>${tripDetails.distance} mi</td><td>${tripDetails.speed} mph</td>`
+                };
+
+                // 3. ASSIGN TO RELEVANT DAYS
+                for (let j = 0; j < 7; j++) {
+                  if (tripDays[l].toString().includes(j.toString())) {
+                    tripsByDay[j].push(tripObj);
+                    
+                    // Frequency logic (06:00 to 20:00)
+                    if (totalMins >= 360 && totalMins <= 1200) {
+                      if (!timeBins[j][headsign]) timeBins[j][headsign] = [];
+                      timeBins[j][headsign].push(totalMins);
+                    }
+                  }
+                }
+              }
             }
 
-            // 2. CREATE A TRIP OBJECT
-            const tripObj = {
-              timeMins: totalMins, // Used for sorting
-              html: `<td><a href="trip.html?agency=${agency}&trip=${tripIds[l]}&from=${stopId[i]}">${timeStr}</a></td>
-                     <td><a class=route href="route.html?agency=${agency}&route=${tripRoute[l]}">${tripRoute[l]}</a></td>
-                     <td>${headsign}</td>
-                     <td>${tripDetails.duration} min</td><td>${tripDetails.distance} mi</td><td>${tripDetails.speed} mph</td>`
-            };
+            // default, same code but all routes listed
+            else
+            {
+              // 1. CALCULATE STATS & TIME
+              const tripDetails = calculateTripStats(fullTripStopIds[l], fullTripStopTimes[l], allStopsMap);
+              let timeStr = fullTripStopTimes[l][k]; 
+              let [hrs, mins] = timeStr.split(':').map(Number);
+              let totalMins = (hrs * 60) + mins;
+              let headsign = tripHeadsign[l];
+              
+              // add route to stop
+              if (!stopRoutes.includes(tripRoute[l]))
+              {
+                stopRoutes.push(tripRoute[l]);
+              }
 
-            // 3. ASSIGN TO RELEVANT DAYS
-            for (let j = 0; j < 7; j++) {
-              if (tripDays[l].toString().includes(j.toString())) {
-                tripsByDay[j].push(tripObj);
-                
-                // Frequency logic (06:00 to 20:00)
-                if (totalMins >= 360 && totalMins <= 1200) {
-                  if (!timeBins[j][headsign]) timeBins[j][headsign] = [];
-                  timeBins[j][headsign].push(totalMins);
+              // 2. CREATE A TRIP OBJECT
+              const tripObj = {
+                timeMins: totalMins, // Used for sorting
+                html: `<td><a href="trip.html?agency=${agency}&trip=${tripIds[l]}&from=${stopId[i]}">${timeStr}</a></td>
+                      <td><a class=route href="route.html?agency=${agency}&route=${tripRoute[l]}">${tripRoute[l]}</a></td>
+                      <td>${headsign}</td>
+                      <td>${tripDetails.duration} min</td><td>${tripDetails.distance} mi</td><td>${tripDetails.speed} mph</td>`
+              };
+
+              // 3. ASSIGN TO RELEVANT DAYS
+              for (let j = 0; j < 7; j++) {
+                if (tripDays[l].toString().includes(j.toString())) {
+                  tripsByDay[j].push(tripObj);
+                  
+                  // Frequency logic (06:00 to 20:00)
+                  if (totalMins >= 360 && totalMins <= 1200) {
+                    if (!timeBins[j][headsign]) timeBins[j][headsign] = [];
+                    timeBins[j][headsign].push(totalMins);
+                  }
                 }
               }
             }
