@@ -103,6 +103,11 @@ function buildTripStopFeatures(tripIdx) {
   const sTimes = tripStopTimes[tripIdx] || [];
   const seenIds = new Set();
 
+  let startStopIndex = -1;
+  if (fromStop) {
+    startStopIndex = sIds.indexOf(fromStop);
+  }
+
   for (let j = 0; j < sIds.length; j++) {
     const sId = sIds[j];
     if (!sId || seenIds.has(sId)) continue;
@@ -115,7 +120,22 @@ function buildTripStopFeatures(tripIdx) {
     if (isNaN(lat) || isNaN(lon)) continue;
 
     seenIds.add(sId);
-    const isOrigin = (fromStop !== null && sId === fromStop) ? 1 : 0;
+    const isOrigin = (startStopIndex !== -1 && j === startStopIndex) ? 1 : 0;
+
+    const cumulativeStats = calculateTripStats(
+      sIds.slice(0, j + 1),
+      sTimes.slice(0, j + 1),
+      allStopsMap
+    );
+
+    const hasFromSegment = (startStopIndex !== -1 && j >= startStopIndex);
+    const segmentStats = hasFromSegment
+      ? calculateTripStats(
+          sIds.slice(startStopIndex, j + 1),
+          sTimes.slice(startStopIndex, j + 1),
+          allStopsMap
+        )
+      : null;
 
     features.push({
       type: "Feature",
@@ -124,6 +144,10 @@ function buildTripStopFeatures(tripIdx) {
         agency: agency,
         name: stopName[k],
         time: sTimes[j] || "",
+        distance: cumulativeStats.distance,
+        hasFrom: hasFromSegment ? 1 : 0,
+        fromDistance: hasFromSegment ? segmentStats.distance : "",
+        fromDuration: hasFromSegment ? segmentStats.duration : "",
         route: matchedRouteId,
         isOrigin: isOrigin
       },
@@ -182,24 +206,27 @@ function mapFunct() {
     }
   });
 
-  map.on("click", "stops-layer", (e) => {
-    const p = e.features[0].properties;
-    const routeLink = p.route
-      ? `<div class="route-list"><a class="route" href="route.html?agency=${p.agency}&route=${p.route}">${p.route}</a></div>`
-      : "";
+map.on("click", "stops-layer", (e) => {
+  const p = e.features[0].properties;
+  const distPart = (p.distance !== undefined && p.distance !== "") ? ` &bull; ${p.distance} mi` : "";
 
-    new maplibregl.Popup()
-      .setLngLat(e.lngLat)
-      .setHTML(`
-        <div class="stop-popup">
-          <a class="map stop-name" href="stop.html?agency=${p.agency}&stop=${p.id}">
-            <strong>${p.name}</strong>
-          </a>
-          <div style="font-size: 12px">${p.agency}${p.time ? ` &bull; ${p.time}` : ""}</div>
-          ${routeLink}
-        </div>
-      `).addTo(map);
-  });
+  const routeLink = p.route
+    ? `<div class="route-list"><a class="route" href="route.html?agency=${p.agency}&route=${p.route}">${p.route}</a></div>`
+    : "";
+
+  new maplibregl.Popup()
+    .setLngLat(e.lngLat)
+    .setHTML(`
+      <div class="stop-popup">
+        <a class="stop-name" href="stop.html?agency=${p.agency}&stop=${p.id}">
+          <strong>${p.name}</strong>
+        </a>
+        <div style="font-size: 12px">${p.agency}<span style="color: purple;">${distPart}</span></div>
+        ${routeLink}
+      </div>
+    `).addTo(map);
+});
+
 }
 
 function findTrip(result) {
