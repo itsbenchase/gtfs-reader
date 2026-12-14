@@ -1,12 +1,27 @@
 <link rel=stylesheet href=style.css>
+<style>
+a.map, span, div
+{
+  font-family: sourcesans;
+  font-size: 16px;
+}
+
+#trip-map-container {
+  position: relative;
+  height: 420px;
+  width: 100%;
+  margin: 12px 0 18px;
+}
+</style>
 <title>localtransit.app</title>
+<link href='https://cdn.jsdelivr.net/npm/maplibre-gl@5.18.0/dist/maplibre-gl.css' rel='stylesheet' />
+<script src='https://cdn.jsdelivr.net/npm/maplibre-gl@5.18.0/dist/maplibre-gl.js'></script>
+<script src="shared.js"></script>
+<script src="trip.js?v=1" defer></script>
+<body onload=funct()>
 
 <h1><a class=home href=index.html>localtransit.app</a></h1>
 <h3>Stop Info</h3>
-
-<script src="shared.js"></script>
-<script src="trip.js"> </script>
-<body onload=funct()>
 
 <p><button id="ids" type="button" onclick="getStopIDs()">Get Stop IDs</button></p>
 
@@ -17,5 +32,10 @@
 <p id="dist"></p>
 <p id="speed"></p>
 <p id="spacing"></p>
+
+<div id="trip-map-container">
+  <div id="map" style="height: 100%; width: 100%;"></div>
+</div>
+
 <p id="stopsa"><b>Stops: </b><table id="stops"></table></p>
 <p id="IDlist"></p>

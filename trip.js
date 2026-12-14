@@ -16,6 +16,11 @@ const cumLons = [];
 const currentStopIds = [];
 const allStopsMap = [];
 
+// Trip map state
+let map;
+let matchedTripIndex = -1;
+let matchedRouteId = "";
+
 var result = "no data";
 var agency = "no data";
 var fromStop = "no data";
@@ -87,10 +92,124 @@ function getStops(result) {
     });
 }
 
+function buildTripStopFeatures(tripIdx) {
+  const features = [];
+  const bounds = new maplibregl.LngLatBounds();
+  if (tripIdx < 0 || !tripStopIds[tripIdx]) {
+    return { collection: { type: "FeatureCollection", features }, bounds };
+  }
+
+  const sIds = tripStopIds[tripIdx];
+  const sTimes = tripStopTimes[tripIdx] || [];
+  const seenIds = new Set();
+
+  for (let j = 0; j < sIds.length; j++) {
+    const sId = sIds[j];
+    if (!sId || seenIds.has(sId)) continue;
+
+    const k = stopId.indexOf(sId);
+    if (k === -1) continue;
+
+    const lat = parseFloat(stopLat[k]);
+    const lon = parseFloat(stopLon[k]);
+    if (isNaN(lat) || isNaN(lon)) continue;
+
+    seenIds.add(sId);
+    const isOrigin = (fromStop !== null && sId === fromStop) ? 1 : 0;
+
+    features.push({
+      type: "Feature",
+      properties: {
+        id: sId,
+        agency: agency,
+        name: stopName[k],
+        time: sTimes[j] || "",
+        route: matchedRouteId,
+        isOrigin: isOrigin
+      },
+      geometry: {
+        type: "Point",
+        coordinates: [lon, lat]
+      }
+    });
+    bounds.extend([lon, lat]);
+  }
+
+  return {
+    collection: { type: "FeatureCollection", features },
+    bounds: bounds
+  };
+}
+
+function mapFunct() {
+  const mapEl = document.getElementById("map");
+  if (!mapEl || typeof maplibregl === "undefined") return;
+
+  map = new maplibregl.Map({
+    container: "map",
+    style: "https://tiles.openfreemap.org/styles/positron"
+  });
+
+  map.on("load", () => {
+    const { collection, bounds } = buildTripStopFeatures(matchedTripIndex);
+
+    map.addSource("trip-stops", {
+      type: "geojson",
+      data: collection
+    });
+
+    map.addLayer({
+      id: "stops-layer",
+      type: "circle",
+      source: "trip-stops",
+      layout: {
+        "circle-sort-key": ["case", ["==", ["get", "isOrigin"], 1], 1, 0]
+      },
+      paint: {
+        "circle-radius": 4,
+        "circle-stroke-width": 1,
+        "circle-stroke-color": "#000000",
+        "circle-color": [
+          "case",
+          ["==", ["get", "isOrigin"], 1], "#000000",
+          "#cfcfcf"
+        ]
+      }
+    });
+
+    if (!bounds.isEmpty()) {
+      map.fitBounds(bounds, { padding: 40, duration: 2000 });
+    }
+  });
+
+  map.on("click", "stops-layer", (e) => {
+    const p = e.features[0].properties;
+    const routeLink = p.route
+      ? `<div class="route-list"><a class="route" href="route.html?agency=${p.agency}&route=${p.route}">${p.route}</a></div>`
+      : "";
+
+    new maplibregl.Popup()
+      .setLngLat(e.lngLat)
+      .setHTML(`
+        <div class="stop-popup">
+          <a class="map stop-name" href="stop.html?agency=${p.agency}&stop=${p.id}">
+            <strong>${p.name}</strong>
+          </a>
+          <div style="font-size: 12px">${p.agency}${p.time ? ` &bull; ${p.time}` : ""}</div>
+          ${routeLink}
+        </div>
+      `).addTo(map);
+  });
+}
+
 function findTrip(result) {
+  matchedTripIndex = -1;
+  matchedRouteId = "";
   var daysShort = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
   for (let i = 0; i < tripId.length; i++) {
     if (tripId[i] == result) {
+      matchedTripIndex = i;
+      matchedRouteId = tripRoute[i];
       // 1. Basic Info
       document.getElementById("route").innerHTML += ("<a href='route.html?agency=" + agency + "&route=" + tripRoute[i] + "'>" + tripRoute[i] + "</a>");
       document.getElementById("headsign").innerHTML += (tripHeadsign[i]);
@@ -105,7 +224,6 @@ function findTrip(result) {
       }  
 
       // 2. List the Stops & Calculate Cumulative Stats
-      // Define the starting stop index (e.g., if you want to start from the 3rd stop, set to 2)
       let startStopIndex = 9999; 
 
       for (let j = 0; j < tripStopTimes[i].length; j++) {
@@ -115,13 +233,10 @@ function findTrip(result) {
             startStopIndex = j;
           }
 
-          // 1. Existing Cumulative Stats (Entire trip from start of array)
           const currentStopSlice = tripStopIds[i].slice(0, j + 1);
           const currentTimeSlice = tripStopTimes[i].slice(0, j + 1);
           const totalStats = calculateTripStats(currentStopSlice, currentTimeSlice, allStopsMap);
           
-          // 2. New Segment Stats (From your pre-determined starting stop)
-          // Only calculate if current stop is at or after the startStopIndex
           let segmentStats = { distance: 0, duration: 0, speed: 0 };
           if (j >= startStopIndex) {
               const segmentStopSlice = tripStopIds[i].slice(startStopIndex, j + 1);
@@ -129,7 +244,6 @@ function findTrip(result) {
               segmentStats = calculateTripStats(segmentStopSlice, segmentTimeSlice, allStopsMap);
           }
 
-          // Existing spacing logic
           const spacing = j > 0 ? (totalStats.distance / j) : 0;
 
           const isStartRow = (j === startStopIndex);
@@ -139,10 +253,8 @@ function findTrip(result) {
               if (stopId[k] == tripStopIds[i][j]) {
                   const stopLink = `stop.html?agency=${agency}&stop=${tripStopIds[i][j]}`;
                   let stopRow = "";
-                  // i need to force push this again
                   if (j < startStopIndex)
                   {
-                    // before starting stop, blank columns for segment stats
                     stopRow = `<tr${rowClass}><td><a href="${stopLink}">${tripStopTimes[i][j]}</a></td>
                                 <td>${stopName[k]}</td>
                                 <td>${totalStats.distance} mi</td>
@@ -153,7 +265,6 @@ function findTrip(result) {
                   }
                   else
                   {
-                    // Updated row to include segment stats
                     stopRow = `<tr${rowClass}><td><a href="${stopLink}">${tripStopTimes[i][j]}</a></td>
                                 <td>${stopName[k]}</td>
                                 <td>${totalStats.distance} mi</td>
@@ -168,7 +279,6 @@ function findTrip(result) {
               }
           }
 
-          // 3. Update the Main UI Stats
           document.getElementById("duration").innerHTML = ("<b>Total Trip Duration:</b> " + totalStats.duration + " minutes");
           document.getElementById("dist").innerHTML = ("<b>Total Trip Distance:</b> " + totalStats.distance + " miles");
           document.getElementById("speed").innerHTML = ("<b>Avg Trip Speed:</b> " + totalStats.speed + " mph");
@@ -176,6 +286,8 @@ function findTrip(result) {
       }
     }
   }
+
+  mapFunct();
 }
 
 function getStopIDs()
