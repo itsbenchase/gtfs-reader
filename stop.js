@@ -15,8 +15,16 @@ const cumLons = [];
 
 const currentStopIds = [];
 const allStopsMap = {};
-const fullTripStopIds = [];    // New: Stores the arrays of stop IDs
-const fullTripStopTimes = [];  // New: Stores the arrays of stop times
+const fullTripStopIds = [];
+const fullTripStopTimes = [];
+
+// Stop destinations map state
+let map;
+let allFeatures = [];
+let bounds = new maplibregl.LngLatBounds();
+let dayValue = "0";
+let originStopInfo = null;
+let reachableDestinationsMap = {}; // destStopId -> { stopId, name, lat, lon, routes: Set, departuresByDay: { 0..6: Set } }
 
 var result = "no data";
 var agency = "no data";
@@ -34,48 +42,43 @@ function funct()
   var paramName3 = 'route';
   route = parsedUrl.searchParams.get(paramName3);
 
-  // 1. Define the URL for your agency's trips file
+  const daySelect = document.getElementById("dayDrop");
+  if (daySelect) {
+    daySelect.addEventListener("change", handleSelectChange);
+  }
+
   const testAgencyUrl = ("trips/" + agency + "_trips.txt");
   
   fetch(testAgencyUrl)
     .then(r => r.text())
     .then((text) => {
       const agencyUrlFile = text.split("\n");
-      agencyUrlFile.pop(); // Remove the trailing empty line
+      agencyUrlFile.pop();
 
       for (let i = 0; i < agencyUrlFile.length; i++) {
         let data = agencyUrlFile[i];
 
-        // 2. Parse Trip ID (before first ;)
         tripIds.push(data.substring(0, data.indexOf(";")));
         data = data.substr(data.indexOf(";") + 1);
 
-        // 3. Parse Route ID
         tripRoute.push(data.substring(0, data.indexOf(";")));
         data = data.substr(data.indexOf(";") + 1);
 
-        // 4. Parse Headsign (between semicolons)
         tripHeadsign.push(data.substring(0, data.indexOf(";")));
         data = data.substr(data.indexOf(";") + 1);
 
-        // 5. Parse days block
         var dataDays = data.substr(1, data.indexOf("]") - 1);
         tripDays.push(dataDays.split(", "));
         data = data.substr(data.indexOf(";") + 1);
 
-        // 6. Parse Stop IDs [ID1, ID2, ID3...]
-        // We find the brackets, strip them, and split into an array
         let dataIds = data.substr(1, data.indexOf("]") - 1);
         fullTripStopIds.push(dataIds.split(", "));
-        data = data.substr(data.indexOf(";") + 2); // Move past the ]; 
+        data = data.substr(data.indexOf(";") + 2);
 
-        // 7. Parse Stop Times [08:00:00, 08:05:00...]
-        // Final block in the line
-        let dataTimes = data.substr(0, data.length - 1); // Strip the final ]
+        let dataTimes = data.substr(0, data.length - 1);
         fullTripStopTimes.push(dataTimes.split(", "));
       }
 
-      // 8. Fetch stop coordinates before trying to calculate stats
       getStops(result); 
     });
 }
@@ -89,17 +92,244 @@ function getStops(result) {
       stopUrlFile.pop();
 
       for (let i = 0; i < stopUrlFile.length; i++) {
-        var data = stopUrlFile[i].split(","); // Using split is cleaner for CSV
+        var data = stopUrlFile[i].split(",");
         stopId.push(data[0]);
         stopName.push(data[1]);
         stopLat.push(data[2]);
         stopLon.push(data[3]);
         
-        // Map ID to Lat/Lon for the utility to use
-        allStopsMap[data[0]] = { lat: parseFloat(data[2]), lon: parseFloat(data[3]) };
+        allStopsMap[data[0]] = {
+          name: data[1],
+          lat: parseFloat(data[2]),
+          lon: parseFloat(data[3])
+        };
       }
       findTrips(result);
     });
+}
+
+function parseMinutes(timeStr) {
+  if (!timeStr) return NaN;
+  const parts = timeStr.trim().split(":").map(Number);
+  if (parts.length < 2 || parts.some(isNaN)) return NaN;
+  return (parts[0] * 60) + parts[1];
+}
+
+function buildReachableDestinations(originId) {
+  reachableDestinationsMap = {};
+  originStopInfo = null;
+
+  const oIdx = stopId.indexOf(originId);
+  if (oIdx !== -1 && !isNaN(parseFloat(stopLat[oIdx])) && !isNaN(parseFloat(stopLon[oIdx]))) {
+    originStopInfo = {
+      id: stopId[oIdx],
+      name: stopName[oIdx],
+      lat: parseFloat(stopLat[oIdx]),
+      lon: parseFloat(stopLon[oIdx])
+    };
+  }
+
+  for (let l = 0; l < tripIds.length; l++) {
+    if (route !== null && route !== tripRoute[l]) {
+      continue;
+    }
+
+    const sIds = fullTripStopIds[l] || [];
+    const sTimes = fullTripStopTimes[l] || [];
+
+    for (let k = 0; k < sIds.length; k++) {
+      if (sIds[k] !== originId) continue;
+
+      const originMins = parseMinutes(sTimes[k]);
+      const isDaytimeOriginDep = !isNaN(originMins) && originMins >= 360 && originMins <= 1200;
+
+      for (let m = k + 1; m < sIds.length; m++) {
+        const destId = sIds[m];
+        if (!destId || destId === originId) continue;
+
+        const destInfo = allStopsMap[destId];
+        if (!destInfo || isNaN(destInfo.lat) || isNaN(destInfo.lon)) continue;
+
+        if (!reachableDestinationsMap[destId]) {
+          reachableDestinationsMap[destId] = {
+            id: destId,
+            name: destInfo.name || destId,
+            lat: destInfo.lat,
+            lon: destInfo.lon,
+            routes: new Set(),
+            departuresByDay: { 0: new Set(), 1: new Set(), 2: new Set(), 3: new Set(), 4: new Set(), 5: new Set(), 6: new Set() }
+          };
+        }
+
+        const entry = reachableDestinationsMap[destId];
+        entry.routes.add(tripRoute[l]);
+
+        if (isDaytimeOriginDep) {
+          for (let j = 0; j < 7; j++) {
+            if (tripDays[l].toString().includes(j.toString())) {
+              entry.departuresByDay[j].add(originMins);
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+function computeDestinationFreq(destEntry, dayStr) {
+  const dayKey = Number(dayStr);
+  const depSet = destEntry.departuresByDay[dayKey] || new Set();
+  const sortedTimes = Array.from(depSet).sort((a, b) => a - b);
+  const tripCount = sortedTimes.length;
+
+  if (tripCount > 1) {
+    const firstBus = sortedTimes[0];
+    const lastBus = sortedTimes[tripCount - 1];
+    const span = lastBus - firstBus;
+    const gaps = tripCount - 1;
+    return Math.max(1, Math.round(span / gaps));
+  } else if (tripCount === 1) {
+    return 999;
+  }
+  return 0;
+}
+
+function renderDestinationFeatures() {
+  allFeatures = [];
+  bounds = new maplibregl.LngLatBounds();
+
+  const destEntries = Object.values(reachableDestinationsMap);
+  for (let i = 0; i < destEntries.length; i++) {
+    const d = destEntries[i];
+    const freq = computeDestinationFreq(d, dayValue);
+
+    allFeatures.push({
+      'type': 'Feature',
+      'properties': {
+        'id': d.id,
+        'agency': agency,
+        'name': d.name,
+        'freq': freq,
+        'isOrigin': 0,
+        'routes': Array.from(d.routes).join(' / ')
+      },
+      'geometry': {
+        'type': 'Point',
+        'coordinates': [d.lon, d.lat]
+      }
+    });
+    bounds.extend([d.lon, d.lat]);
+  }
+
+  if (originStopInfo && !isNaN(originStopInfo.lon) && !isNaN(originStopInfo.lat)) {
+    allFeatures.push({
+      'type': 'Feature',
+      'properties': {
+        'id': originStopInfo.id,
+        'agency': agency,
+        'name': originStopInfo.name,
+        'freq': -1,
+        'isOrigin': 1,
+        'routes': ''
+      },
+      'geometry': {
+        'type': 'Point',
+        'coordinates': [originStopInfo.lon, originStopInfo.lat]
+      }
+    });
+    bounds.extend([originStopInfo.lon, originStopInfo.lat]);
+  }
+
+  allFeatures.sort((a, b) => {
+    if (a.properties.isOrigin) return 1;
+    if (b.properties.isOrigin) return -1;
+    return (b.properties.freq || 9999) - (a.properties.freq || 9999);
+  });
+
+  if (map && map.getSource('bus-stops')) {
+    map.getSource('bus-stops').setData({
+      'type': 'FeatureCollection',
+      'features': allFeatures
+    });
+    if (!bounds.isEmpty()) {
+      map.fitBounds(bounds, { padding: 40, duration: 2000 });
+    }
+  }
+}
+
+function mapFunct() {
+  map = new maplibregl.Map({
+    container: 'map',
+    style: 'https://tiles.openfreemap.org/styles/positron'
+  });
+
+  map.on('load', () => {
+    map.addSource('bus-stops', {
+      'type': 'geojson',
+      'data': { 'type': 'FeatureCollection', 'features': [] }
+    });
+
+    map.addLayer({
+      'id': 'stops-layer',
+      'type': 'circle',
+      'source': 'bus-stops',
+      'layout': {
+        'circle-sort-key': [
+          'case',
+          ['==', ['get', 'isOrigin'], 1], 2000,
+          ['==', ['get', 'freq'], 0], -1,
+          ['-', 1000, ['get', 'freq']]
+        ]
+      },
+      'paint': {
+        'circle-radius': 4,
+        'circle-stroke-width': 1,
+        'circle-stroke-color': '#000000',
+        'circle-color': [
+          'case',
+          ['==', ['get', 'isOrigin'], 1], '#000000',
+          [
+            'step', ['get', 'freq'],
+            '#cfcfcf', 0.5, '#ae00c3', 7.5, '#00fff7', 15.5, '#56ff34', 30.5, '#fcff00', 60.5, '#ff0725', 120.5, '#8d6726'
+          ]
+        ]
+      }
+    });
+
+    renderDestinationFeatures();
+  });
+
+  map.on('click', 'stops-layer', (e) => {
+    const p = e.features[0].properties;
+    const routeLinks = p.routes
+      ? p.routes.split(' / ').map(r =>
+          `<a class="map route" href="route.html?agency=${p.agency}&route=${r}">${r}</a>`
+        ).join(' / ')
+      : '';
+
+    new maplibregl.Popup()
+      .setLngLat(e.lngLat)
+      .setHTML(`
+        <div class="stop-popup">
+          <a class="map stop-name" href="stop.html?agency=${p.agency}&stop=${p.id}">
+            <strong>${p.name}</strong>
+          </a>
+          <div style="font-size: 12px">${p.agency}</div>
+          <div class="route-list">${routeLinks}</div>
+        </div>
+      `).addTo(map);
+  });
+}
+
+function handleSelectChange(event) {
+  dayValue = event.target.value;
+  if (map && map.getSource('bus-stops')) {
+    map.getSource('bus-stops').setData({
+      'type': 'FeatureCollection',
+      'features': []
+    });
+    renderDestinationFeatures();
+  }
 }
 
 function findTrips(result) {
@@ -108,10 +338,8 @@ function findTrips(result) {
   let timeBins = {};
   let stopRoutes = [];
   
-  // Temporary storage to hold trip objects before sorting
   let tripsByDay = { 0: [], 1: [], 2: [], 3: [], 4: [], 5: [], 6: [] };
 
-  // Setup UI placeholders
   for (let j = 0; j < 7; j++) {
     document.getElementById("summary").innerHTML += `<br><span id="trip-count-${j}">${dayNames[j]} Trips: 0</span><span id="stats-${j}"></span><br>`;
     timeBins[j] = {};
@@ -122,42 +350,36 @@ function findTrips(result) {
       document.getElementById("stop").innerHTML += `${stopName[i]} (${stopId[i]})`;
 
       for (let l = 0; l < tripIds.length; l++) {
-        for (let k = 0; k < fullTripStopIds[l].length; k++) { // Fixed: length check on the specific sub-array
+        for (let k = 0; k < fullTripStopIds[l].length; k++) {
           if (stopId[i] == fullTripStopIds[l][k]) {
 
-            // route optionally specified
             if (route !== null)
             {
               if (route === tripRoute[l])
               {
-                // 1. CALCULATE STATS & TIME
                 const tripDetails = calculateTripStats(fullTripStopIds[l], fullTripStopTimes[l], allStopsMap);
                 let timeStr = fullTripStopTimes[l][k]; 
                 let [hrs, mins] = timeStr.split(':').map(Number);
                 let totalMins = (hrs * 60) + mins;
                 let headsign = tripHeadsign[l];
                 
-                // add route to stop
                 if (!stopRoutes.includes(tripRoute[l]))
                 {
                   stopRoutes.push(tripRoute[l]);
                 }
 
-                // 2. CREATE A TRIP OBJECT
                 const tripObj = {
-                  timeMins: totalMins, // Used for sorting
+                  timeMins: totalMins,
                   html: `<td><a href="trip.html?agency=${agency}&trip=${tripIds[l]}&from=${stopId[i]}">${timeStr}</a></td>
                         <td><a class=route href="route.html?agency=${agency}&route=${tripRoute[l]}">${tripRoute[l]}</a></td>
                         <td>${headsign}</td>
                         <td>${tripDetails.duration} min</td><td>${tripDetails.distance} mi</td><td>${tripDetails.speed} mph</td>`
                 };
 
-                // 3. ASSIGN TO RELEVANT DAYS
                 for (let j = 0; j < 7; j++) {
                   if (tripDays[l].toString().includes(j.toString())) {
                     tripsByDay[j].push(tripObj);
                     
-                    // Frequency logic (06:00 to 20:00)
                     if (totalMins >= 360 && totalMins <= 1200) {
                       if (!timeBins[j][headsign]) timeBins[j][headsign] = [];
                       timeBins[j][headsign].push(totalMins);
@@ -166,38 +388,31 @@ function findTrips(result) {
                 }
               }
             }
-
-            // default, same code but all routes listed
             else
             {
-              // 1. CALCULATE STATS & TIME
               const tripDetails = calculateTripStats(fullTripStopIds[l], fullTripStopTimes[l], allStopsMap);
               let timeStr = fullTripStopTimes[l][k]; 
               let [hrs, mins] = timeStr.split(':').map(Number);
               let totalMins = (hrs * 60) + mins;
               let headsign = tripHeadsign[l];
               
-              // add route to stop
               if (!stopRoutes.includes(tripRoute[l]))
               {
                 stopRoutes.push(tripRoute[l]);
               }
 
-              // 2. CREATE A TRIP OBJECT
               const tripObj = {
-                timeMins: totalMins, // Used for sorting
+                timeMins: totalMins,
                 html: `<td><a href="trip.html?agency=${agency}&trip=${tripIds[l]}&from=${stopId[i]}">${timeStr}</a></td>
                       <td><a class=route href="route.html?agency=${agency}&route=${tripRoute[l]}">${tripRoute[l]}</a></td>
                       <td>${headsign}</td>
                       <td>${tripDetails.duration} min</td><td>${tripDetails.distance} mi</td><td>${tripDetails.speed} mph</td>`
               };
 
-              // 3. ASSIGN TO RELEVANT DAYS
               for (let j = 0; j < 7; j++) {
                 if (tripDays[l].toString().includes(j.toString())) {
                   tripsByDay[j].push(tripObj);
                   
-                  // Frequency logic (06:00 to 20:00)
                   if (totalMins >= 360 && totalMins <= 1200) {
                     if (!timeBins[j][headsign]) timeBins[j][headsign] = [];
                     timeBins[j][headsign].push(totalMins);
@@ -211,30 +426,21 @@ function findTrips(result) {
     }
   }
 
-  // 4. SORT AND RENDER
   for (let j = 0; j < 7; j++) {
-    // Sort the array for this day by the 'timeMins' property
     tripsByDay[j].sort((a, b) => a.timeMins - b.timeMins);
-
-    // Update the counter
     document.getElementById("trip-count-" + j).innerText = `${dayNames[j]} Trips: ${tripsByDay[j].length}`;
-
-    // Join all the sorted HTML rows and inject into the DOM
     let tableRows = tripsByDay[j].map(t => `<tr>${t.html}</tr>`).join('');
     document.getElementById("day" + j).innerHTML = tableRows;
   }
 
-  // 5. RENDER SUMMARY STATS (Headways)
   for (let j = 0; j < 7; j++) {
     let statsHtml = "";
-    let combinedTimes = []; // Array to hold all times for this time bin
+    let combinedTimes = [];
 
-    // First, collect all times across all headsigns
     for (let headsign in timeBins[j]) {
       combinedTimes.push(...timeBins[j][headsign]);
     }
 
-    // Calculate Overall Frequency
     if (combinedTimes.length > 0) {
       let allTimesSorted = combinedTimes.sort((a, b) => a - b);
       let totalCount = allTimesSorted.length;
@@ -248,7 +454,6 @@ function findTrips(result) {
         overallDisplay = (totalCount === 1) ? `1 trip` : `${totalCount} trips`;
       }
       
-      // Add the "Overall" line at the top of the summary
       statsHtml += `<br>Overall: ${overallDisplay}`;
     }
 
@@ -271,7 +476,6 @@ function findTrips(result) {
     document.getElementById("trip-count-" + j).innerText = `${dayNames[j]} Trips: ${tripsByDay[j].length}`;
   }
 
-  // list routes at stop
   for (let x = 0; x < stopRoutes.length; x++)
   {
     document.getElementById("routes").innerHTML += `<a class='route' href='route.html?agency=${agency}&route=${stopRoutes[x]}'>${stopRoutes[x]}</a>`;
@@ -281,7 +485,9 @@ function findTrips(result) {
     }
   }  
 
-  findNearby(result)
+  buildReachableDestinations(result);
+  mapFunct();
+  findNearby(result);
 }
 
 function findNearby(result)
