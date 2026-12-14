@@ -208,7 +208,7 @@ function mapFunct() {
 
 map.on("click", "stops-layer", (e) => {
   const p = e.features[0].properties;
-  const timePart = p.time ? ` &bull; ${p.time}` : "";
+  const timePart = p.time ? ` ${p.time}` : "";
   const distPart = (p.distance !== undefined && p.distance !== "") ? ` &bull; ${p.distance} mi` : "";
   const fromDistPart = (p.fromDistance !== undefined && p.fromDistance !== "") ? ` &bull; ${p.fromDistance} mi` : "";
 
@@ -223,7 +223,7 @@ map.on("click", "stops-layer", (e) => {
         <a class="stop-name" href="stop.html?agency=${p.agency}&stop=${p.id}">
           <strong>${p.name}</strong>
         </a>
-        <div style="font-size: 12px">${p.agency}<span style="font-size: 12px;">${timePart}${distPart}</span><span style="font-size: 12px; color=purple";${fromDistPart}</span></div>
+        <div style="font-size: 12px"><span style="font-size: 12px;">${timePart}${distPart}</span><span style="font-size: 12px; color: purple;">${fromDistPart}</span></div>
         ${routeLink}
       </div>
     `).addTo(map);
