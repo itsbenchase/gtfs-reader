@@ -2,7 +2,7 @@
 <!-- css for the legend -->
 <style>
 
-a, span, div
+a.map, span.map, div
 {
   font-family: sourcesans;
   font-size: 16px;
@@ -56,7 +56,7 @@ option
 
 #route-map-container {
     position: relative;
-    height: 420px;
+    height: 600px;
     width: 100%;
     margin: 12px 0 18px;
 }
@@ -79,7 +79,7 @@ option
 <div id="route-map-container">
     <div id="map" style="height: 100%; width: 100%;"></div>
     <div id="state-legend" class="legend">
-    <span>Day of Week: 
+    <span class="map">Day of Week: 
         <select id="dayDrop">
             <option value="0" selected>Monday</option>
             <option value="1">Tuesday</option>
@@ -90,13 +90,13 @@ option
             <option value="6">Sunday</option>
         </select></span>
         <h4>Daytime Frequency</h4>
-        <div><span style="background-color: #ae00c3"></span>Constant (&lt; 7.5 min.)</div>
-        <div><span style="background-color: #00fff7"></span>Frequent (7.5 - 15 min.)</div>
-        <div><span style="background-color: #56ff34"></span>Usable (15 - 30 min.)</div>
-        <div><span style="background-color: #fcff00"></span>Infrequent (30 - 60 min.)</div>
-        <div><span style="background-color: #ff0725"></span>Sparse (60 - 120 min.)</div>
-        <div><span style="background-color: #8d6726"></span>Rare (&gt; 120 min.)</div>
-        <div><span style="background-color: #cfcfcf"></span>No Daytime Trips</div>
+        <div><span class="map" style="background-color: #ae00c3"></span>Constant (&lt; 7.5 min.)</div>
+        <div><span class="map" style="background-color: #00fff7"></span>Frequent (7.5 - 15 min.)</div>
+        <div><span class="map" style="background-color: #56ff34"></span>Usable (15 - 30 min.)</div>
+        <div><span class="map" style="background-color: #fcff00"></span>Infrequent (30 - 60 min.)</div>
+        <div><span class="map" style="background-color: #ff0725"></span>Sparse (60 - 120 min.)</div>
+        <div><span class="map" style="background-color: #8d6726"></span>Rare (&gt; 120 min.)</div>
+        <div><span class="map" style="background-color: #cfcfcf"></span>No Daytime Trips</div>
     </div>
 </div>
 

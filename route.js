@@ -220,14 +220,14 @@ function mapFunct() {
   map.on('click', 'stops-layer', (e) => {
     const p = e.features[0].properties;
     const routeLinks = p.routes.split(' / ').map(r =>
-      `<a class="route" href="route.html?agency=${p.agency}&route=${r}">${r}</a>`
+      `<a class="map route" href="route.html?agency=${p.agency}&route=${r}">${r}</a>`
     ).join(' / ');
 
     new maplibregl.Popup()
       .setLngLat(e.lngLat)
       .setHTML(`
         <div class="stop-popup">
-          <a class="stop-name" href="stop.html?agency=${p.agency}&stop=${p.id}">
+          <a class="map stop-name" href="stop.html?agency=${p.agency}&stop=${p.id}">
             <strong>${p.name}</strong>
           </a>
           <div style="font-size: 12px">${p.agency}</div>
