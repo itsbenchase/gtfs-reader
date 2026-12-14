@@ -96,7 +96,7 @@ ne;ma-brta;BRTA (Berkshires);https://data.trilliumtransit.com/gtfs/berkshire-ma-
 ne;bsoob;BSOOB (Maine);https://gtfs.remix.com/bsoob_transit_biddeford_me_us.zip
 ne;ma-ccrta;CCRTA (Cape Cod);https://data.trilliumtransit.com/gtfs/capecod-ma-us/capecod-ma-us.zip
 ne;nh-coast;COAST (Portsmouth);https://coastbus.org/sites/default/files/google_transit/google_transit.zip
-ne;cttransit;CTtransit (Connecticut);https://www.cttransit.com/sites/default/files/2026-07/googlect_transit.zip
+ne;cttransit;CTtransit (Connecticut);https://www.cttransit.com/sites/default/files/gtfs/googlect_transit.zip
 ne;ma-frta;FRTA (Greenfield);https://data.trilliumtransit.com/gtfs/frta-ma-us/frta-ma-us.zip
 ne;ma-gatra;GATRA (Attleboro / Taunton, MA);https://gtfs.gatra.cadavl.com/GATRA/GTFS/GTFS_GATRA.zip
 ne;ct-gbt;GBT (Bridgeport, CT);https://data.trilliumtransit.com/gtfs/gbt-ct-us/gbt-ct-us.zip
@@ -110,7 +110,7 @@ ne;pvta;PVTA (Pioneer Valley);https://www.pvta.com/g_trans/google_transit.zip
 ne;ripta;RIPTA (Rhode Island);https://www.ripta.com/system/files/gtfs_file/RIPTA-GTFS.zip
 ne;ct-seat;SEAT (New London);https://gtfs.remix.com/seat_preston_ct_us.zip
 ne;ma-srta;SRTA (Fall River / New Bedford);https://data.trilliumtransit.com/gtfs/srta-ma-us/srta-ma-us.zip
-ne;ma-wrta;WRTA (Worcester);https://data.trilliumtransit.com/gtfs/wrta-ma-us/wrta-ma-us.zip
+ne;ma-wrta;WRTA (Worcester);https://gtfs.wrta.cadavl.com/WRTA/GTFS/GTFS_WRTA.zip
 rockies;rtcsnv;RTC (Las Vegas);https://developer.rtcsnv.com/transitData/google_transit.zip
 rockies;rtd;RTD (Denver);https://www.rtd-denver.com/files/gtfs/google_transit.zip
 rockies;uta;UTA (Salt Lake City);https://gtfsfeed.rideuta.com/GTFS.zip
