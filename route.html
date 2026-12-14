@@ -1,8 +1,13 @@
+<link rel="stylesheet" href="style.css">
+<link href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.18.0/dist/maplibre-gl.css" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.18.0/dist/maplibre-gl.js"></script>
+<title>localtransit.app</title>
+
 <style>
   #route-map-wrapper {
     position: relative;
     width: 100%;
-    height: 420px;
+    height: 600px;
     margin: 12px 0 18px;
   }
 
@@ -53,3 +58,49 @@
     border: 1px solid #ebebeb;
   }
 </style>
+
+
+<h1><a class="home" href="index.html">localtransit.app</a></h1>
+<h3>Route Info</h3>
+
+<script src="shared.js"></script>
+<script src="route.js?v=2d" defer></script>
+<body onload="funct()">
+
+<p id="route"><b>Route: </b></p>
+<p id="summary"><b>Summary: </b><br>Frequencies reflect daytime service between 6 am and 8 pm.</p>
+
+<div id="route-map-wrapper">
+  <div id="map"></div>
+  <div id="state-legend" class="legend">
+    <span>Day of Week:
+      <select id="dayDrop">
+        <option value="0" selected>Monday</option>
+        <option value="1">Tuesday</option>
+        <option value="2">Wednesday</option>
+        <option value="3">Thursday</option>
+        <option value="4">Friday</option>
+        <option value="5">Saturday</option>
+        <option value="6">Sunday</option>
+      </select>
+    </span>
+    <h4>Daytime Frequency</h4>
+    <div><span style="background-color: #ae00c3"></span>Constant (&lt; 7.5 min.)</div>
+    <div><span style="background-color: #00fff7"></span>Frequent (7.5 - 15 min.)</div>
+    <div><span style="background-color: #56ff34"></span>Usable (15 - 30 min.)</div>
+    <div><span style="background-color: #fcff00"></span>Infrequent (30 - 60 min.)</div>
+    <div><span style="background-color: #ff0725"></span>Sparse (60 - 120 min.)</div>
+    <div><span style="background-color: #8d6726"></span>Rare (&gt; 120 min.)</div>
+    <div><span style="background-color: #cfcfcf"></span>No Daytime Trips</div>
+  </div>
+</div>
+
+<p id="stats"><b>Stats: </b></p>
+<p id="day0a"><b>Monday: </b><table id="day0"></table></p>
+<p id="day1a"><b>Tuesday: </b><table id="day1"></table></p>
+<p id="day2a"><b>Wednesday: </b><table id="day2"></table></p>
+<p id="day3a"><b>Thursday: </b><table id="day3"></table></p>
+<p id="day4a"><b>Friday: </b><table id="day4"></table></p>
+<p id="day5a"><b>Saturday: </b><table id="day5"></table></p>
+<p id="day6a"><b>Sunday: </b><table id="day6"></table></p>
+</body>
