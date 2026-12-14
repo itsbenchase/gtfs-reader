@@ -9,13 +9,22 @@ const allStopsMap = {};
 const fullTripStopIds = [];
 const fullTripStopTimes = [];
 
-// Route stop map state (matching map_2.js)
+// Clone of map_2.js state scoped to the single route
+let agencies = [];
+let masterStops = [];
+let stopToTripsMap = {};
+
+const tripData = {
+    ids: [], routes: [], headsigns: [], days: [],
+    stopIds: [], stopTimes: []
+};
+
 let map;
-let routeStopList = [];
-let routeStopToTripsMap = {};
 let allFeatures = [];
+let currentIndex = 0;
 let bounds = new maplibregl.LngLatBounds();
 let dayValue = "0";
+const CHUNK_SIZE = 1000;
 
 var result = "no data";
 var agency = "no data";
@@ -24,12 +33,17 @@ function funct() {
   var parsedUrl = new URL(document.URL);
   console.log(parsedUrl);
 
-  result = parsedUrl.searchParams.get('route');
-  agency = parsedUrl.searchParams.get('agency');
+  var paramName = 'route';
+  result = parsedUrl.searchParams.get(paramName);
+  var paramName2 = 'agency';
+  agency = parsedUrl.searchParams.get(paramName2);
+  agencies = agency ? [agency] : [];
 
   const daySelect = document.getElementById("dayDrop");
   if (daySelect) {
     daySelect.addEventListener("change", handleSelectChange);
+  } else {
+    console.error("Could not find dayDrop dropdown element.");
   }
 
   const testAgencyUrl = ("routes/" + agency + "_routes.txt");
@@ -115,116 +129,58 @@ function getTrips(result) {
     });
 }
 
-function buildRouteStopIndex(routeTripEntries) {
-  routeStopToTripsMap = {};
+function initRouteMapData(routeTripEntries) {
+  tripData.ids = [];
+  tripData.routes = [];
+  tripData.headsigns = [];
+  tripData.days = [];
+  tripData.stopIds = [];
+  tripData.stopTimes = [];
+  masterStops = [];
+  stopToTripsMap = {};
+
   const seenStopIds = new Set();
-  routeStopList = [];
 
   for (const entry of routeTripEntries) {
     const l = entry.tripIdx;
+    tripData.ids.push(tripIds[l]);
+    tripData.routes.push(result);
+    tripData.headsigns.push(tripHeadsigns[l]);
+    tripData.days.push(entry.days);
+
     const sIds = fullTripStopIds[l] || [];
+    const sTimes = fullTripStopTimes[l] || [];
 
-    for (let k = 0; k < sIds.length; k++) {
-      const sId = sIds[k];
-      if (!sId) continue;
+    tripData.stopIds.push(sIds.map(id => `${agency}_${id}`));
+    tripData.stopTimes.push(sTimes);
 
-      if (!routeStopToTripsMap[sId]) {
-        routeStopToTripsMap[sId] = [];
-      }
-      routeStopToTripsMap[sId].push({
-        tripIdx: l,
-        stopPos: k,
-        days: entry.days
+    for (const sId of sIds) {
+      if (!sId || seenStopIds.has(sId)) continue;
+      const sInfo = allStopsMap[sId];
+      if (!sInfo) continue;
+
+      seenStopIds.add(sId);
+      masterStops.push({
+        fullId: `${agency}_${sId}`,
+        shortId: sId,
+        name: sInfo.name,
+        lat: sInfo.lat,
+        lon: sInfo.lon,
+        agency: agency
       });
-
-      if (!seenStopIds.has(sId) && allStopsMap[sId]) {
-        seenStopIds.add(sId);
-        routeStopList.push({
-          id: sId,
-          name: allStopsMap[sId].name,
-          lat: allStopsMap[sId].lat,
-          lon: allStopsMap[sId].lon,
-          agency: agency
-        });
-      }
-    }
-  }
-}
-
-function findRouteStopTrips(stopId) {
-  let uniqueTimes = new Set();
-  const refs = routeStopToTripsMap[stopId] || [];
-
-  for (const ref of refs) {
-    const l = ref.tripIdx;
-    const k = ref.stopPos;
-
-    if (ref.days && ref.days.toString().includes(dayValue.toString())) {
-      const timeStr = fullTripStopTimes[l] && fullTripStopTimes[l][k];
-      if (!timeStr) continue;
-
-      const [hrs, mins] = timeStr.split(':').map(Number);
-      const totalMins = (hrs * 60) + mins;
-
-      if (totalMins >= 360 && totalMins <= 1200) {
-        uniqueTimes.add(totalMins);
-      }
     }
   }
 
-  let finalFreq = 0;
-  const sortedTimes = Array.from(uniqueTimes).sort((a, b) => a - b);
-  const tripCount = sortedTimes.length;
-
-  if (tripCount > 1) {
-    const firstBus = sortedTimes[0];
-    const lastBus = sortedTimes[tripCount - 1];
-    const span = lastBus - firstBus;
-    const gaps = tripCount - 1;
-    finalFreq = Math.max(1, Math.round(span / gaps));
-  } else if (tripCount === 1) {
-    finalFreq = 999;
-  }
-
-  return { trips: finalFreq, routes: [result] };
+  createMasterIndex();
+  mapFunct();
 }
 
-function renderRouteStopFeatures() {
-  allFeatures = [];
-  bounds = new maplibregl.LngLatBounds();
-
-  for (let i = 0; i < routeStopList.length; i++) {
-    const s = routeStopList[i];
-    if (isNaN(s.lon) || isNaN(s.lat)) continue;
-
-    const freqData = findRouteStopTrips(s.id);
-
-    allFeatures.push({
-      'type': 'Feature',
-      'properties': {
-        'id': s.id,
-        'agency': s.agency,
-        'name': s.name,
-        'freq': freqData.trips,
-        'routes': freqData.routes.join(' / ')
-      },
-      'geometry': {
-        'type': 'Point',
-        'coordinates': [s.lon, s.lat]
-      }
-    });
-    bounds.extend([s.lon, s.lat]);
-  }
-
-  allFeatures.sort((a, b) => (b.properties.freq || 9999) - (a.properties.freq || 9999));
-
-  if (map && map.getSource('bus-stops')) {
-    map.getSource('bus-stops').setData({
-      'type': 'FeatureCollection',
-      'features': allFeatures
-    });
-    if (!bounds.isEmpty()) {
-      map.fitBounds(bounds, { padding: 40, duration: 2000 });
+function createMasterIndex() {
+  for (let l = 0; l < tripData.ids.length; l++) {
+    for (let k = 0; k < tripData.stopIds[l].length; k++) {
+      let sId = tripData.stopIds[l][k];
+      if (!stopToTripsMap[sId]) stopToTripsMap[sId] = [];
+      stopToTripsMap[sId].push({ tripIdx: l, stopPos: k });
     }
   }
 }
@@ -258,8 +214,7 @@ function mapFunct() {
         ]
       }
     });
-
-    renderRouteStopFeatures();
+    processChunks();
   });
 
   map.on('click', 'stops-layer', (e) => {
@@ -282,14 +237,109 @@ function mapFunct() {
   });
 }
 
+function processChunks() {
+  const end = Math.min(currentIndex + CHUNK_SIZE, masterStops.length);
+
+  for (let i = currentIndex; i < end; i++) {
+    const s = masterStops[i];
+    if (isNaN(s.lon) || isNaN(s.lat)) continue;
+
+    const freqData = findTrips(s.fullId);
+
+    allFeatures.push({
+      'type': 'Feature',
+      'properties': {
+        'id': s.shortId,
+        'agency': s.agency,
+        'name': s.name,
+        'freq': freqData.trips,
+        'routes': freqData.routes.join(' / ')
+      },
+      'geometry': {
+        'type': 'Point',
+        'coordinates': [s.lon, s.lat]
+      }
+    });
+    bounds.extend([s.lon, s.lat]);
+  }
+
+  currentIndex = end;
+  map.getSource('bus-stops').setData({
+    'type': 'FeatureCollection',
+    'features': allFeatures
+  });
+
+  if (currentIndex < masterStops.length) {
+    requestAnimationFrame(processChunks);
+  } else {
+    allFeatures.sort((a, b) => (b.properties.freq || 9999) - (a.properties.freq || 9999));
+    map.getSource('bus-stops').setData({ 'type': 'FeatureCollection', 'features': allFeatures });
+    if (!bounds.isEmpty()) {
+      map.fitBounds(bounds, { padding: 40, duration: 2000 });
+    }
+  }
+}
+
+function findTrips(fullId) {
+  let stopRoutes = [];
+  let uniqueTimes = new Set();
+  const refs = stopToTripsMap[fullId] || [];
+
+  for (let ref of refs) {
+    const l = ref.tripIdx;
+    const k = ref.stopPos;
+
+    if (!stopRoutes.includes(tripData.routes[l])) {
+      stopRoutes.push(tripData.routes[l]);
+    }
+
+    if (tripData.days[l].includes(dayValue)) {
+      let timeStr = tripData.stopTimes[l][k];
+      let [hrs, mins] = timeStr.split(':').map(Number);
+      let totalMins = (hrs * 60) + mins;
+
+      if (totalMins >= 360 && totalMins <= 1200) {
+        uniqueTimes.add(totalMins);
+      }
+    }
+  }
+
+  let finalFreq = 0;
+  let sortedTimes = Array.from(uniqueTimes).sort((a, b) => a - b);
+  let tripCount = sortedTimes.length;
+
+  if (tripCount > 1) {
+    let firstBus = sortedTimes[0];
+    let lastBus = sortedTimes[tripCount - 1];
+    let span = lastBus - firstBus;
+
+    let gaps = tripCount - 1;
+    finalFreq = Math.max(1, Math.round(span / gaps));
+  } else if (tripCount === 1) {
+    finalFreq = 999;
+  }
+
+  return { trips: finalFreq, routes: stopRoutes };
+}
+
+function resetGlobalState() {
+  allFeatures = [];
+  currentIndex = 0;
+  bounds = new maplibregl.LngLatBounds();
+}
+
 function handleSelectChange(event) {
   dayValue = event.target.value;
+
+  resetGlobalState();
+
   if (map && map.getSource('bus-stops')) {
     map.getSource('bus-stops').setData({
       'type': 'FeatureCollection',
       'features': []
     });
-    renderRouteStopFeatures();
+
+    processChunks();
   }
 }
 
@@ -395,8 +445,7 @@ function findRoute(result) {
 
   document.getElementById("stats").innerHTML += `<br>Distance: ${minDist} - ${maxDist} mi (Median: ${medDist} mi)<br>Time: ${minTime} - ${maxTime} min (Median: ${medTime} min)<br>Speed: ${minSpeed} - ${maxSpeed} mph (Median: ${medSpeed} mph)`;
 
-  buildRouteStopIndex(routeTripEntries);
-  mapFunct();
+  initRouteMapData(routeTripEntries);
 }
 
 function getMedian(arr) {
