@@ -38,6 +38,11 @@ async function init() {
         console.log(`Loading ${agencyId}...`);
         await loadAgency(agencyId);
     }
+
+    if (agencies.length == 1)
+    {
+        document.getElementById("legend-1").innerHTML += `<br><a href=summary.html?agency=${agencies[0]}>Agency Summary</a>`;
+    }
     
     createMasterIndex();
     

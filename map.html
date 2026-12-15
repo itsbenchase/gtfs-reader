@@ -36,6 +36,18 @@ a, span, div
     width: 10px;
 }
 
+.legend a
+{
+    color: blue;
+    font-size: 16px;
+    margin: 5px 0 5px;
+    display: inline-block;
+}
+.legend a:hover
+{
+    color: rgb(103, 103, 255);
+}
+
 select
 {
     font-family: sourcesans;
@@ -58,12 +70,12 @@ option
 <link href='https://cdn.jsdelivr.net/npm/maplibre-gl@5.18.0/dist/maplibre-gl.css' rel='stylesheet' />
 <script src='https://cdn.jsdelivr.net/npm/maplibre-gl@5.18.0/dist/maplibre-gl.js'></script>
 <script src="shared.js"></script>
-<script src="map.js?v=2b" defer></script>
+<script src="map.js?v=2c" defer></script>
 <body onload=init()>
 
 <div id="map" style="height: 100%; width: 100%;"></div>
 <div id="state-legend" class="legend">
-<span>Day of Week: 
+<span id="legend-1">Day of Week: 
     <select id="dayDrop">
         <option value="0" selected>Monday</option>
         <option value="1">Tuesday</option>
@@ -72,7 +84,8 @@ option
         <option value="4">Friday</option>
         <option value="5">Saturday</option>
         <option value="6">Sunday</option>
-    </select></span>
+    </select>
+    </span>
     <h4>Daytime Frequency</h4>
     <div><span style="background-color: #ae00c3"></span>Constant (&lt; 7.5 min.)</div>
     <div><span style="background-color: #00fff7"></span>Frequent (7.5 - 15 min.)</div>
