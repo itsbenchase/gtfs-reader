@@ -1,0 +1,625 @@
+600019,17th Street at Market St Am,33.790922,-84.394293
+600020,17th St at Village Dr,33.789471,-84.402986
+600021,Akers Mill Rd at The Crossings At Akers,33.879359,-84.464389
+600022,Akers Mill Rd at Cumberland Mall Entranc,33.879222,-84.4646
+600023,Burton Rd at Hamilton E Holmes Dr,33.755719,-84.468802
+600034,Hamilton E Holmes Dr at Burton Rd NW,33.755636,-84.46843
+600038,MLK Jr Dr at Stone Hurst Pl,33.752732,-84.469535
+600056,Six Flags Pkwy at S Service Rd,33.771951,-84.552427
+901140,Marta Holmes Station,33.754288,-84.470384
+901789,15th Street @ West Peachtree Street,33.789606,-84.387157
+920004,Cumberland Transfer Center,33.878093,-84.469153
+920005,Cumberland Blvd at Spring Hill Pkwy,33.88134,-84.474656
+920006,Spring Rd at Cumberland Blvd,33.884319,-84.474393
+920007,Cobb Pkwy at Windy Ridge Pkwy,33.889173,-84.474429
+920008,Cobb Pkwy at Herodian Way,33.891984,-84.47705
+920010,Cobb Pkwy at Kenwood Creek,33.89546,-84.480275
+920011,Cobb Pkwy at Lake Park Dr,33.898112,-84.482741
+920012,Cobb Pkwy at Ed Voyles Honda,33.900787,-84.485218
+920013,Cobb Pkwy at Windy Hill Rd,33.903621,-84.487814
+920014,Cobb Pkwy at Terrell Mill Rd,33.906233,-84.490296
+920015,Cobb Pkwy at Airport Industrial Park Dr,33.907798,-84.491697
+920016,Cobb Pkwy at Cumberland Point Dr,33.909977,-84.493755
+920017,Cobb Pkwy at After Cumberland Pt Dr,33.911317,-84.494969
+920018,Cobb Pkwy at Davis Ln,33.913177,-84.496668
+920019,Cobb Pkwy at Franklin Rd,33.915345,-84.498671
+920020,Cobb Pkwy at Franklin Dr,33.917847,-84.501013
+920021,Cobb Pkwy at Spinks Dr,33.924089,-84.506014
+920022,Cobb Pkwy at Wylie Rd,33.927752,-84.508007
+920023,Cobb Pkwy at Barclay Cir,33.929794,-84.50908
+920024,Cobb Pkwy at After Barclay Circle,33.931708,-84.5101
+920025,Cobb Pkwy at New Hope Rd,33.935876,-84.512393
+920026,Cobb Pkwy at Amf Marietta Lanes,33.938208,-84.51365
+920027,S Marietta Pkwy at Martin Ct,33.942509,-84.519031
+920028,S Marietta Pkwy at Lockheed Ave,33.94161,-84.522803
+920029,S Marietta Pkwy at Lake Dr,33.941002,-84.525802
+920030,Marietta Transfer Center,33.941707,-84.5297
+920032,S Marietta Pkwy at Rossbacher Way,33.941606,-84.522289
+920033,S Marietta Pkwy at Technology Pkwy,33.942235,-84.518214
+920034,Cobb Pkwy at S Marietta Pkwy,33.939695,-84.51474
+920035,Cobb Pkwy at Life'S Way,33.935023,-84.512218
+920036,Cobb Pkwy at Former Team Nissan,33.932489,-84.510817
+920037,Cobb Pkwy at Wylie Rd,33.928021,-84.508454
+920038,Cobb Pkwy at Spinks Dr,33.924051,-84.506338
+920039,Cobb Pkwy at Franklin Dr,33.918986,-84.502399
+920040,Cobb Pkwy at Franklin Dr,33.917157,-84.500727
+920041,Cobb Pkwy at Franklin Rd,33.91499,-84.498727
+920042,Cobb Pkwy at Enterprise Way,33.912661,-84.49655
+920043,Cobb Pkwy at Cumberland Point Dr,33.910003,-84.494109
+920045,Cobb Pkwy at Caswell Pkwy,33.906958,-84.491323
+920046,Cobb Pkwy at Terrell Mill Rd,33.905175,-84.489631
+920047,Cobb Pkwy at Windy Hill Rd,33.901549,-84.486319
+920048,Cobb Pkwy at Steve Rayman Chevrolet,33.900247,-84.485124
+920049,Cobb Pkwy at Lake Park Dr,33.89786,-84.482928
+920050,Cobb Pkwy at 2330 Cobb Apartment Homes,33.895007,-84.480248
+920051,Cobb Pkwy at Hargrove Rd,33.891794,-84.477325
+920054,Spring Rd at Cobb Pkwy,33.88568,-84.472797
+920055,Cumberland Blvd at Spring Hill Pkwy,33.88043,-84.473947
+920062,Powers Ferry Rd at Custom Signs Building,33.90849,-84.465268
+920064,W/H @ S Park Pl,33.901132,-84.476963
+920065,W/H @ S Park Pl,33.901403,-84.479352
+920066,W/H @ Venlo Ave,33.903743,-84.483656
+920067,W/H @ Cobb Pkwy,33.903485,-84.486145
+920068,W/H @ Chris Volvo,33.901814,-84.489663
+920069,W/H @ Roswell St,33.896389,-84.498935
+920070,W/H @ Atlanta Rd,33.894492,-84.521654
+920071,W/H @ Belmont Cir,33.894696,-84.527179
+920072,W/H @ San Fernando Dr,33.894825,-84.535342
+920073,W/H @ Old Concord Rd,33.894645,-84.540567
+920074,W/H @ Wakita Dr,33.894741,-84.54723
+920075,W/H @ Bouldercrest Dr,33.894835,-84.550688
+920076,W/H @ Larose Dr,33.894904,-84.555666
+920077,W/H @ Kennedy Ln,33.894984,-84.563586
+920078,W/H @ Beverly Ln,33.895172,-84.572165
+920079,Austell Rd at Arkose Dr,33.896502,-84.575211
+920080,County Services Pkwy at Kurt Dr,33.899229,-84.573929
+920081,County Services Pkwy at Al Bishop Dr,33.904022,-84.58181
+920082,County Services Pkwy at Cobb Co Composti,33.909616,-84.582165
+920083,County Services Pkwy at Cobb County Heal,33.912412,-84.581896
+920084,County Services Pkwy at Department Of Mo,33.914559,-84.582035
+920085,P/S @ Cunningham Rd,33.921591,-84.578512
+920086,P/S @ Bellemeade Dr,33.923763,-84.575327
+920087,P/S @ Natchez Trace,33.925107,-84.573437
+920088,P/S @ Longwood Dr,33.927402,-84.569989
+920089,P/S @ Booth Rd,33.931111,-84.563938
+920090,P/S @ Springs Landing Apts,33.933006,-84.560707
+920091,P/S @ Chestnut Hill Rd,33.934022,-84.559015
+920092,P/S @ Sandtown Rd,33.935304,-84.556875
+920095,Powder Springs St at W Dixie Ave,33.941648,-84.551918
+920099,Roswell St at Anderson St,33.951664,-84.547208
+920100,Roswell St at Cole St,33.950385,-84.543553
+920101,Fairground St at Pierce St,33.948844,-84.536052
+920102,Fairground St at Frasier St,33.94732,-84.535938
+920104,S Marietta Pkwy at Parkway Plaza,33.943001,-84.532776
+920105,Fairground St at S Marietta Pkwy,33.944132,-84.535069
+920106,Fairground St at Frasier St,33.946208,-84.535499
+920107,Fairground St at Pierce St,33.949059,-84.535852
+920108,Roswell St at Rogers St,33.950527,-84.538146
+920109,Roswell St at Lakewood Dr,33.950314,-84.541484
+920112,P/S @ Griggs St,33.94477,-84.551307
+920113,P/S @ W Gramling St,33.940252,-84.552497
+920114,P/S @ Sandtown Rd,33.935749,-84.55667
+920115,P/S @ Chestnut Hill Rd,33.934041,-84.559508
+920116,P/S @ Booth Rd,33.931204,-84.564172
+920117,P/S @ Laurel Springs Ln,33.927013,-84.570969
+920118,P/S @ Baltimore Pl,33.923526,-84.576185
+920119,P/S @ Cunningham Rd,33.922274,-84.578002
+920121,County Services Pkwy at Cobb County Publ,33.914559,-84.582234
+920122,County Services Pkwy at Cobb County Heal,33.912354,-84.582236
+920123,County Services Pkwy at Cobb County Park,33.909675,-84.582437
+920124,County Services Pkwy at Al Bishop Dr,33.903894,-84.582092
+920125,County Services Pkwy at Austell Rd,33.898653,-84.573371
+920126,Austell Rd at Arkose Dr,33.897035,-84.575092
+920127,W/H @ Cherrywood Ln,33.894942,-84.572016
+920128,W/H @ Favor Rd,33.89478,-84.564716
+920129,W/H @ Larose Dr,33.894691,-84.556247
+920130,W/H @ Benson Poole Rd,33.89448,-84.54448
+920131,W/H @ Old Concord Rd,33.894418,-84.540506
+920132,W/H @ Beaver Creek Rd,33.894311,-84.530768
+920133,W/H @ Belmont Cir,33.89421,-84.52206
+920134,W/H @ Roswell St,33.895617,-84.499779
+920135,W/H @ Cobb Pkwy,33.902092,-84.488526
+920136,W/H @ Cobb Pkwy,33.90335,-84.48477
+920137,W/H @ N Park Pl,33.903154,-84.48177
+920138,W/H @ S Park Pl,33.901217,-84.479582
+920139,W/H @ Corporate Plaza Pkwy,33.901004,-84.478042
+920140,Windy Hill Road @ Circle 75 Parkway,33.899919,-84.47458
+920144,Spring Rd SE at Galleria Ln,33.883419,-84.48211
+920145,Spring Rd SE at Carolyn Dr,33.883473,-84.486879
+920146,Spring Rd SE at Cumberland Valley Dr,33.883808,-84.499662
+920147,Spring Rd at Jonquil Dr,33.882255,-84.505049
+920148,Concord Rd SE at Atlanta Rd,33.880345,-84.51404
+920149,Concord Rd SE at Khuan'S Hair Design / A,33.876254,-84.525476
+920150,S Cobb Dr at Mill Pond Rd,33.860916,-84.518737
+920151,S Cobb Dr,33.856839,-84.514416
+920152,S Cobb Dr at King Springs Rd,33.860914,-84.518323
+920153,S Cobb Dr at Lake Dr,33.871064,-84.528041
+920154,S Cobb Dr at Concord Rd,33.876112,-84.531384
+920155,S Cobb Dr at Ask-Kay Dr,33.880092,-84.532941
+920156,S Cobb Dr at Plaza Dr,33.882982,-84.534007
+920157,S Cobb Dr at Powder Springs St,33.887313,-84.535644
+920158,S Cobb Dr at Glendale Pl,33.892517,-84.537597
+920159,S Cobb Dr at Windy Hill Rd,33.89511,-84.538571
+920160,S Cobb Dr at Old Concord Rd,33.900251,-84.540545
+920161,S Cobb Dr at Pat Mell Rd,33.903281,-84.541693
+920162,S Cobb Dr at Dink Ln,33.904544,-84.542197
+920163,S Cobb Dr at Harmony Meadows Apartments,33.90597,-84.54275
+920164,S Cobb Dr at Waldrep Cir,33.909288,-84.544097
+920166,S Cobb Dr at Oak St,33.914247,-84.547253
+920167,S Cobb Dr at Barber Rd,33.916168,-84.548165
+920168,S Cobb Dr at Austell Rd,33.917542,-84.548632
+920169,S Cobb Dr at Walthall Ave,33.922635,-84.550114
+920170,S Cobb Dr at Leader Rd,33.923661,-84.550359
+920171,S Cobb Dr at Leader Rd,33.926666,-84.551122
+920172,S Cobb Dr at Beech Rd,33.929482,-84.550711
+920173,S Cobb Dr at Carruth Dr,33.93055,-84.550204
+920174,S Cobb Dr at Appleton Dr,33.932384,-84.548626
+920175,S Cobb Dr at Pearl St,33.934861,-84.543259
+920176,Fairground St at Commerce Park Dr,33.939938,-84.535061
+920177,Fairground St at S Marietta Pkwy,33.942468,-84.534935
+920178,Fairground St at Commerce Park Dr,33.941747,-84.535232
+920179,Fairground St at Glover St,33.938682,-84.535243
+920180,Fairground St at S Cobb Dr,33.933292,-84.501716
+920181,S Cobb Dr at Atlanta St,33.935476,-84.542101
+920182,S Cobb Dr at Pearl St,33.934211,-84.546297
+920183,S Cobb Dr at Appleton Dr,33.933153,-84.547992
+920184,S Cobb Dr at Lakeside Apts,33.931856,-84.549599
+920185,S Cobb Dr at Beech Rd,33.929461,-84.55102
+920186,S Cobb Dr at Booth Rd,33.925611,-84.551281
+920187,S Cobb Dr at Walthall Ave,33.921551,-84.550104
+920188,S Cobb Dr at Austell Rd,33.916047,-84.548414
+920189,S Cobb Dr at Oak St,33.912303,-84.546352
+920190,S Cobb Dr at Waldrep Cir,33.909237,-84.544392
+920191,S Cobb Dr at Harmony Meadows Apts,33.905831,-84.543002
+920192,S Cobb Dr at Pat Mell Rd,33.903887,-84.542283
+920193,S Cobb Dr at Benson Poole Rd,33.899813,-84.540755
+920194,S Cobb Dr at Windy Hill Rd,33.895349,-84.539048
+920195,S Cobb Dr at Glendale Pl,33.89194,-84.537768
+920196,S Cobb Dr at Powder Springs St,33.886908,-84.535841
+920197,S Cobb Dr at Plaza Dr,33.883516,-84.534562
+920198,S Cobb Dr at Ask-Kay Dr,33.880354,-84.533374
+920199,S Cobb Dr at Church Rd,33.877259,-84.532201
+920200,S Cobb Dr at Concord Rd,33.873047,-84.530305
+920201,Concord Rd SE at Mccaulley Rd,33.875808,-84.521949
+920202,Spring Rd SE at Atlanta Rd,33.880119,-84.511787
+920203,Spring Rd SE at Jonquil Dr,33.881976,-84.505061
+920204,Spring Rd SE at Village Pkwy,33.883567,-84.499212
+920205,Spring Rd SE at Campbell Rd,33.883208,-84.487046
+920207,S Service Rd at Riverside Pkwy,33.772558,-84.557843
+920208,Six Flags Dr at Riverside Pkwy,33.776794,-84.564227
+920209,Six Flags Dr at Six Flags Pkwy,33.77739,-84.565456
+920210,Six Flags Dr at Elsner Rd,33.778088,-84.569922
+920211,Six Flags Dr at Factory Shoals Rd,33.777955,-84.571912
+920212,S Cobb Dr at King Springs Rd,33.858315,-84.516189
+920213,S Cobb Dr at Cooper Lake Rd,33.846521,-84.504687
+920214,Factory Shoals Rd at Britt Rd,33.795732,-84.571737
+920215,Factory Shoals Rd at Mableton Pkwy,33.801063,-84.567652
+920216,Mableton Pkwy at Old Powder Springs Rd,33.806775,-84.570458
+920217,Mableton Pkwy at Old Gordon Road,33.813269,-84.57214
+920218,Mableton Pkwy at Veterans Memorial Hwy,33.81739,-84.575212
+920219,Floyd Rd at Veterans Memorial Hwy,33.819436,-84.576022
+920220,Floyd Rd at Fontaine Rd,33.8234,-84.575381
+920221,Mable House Park And Ride,33.826399,-84.575605
+920222,Floyd Rd at Ayres Rd,33.832172,-84.575768
+920223,Floyd Rd at White Blvd,33.835739,-84.576019
+920224,Floyd Rd at Hicks Rd,33.8413,-84.579228
+920225,Floyd Rd at Bates Rd,33.847145,-84.585255
+920226,Floyd Rd at Trestle Dr,33.852485,-84.588237
+920227,Floyd Rd at East-West Conn,33.855024,-84.588853
+920228,East-West Connector at Floyd Rd,33.855348,-84.593773
+920229,East-West Connector at Hospital South Dr,33.85508,-84.599391
+920230,Austell Rd at East-West Conn,33.855059,-84.602306
+920231,Austell Rd at Hospital South Dr,33.856537,-84.60141
+920232,Austell Rd at Story Pl SW,33.859818,-84.5988
+920233,Austell Rd at Floyd Rd,33.864047,-84.595137
+920234,Austell Rd at Mimosa Dr,33.867181,-84.592815
+920235,Austell Rd at Amy Ln,33.869179,-84.591501
+920236,Austell Rd at Westbrook Mobile Homes,33.871301,-84.590819
+920237,Austell Rd at Lanier Dr,33.873423,-84.590273
+920238,Austell Rd at Byers Dr,33.878333,-84.588989
+920239,Austell Rd at Milford Church Rd,33.881372,-84.588228
+920240,Austell Rd at Crest Ridge Rd,33.885601,-84.586123
+920241,Austell Rd at E Callaway Rd,33.888364,-84.583265
+920242,Austell Rd at Hicks Rd,33.891021,-84.578675
+920243,Austell Rd at County Services Pkwy,33.898233,-84.57316
+920244,Austell Rd at Lorene Dr,33.900437,-84.570358
+920245,Austell Rd at Pat Mell Rd,33.903352,-84.566721
+920246,Austell Rd at Cunningham Rd,33.905191,-84.563854
+920247,Austell Rd at Austell Circle,33.909263,-84.559292
+920248,Austell Rd at Sandtown Rd,33.91122,-84.557548
+920249,Austell Rd at Cochran Rd,33.913878,-84.554397
+920250,Austell Rd at Knox Dr,33.915435,-84.552524
+920251,Austell Rd at Pair St,33.917616,-84.550611
+920253,Atlanta Rd at Austell Rd,33.922955,-84.542653
+920254,Atlanta St at S Cobb Dr,33.936406,-84.541103
+920255,S Marietta Pkwy at Atlanta St,33.947668,-84.547813
+920256,S Marietta Pkwy at Manget St,33.943184,-84.539164
+920257,S Marietta Pkwy at Manget St,33.943372,-84.540346
+920258,Atlanta St at S Marietta Pkwy,33.946571,-84.5481
+920259,Atlanta St at S Cobb Dr,33.937246,-84.541954
+920260,Atlanta Rd at Clay Dr,33.923606,-84.542825
+920261,Austell Rd at Joyner Ave,33.921417,-84.544906
+920262,Austell Rd at S Cobb Dr,33.919166,-84.548504
+920263,Austell Rd at Pair St,33.917101,-84.551444
+920264,Austell Rd at Sandtown Rd,33.913878,-84.554837
+920265,Austell Rd at Austell Cir,33.909251,-84.55961
+920266,Austell Rd at Cunningham Rd,33.905546,-84.563815
+920267,Austell Rd at Pat Mell Rd,33.903564,-84.566836
+920268,Austell Rd at Kurt Dr,33.900411,-84.570725
+920269,Austell Rd at Windy Hill Rd,33.894903,-84.576745
+920270,Austell Rd at Callaway Rd,33.888784,-84.583086
+920271,Austell Rd at Waymar Dr,33.885732,-84.586382
+920272,Austell Rd at Milford Church Rd,33.882404,-84.58833
+920273,Austell Rd at Pair Rd,33.876805,-84.589686
+920274,Austell Rd at Raes Creek Rd,33.871353,-84.591103
+920275,Austell Rd at Mimosa Dr,33.867739,-84.592783
+920276,Austell Rd at Reed Dr,33.865099,-84.594613
+920277,Austell Rd SW at Hurt Rd SW,33.861832,-84.59743
+920278,Austell Rd SW at Mulkey Rd SW,33.85771,-84.600986
+920279,Austell Rd at Hospital South Dr,33.856221,-84.601936
+920280,East-West Connector at Brookwood Dr,33.854898,-84.598895
+920281,East-West Connector at Floyd Rd,33.856003,-84.590449
+920282,Floyd Rd at Willowbrook Lane,33.852914,-84.588462
+920283,Floyd Rd at Floyd Dr,33.846681,-84.585109
+920284,Floyd Rd at Hicks Rd,33.840615,-84.578467
+920285,Floyd Rd at Nickajack Rd,33.833436,-84.576109
+920286,Floyd Rd at Patterns Dr,33.831256,-84.576014
+920287,Floyd Rd at Mableton Park & Ride - Ob,33.82655,-84.575885
+920288,Floyd Rd at Fontaine Rd,33.823902,-84.575842
+920289,Floyd Rd at Veterans Memorial Hwy,33.819532,-84.576361
+920290,Mableton Pkwy at Glore Cir,33.816916,-84.574738
+920291,Mableton Pkwy at Old Alabama Rd,33.81187,-84.572182
+920292,Mableton Pkwy at Old Powder Springs Rd,33.809235,-84.571845
+920293,Mableton Pkwy SW at Lane Dr,33.805207,-84.569443
+920294,Mableton Pkwy at Factory Shoals Rd,33.802546,-84.567832
+920295,Factory Shoals Rd at S Gordon Rd,33.78983,-84.575821
+920296,Six Flags Dr at Whisper Ct,33.778131,-84.573681
+920297,Six Flags Dr at Elsner Rd,33.777702,-84.570612
+920298,Six Flags Dr at Six Flags Pkwy,33.777387,-84.565925
+920302,Frey Rd at Campus Loop,34.040827,-84.580265
+920306,Busbee Dr at Townpark Ln,34.036262,-84.575075
+920307,Cumberland Blvd at S Cobb Dr,33.84417,-84.499905
+920308,Busbee Pkwy at Pga Superstore,34.02492,-84.567858
+920309,Ring Rd at Jc Penney Entrance,34.018365,-84.565879
+920310,Busbee Pkwy at Town Center Dr,34.01354,-84.566451
+920311,Cumberland Pkwy at Atlanta Rd,33.848826,-84.491583
+920312,Barrett Pkwy at Mall Blvd,34.013432,-84.562022
+920313,Barrett Pkwy at Barrett Creek Dr,34.013861,-84.555592
+920314,Barrett Pkwy at Bells Ferry Rd,34.013776,-84.549608
+920315,Bells Ferry Rd at Barrett Pkwy,34.012718,-84.54852
+920316,Bells Ferry Rd at Arnold Ave,34.001971,-84.545456
+920317,Bells Ferry Rd at Laurel Hills Preserve,33.999476,-84.546225
+920319,Bells Ferry Rd at Bridgestone Dr,33.992823,-84.55015
+920321,Church St Ext at Loudermilk Dr,33.978281,-84.556919
+920323,Tower Road @ Kennestone Hospital Bouleva,33.970545,-84.552503
+920325,Church St at Sessions St,33.960975,-84.55019
+920326,Church St at Kennesaw Ave,33.957149,-84.550279
+920327,Cumberland Pkwy at Beech Haven Tr,33.849053,-84.482542
+920328,Cumberland Blvd at Magnolia Vinings Apts,33.852173,-84.481217
+920329,S Service Rd at Riverside Pkwy,33.771957,-84.558248
+920330,Cherokee St at Montgomery St,33.960089,-84.548662
+920331,Cherokee St at Freyer Rd,33.963482,-84.547958
+920332,Cherokee St at Chicopee Dr,33.966085,-84.547863
+920333,Cherokee St at Lewis Dr,33.969712,-84.549983
+920334,Church St Ext at Elizabeth St,33.974281,-84.552197
+920335,Bells Ferry Rd at Old 41 Hwy,33.979919,-84.55873
+920339,Bells Ferry Rd at Mark Ave,33.998139,-84.546758
+920340,Bells Ferry Rd at Arnold Ave,34.001499,-84.545394
+920341,Bells Ferry Rd at Bristol Ln,34.009636,-84.5474
+920342,Bells Ferry Rd at Highoak Dr,34.01253,-84.548368
+920343,Barrett Pkwy at Prado Ln,34.014207,-84.551487
+920344,Barrett Pkwy at Chastain Meadows Pkwy,34.01417,-84.555197
+920345,Barrett Pkwy at Busbee Pkwy,34.012487,-84.563885
+920346,Busbee Pkwy at Town Center Dr,34.013064,-84.565517
+920347,Busbee Pkwy at Garden Ridge,34.0234,-84.567565
+920348,Busbee Pkwy at Big Shanty Rd,34.02689,-84.567659
+920349,Busbee Dr at Ksu Center,34.031516,-84.572618
+920350,Busbee Dr at Townpark Ln,34.036138,-84.574755
+920354,Frey Rd at Ksu Central Parking Deck,34.041286,-84.580834
+920355,Cumberland Blvd at Publix,33.862804,-84.477209
+920361,Vaughn Rd at Barrett Corners Dr,34.001536,-84.590739
+920362,Cobb Pkwy at White Circle,33.988213,-84.574191
+920363,Cobb Pkwy at Bells Ferry Rd,33.980365,-84.556902
+920364,Cobb Pkwy at Elizabeth Church Rd,33.978598,-84.552823
+920365,Cobb Pkwy at Industrial Park Dr,33.975885,-84.546674
+920366,Cobb Pkwy at Allgood Rd,33.968884,-84.5378
+920367,Cobb Pkwy at Abc Recycling,33.966181,-84.534723
+920373,Cobb Pkwy at Seminole Pl,33.966186,-84.534358
+920374,Cobb Pkwy at Industrial Park Dr,33.971331,-84.540005
+920375,Cobb Pkwy at Industrial Park Dr,33.974633,-84.543798
+920376,Cobb Pkwy at Kennestone Circle,33.97948,-84.553975
+920377,Cobb Pkwy at Bells Ferry Rd,33.982135,-84.559837
+920378,Cobb Pkwy at White Cir,33.990968,-84.577769
+920379,Vaughn Rd at Roberts Blvd,34.003956,-84.590498
+920380,Barrett Pkwy at Barrett Lakes Blvd,34.003384,-84.578497
+920385,Busbee Pkwy at Big Shanty Rd,34.026949,-84.567928
+920386,Busbee Pkwy at Town Center Dr,34.021515,-84.567862
+920389,Akers Mill Rd at Galleria Dr,33.883327,-84.461923
+920390,Akers Mill Rd at Cobb Galleria Pkwy,33.884466,-84.460284
+920392,Akers Mill Rd at Towercreek Pkwy,33.891929,-84.454638
+920393,Akers Mill Rd at Akers Dr,33.893634,-84.453277
+920394,Akers Mill Rd at Walton On The Chattahoo,33.897029,-84.449483
+920395,Akers Mill Rd at Powers Ferry Rd,33.898661,-84.44746
+920396,Powers Ferry Rd at Rivers Apartments,33.90143,-84.449618
+920397,Powers Ferry Rd at Windy Ridge Pkwy,33.902678,-84.455079
+920398,Powers Ferry Rd at Parkwood Circle,33.903781,-84.460111
+920399,Powers Ferry Rd at Windy Hill Rd,33.905158,-84.46324
+920400,Powers Ferry Rd at Powers Ridge Office P,33.909087,-84.465008
+920401,Powers Ferry Rd at Wildwood Pkwy,33.913528,-84.465036
+920403,Powers Ferry Rd at Terrell Mill Rd,33.9207,-84.467321
+920404,Powers Ferry Rd at Powers Ferry Common,33.922125,-84.467808
+920405,Delk Rd at Powers Ferry Rd,33.924097,-84.470606
+920406,Delk Rd at Brunswick Bowling Lane,33.923004,-84.474009
+920407,Delk Rd at Bentley Rd,33.922602,-84.476313
+920408,Delk Rd at Northchase Pkwy,33.92279,-84.479936
+920409,Delk Rd at Powers Ferry Pl,33.922801,-84.482059
+920410,Franklin Gateway SE at Kingston Ct,33.924658,-84.491959
+920411,Franklin Rd at Autumn View Apartments,33.927045,-84.49255
+920412,Franklin Rd at Franklin Plaza,33.928117,-84.493623
+920413,Franklin Gateway SE at Franklin Ct,33.931443,-84.497461
+920414,Franklin Gateway SE at Citgo Gas Station,33.932667,-84.499874
+920415,Franklin Rd at Ashton Place Apartments,33.934371,-84.503111
+920416,Franklin Rd at Twin Brooks Dr,33.935935,-84.504279
+920417,Franklin Rd at Parkway Pl,33.937918,-84.506869
+920418,S Marietta Pkwy at Wylie Rd,33.940328,-84.511621
+920419,Cobb Pkwy at S Marietta Pkwy,33.942688,-84.515985
+920420,Cobb Pkwy at Freys Gin Rd,33.945353,-84.517437
+920421,Cobb Pkwy at Marietta Trade Center,33.946174,-84.517911
+920422,Cobb Pkwy at Marietta Trade Center,33.948364,-84.519086
+920426,Cobb Pkwy at N Marietta Pkwy,33.961991,-84.529665
+920427,Cobb Pkwy at Seminole Pl,33.964379,-84.532343
+920432,Fairground St at Rigby St,33.956726,-84.535635
+920433,Fairground St at Lawrence St,33.953818,-84.53481
+920434,Fairground St at Fort St,33.95389,-84.534546
+920438,Cobb Pkwy at Seminole Dr,33.964266,-84.532577
+920439,Cobb Pkwy at N Marietta Pkwy,33.961976,-84.530108
+920443,Cobb Pkwy at Marietta Trade Center,33.946058,-84.518132
+920444,S Marietta Pkwy at Cobb Pkwy,33.94075,-84.513625
+920445,S Marietta Pkwy at Wylie Rd,33.939924,-84.511722
+920446,Franklin Rd at S Marietta Pkwy,33.938535,-84.507668
+920447,Franklin Rd at Ridge Points Apartments,33.934019,-84.503009
+920448,Franklin Rd at Cinnamon Ridge,33.932374,-84.499625
+920449,Franklin Rd at Franklin Ct,33.930162,-84.496391
+920450,Franklin Rd at Marquis Place,33.927771,-84.493598
+920451,Franklin Rd at Delk Industrial Blvd,33.926289,-84.492354
+920452,Franklin Rd at Kingston Ct,33.924562,-84.49216
+920453,Delk Rd at Franklin Rd,33.922529,-84.49093
+920454,Delk Rd at Northchase Pkwy,33.922509,-84.479651
+920455,Delk Rd at Bentley Rd,33.92256,-84.475138
+920456,Delk Rd at Powers Ferry Rd,33.923957,-84.469975
+920457,Powers Ferry Rd at Powers Ferry Common,33.92206,-84.46808
+920458,Powers Ferry Rd at Terrell Mill Rd,33.918766,-84.467204
+920459,Powers Ferry Rd at Terrell Mill Rd,33.916972,-84.466689
+920460,Powers Ferry Rd at Wildwood Pkwy,33.913134,-84.465356
+920461,Powers Ferry Rd at Windy Hill Rd,33.904987,-84.463593
+920462,Powers Ferry Rd at Parkwood Circle,33.903484,-84.460138
+920463,Powers Ferry Rd at Shadowood Pkwy,33.902288,-84.454547
+920464,Powers Ferry Rd at Shadowood Office Park,33.90116,-84.449621
+920465,Akers Mill Rd at Walton On The Chattahoo,33.896764,-84.449939
+920466,Akers Mill Rd at The Columns At Akers Mi,33.895405,-84.451526
+920469,Akers Mill Rd at Galleria Dr,33.883674,-84.461856
+920470,Spring Rd SE at Spring Creek Pl,33.883586,-84.491642
+920533,Cumberland Pkwy at The Pointe At Vinings,33.875733,-84.474146
+920535,Akers Mill Rd at Towercreek Pkwy,33.891872,-84.454887
+920538,Roswell St at Alexander St,33.951037,-84.545026
+920539,Six Flags Dr at Riverside Pkwy,33.776251,-84.563511
+920540,Church St Ext at Loudermilk Dr,33.978526,-84.557188
+920542,Vaughn Rd at Cobb Pkwy,34.001634,-84.590603
+920544,Busbee Park-N-Ride,34.029134,-84.569823
+920546,Circle 75 Pkwy at 1000 Building,33.890586,-84.465106
+920547,Circle 75 Pkwy at Windy Hill Rd,33.899976,-84.474933
+920553,Circle 75 Pkwy at 900 Building,33.887577,-84.469062
+920557,Windy Ridge Pkway at Circle 75 Pway,33.893063,-84.467179
+920563,Akers Mill Rd at The Columns Entrance,33.894395,-84.452408
+920564,Powers Ferry Rd at Carithers Flowers,33.910684,-84.465
+920568,Franklin Rd at Twin Brooks Dr,33.93562,-84.504275
+920570,Cumberland Blvd at Publix,33.862769,-84.477456
+920571,Cumberland Pkwy at Paces Walk Se,33.859896,-84.479605
+920572,Cobb Pkwy at Ga 280 Delk On-Ramp,33.919595,-84.50266
+920574,Floyd Rd at White Blvd,33.836284,-84.576394
+920576,Cherokee St at Forest Ave,33.956221,-84.549022
+920578,N Marietta Pkwy at Amy Dr,33.959194,-84.532526
+920579,Cumberland Blvd at Magnolia Apts,33.852028,-84.481429
+920580,Cumberland Pkwy at Beech Haven Tr,33.84875,-84.484283
+920581,Cobb Pkwy at White Cir,33.986538,-84.569792
+920582,Cobb Pkwy at Barrett Pkwy,33.997786,-84.586073
+920583,Cumberland Blvd at Bridgehaven Dr,33.849251,-84.490213
+920584,Cumberland Pkwy at Atlanta Rd,33.848842,-84.494459
+920585,Cumberland Pkwy at S Cobb Dr,33.844671,-84.49985
+920586,S Cobb Dr at Cooper Lake Rd,33.846564,-84.50424
+920587,Cumberland Pkwy at Adams Lake Blvd,33.87557,-84.473917
+920590,S Cobb Dr at Ridgeview / Emory,33.85537,-84.512973
+920599,W/H @ N Park Pl,33.902992,-84.481078
+920600,County Services Pkwy at Cobb Co Dot,33.906603,-84.582528
+920601,W/H @ N Park Pl,33.902296,-84.480814
+920603,Austell Rd at Darnell Rd,33.920383,-84.546257
+920605,Atlanta Rd at Perrin Rd,33.931193,-84.540392
+920606,Atlanta St at Pearl St,33.946217,-84.547586
+920608,Bells Ferry Rd at Bristol Ln,34.00985,-84.547695
+920610,Bells Ferry Rd at Turner Rd,33.988254,-84.553666
+920612,Bells Ferry Rd at Field Pkwy,33.984413,-84.556559
+920613,Church St at Vann St,33.972112,-84.550994
+920614,N Marietta Pkwy at Fairground St,33.95871,-84.535919
+920615,Roberts Blvd at Cobb Place Blvd,34.00416,-84.585825
+920618,Austell Rd at Dorothy Dr,33.890503,-84.580185
+920619,Factory Shoals Rd at Britt Rd,33.795633,-84.572093
+920620,S Service Rd at Six Flags Pkwy,33.771751,-84.553071
+920623,Bells Ferry Rd at Old Bells Ferry Rd,33.984547,-84.556267
+920626,Bells Ferry Rd at Skip Wells Park,34.006716,-84.546194
+920627,Busbee Park-N-Ride,34.029358,-84.570408
+920631,Barrett Pkwy at Cobb Place Blvd,34.007712,-84.571797
+920632,Barrett Pkwy at Barrett Lakes Blvd,34.005029,-84.576487
+920633,Roberts Blvd at Cobb Place Blvd,34.004439,-84.586936
+920634,Vaughn Rd at Bentley Pl,34.003014,-84.59074
+920635,Cobb Pkwy at Barrett Pkwy,33.997729,-84.586569
+920636,Cobb Pkwy at Pete Scoggin Pkwy,33.986019,-84.569367
+920638,N Marietta Pkwy at Amy Dr,33.959096,-84.533502
+920640,Circle 75 Pkwy at 900 Building,33.887898,-84.468263
+920647,Circle 75 Pkwy at Herodian Way,33.895224,-84.468247
+920649,Circle 75 Pkwy at 1000 Building Entrance,33.889827,-84.466361
+920650,Busbee Pkwy at Town Center Dr,34.021991,-84.567601
+920651,Fairground St at Rigby St,33.956487,-84.534999
+920654,County Services Pkwy at Cobb Co Trash Tr,33.906681,-84.582242
+920663,Atlanta Rd at E Dixie Ave,33.941074,-84.544075
+920664,Atlanta Rd at E Dixie Ave,33.940981,-84.544144
+920665,Cherokee St at Blackwell St,33.95766,-84.548964
+920666,Bells Ferry Rd at Oak Harbor Trl,33.996882,-84.547529
+920668,Busbee Dr at Ksu Center,34.031998,-84.573248
+920674,Akers Mill Rd at Powers Ferry Rd,33.898445,-84.447964
+920776,Blair Bridge Rd at S Gordon Rd,33.789184,-84.580426
+920777,Blair Bridge Rd at Hembree Dr,33.786523,-84.587194
+920778,Blair Bridge Rd at Blairs View Dr,33.782245,-84.593888
+920779,Riverside Pkwy at Lake Crossing,33.779652,-84.59267
+920780,Six Flags Dr at Summer Stone Ln,33.777772,-84.58971
+920781,Six Flags Dr at Winterglen Ln,33.777656,-84.584501
+920782,Six Flags Dr at Pine View Way,33.778478,-84.580589
+920783,Six Flags Dr at Factory Shoals Rd,33.778524,-84.575947
+920784,Six Flags Dr at Factory Shoals Rd,33.77868,-84.576579
+920785,Six Flags Dr at Springchase St,33.778655,-84.579752
+920786,Six Flags Dr at Winterglen Lane,33.777876,-84.58601
+920787,Six Flags Dr at Winterbrook Way,33.778463,-84.590581
+920788,Blair Bridge Rd at Six Flags Dr,33.782242,-84.593649
+920789,Blair Bridge Rd at Pleasant Dr,33.786445,-84.587093
+920790,Blair Bridge Rd at William Rd,33.787861,-84.583454
+920791,Blair Bridge Rd at S Gordon Rd,33.789092,-84.580322
+920792,County Services Pkwy at Cobb Co Juvenile,33.916609,-84.58241
+920793,Cherokee St at Canton Rd,33.968607,-84.548366
+920797,S Marietta Pkwy at Franklin Rd,33.939597,-84.508808
+920805,County Services Pkwy at Cobb County Juve,33.91662,-84.582203
+920807,S Cobb Dr at Magnolia Dr,33.866196,-84.523838
+920808,Atlanta Rd at Generals Rd,33.930255,-84.540718
+920809,S Cobb Dr at Mccaulley Rd,33.8665,-84.523693
+920810,Spring Rd SE at Woodruff Dr,33.883161,-84.482543
+920811,Factory Shoals Rd at S Gordon Rd,33.789666,-84.575589
+920814,Circle 75 Pkwy at Days Inn,33.898448,-84.473384
+920816,Circle 75 Pkwy at Herodian Way,33.895837,-84.469191
+920828,W/H @ Village Pkwy,33.899095,-84.494562
+920829,W/H @ Village Pkwy,33.899215,-84.494007
+920830,Spring Rd SE at Sports Ave SE,33.88314,-84.477242
+920831,Spring St at Sports Ave,33.883365,-84.477978
+920892,S Marietta Pkwy at Waverly Way,33.949613,-84.551068
+920893,S Marietta Pkwy at Roswell Street,33.951858,-84.551922
+920895,S Marietta Pkwy at Crescent Cir,33.950124,-84.551554
+920898,P/S @ Bellemeade Dr,33.925233,-84.573756
+920903,Town Center Park-N-Ride,34.026592,-84.570968
+920907,Marta Arts Center Station,33.789418,-84.387119
+920913,Concord Rd SE at King Springs Rd,33.876146,-84.521154
+920914,Concord Rd SE at S Cobb Dr,33.874756,-84.529389
+920915,Concord Rd at Smyrna Fire Station No 2,33.871961,-84.534189
+920916,Concord Rd SE at N Cooper Lake Rd,33.868485,-84.537813
+920917,Hurt Rd SE at Springbrook Trl,33.867743,-84.545456
+920918,Hurt Rd SE at Landrum Dr,33.868894,-84.552965
+920919,Hurt Rd SW at Brooks Ct,33.86994,-84.555128
+920920,Hurt Rd SW at Mallard Glen,33.869985,-84.557643
+920921,Hurt Rd SW at Harris Rd,33.869954,-84.561045
+920922,Hurt Road @ Plantation Road SW,33.866579,-84.568423
+920923,Hurt Rd at Hurt Rd,33.864542,-84.569612
+920924,Hurt Rd at Donald Rd,33.863692,-84.574363
+920925,Hurt Rd at Hicks Rd,33.864429,-84.576695
+920926,Hurt Rd at Tranquil Dr,33.864685,-84.58192
+920927,Hurt Rd at Dyer Parke Ln SW,33.864431,-84.586371
+920928,Hurt Rd at Settlers Walk Way,33.863494,-84.590108
+920929,Hurt Rd at Floyd Rd,33.86224,-84.593961
+920930,Austell Rd at Orange Hill Rd,33.850868,-84.606342
+920931,Austell Rd at Anderson Mill Rd,33.849191,-84.607813
+920932,Austell Rd at Elmwood Dr,33.845959,-84.609343
+920933,Austell Rd at Seayes Rd,33.839288,-84.611243
+920934,Austell Rd at Evergreen Dr,33.83656,-84.611548
+920935,Austell Rd at Clay Rd,33.831948,-84.612573
+920936,Austell Rd at Perkerson Mill Rd SW,33.828282,-84.614421
+920937,Austell Rd at Bishop Row SW,33.821104,-84.617793
+920938,Austell Rd at Landington Dr,33.818832,-84.61819
+920939,Maxham Rd at Salt Springs Pl,33.812177,-84.619478
+920940,Maxham Rd at Salt Springs Pl,33.81006,-84.619842
+920941,Maxham Rd at Pontiac Cir,33.807898,-84.620026
+920942,Old Alabama Rd at Cardell Rd,33.801908,-84.619129
+920943,Old Alabama Rd SW at South Gordon Rd SW,33.804717,-84.611041
+920944,Old Alabama Rd SW at James Rd,33.80804,-84.598254
+920945,Old Alabama Rd SW at S Glenn Forest SW,33.808179,-84.590236
+920946,Old Alabama Rd at Pebblebrook High Schoo,33.80753,-84.581595
+920947,Old Alabama Rd SW at Pisgah Rd SW,33.808944,-84.577976
+920948,Old Alabama Rd SW at Old Powder Springs,33.809452,-84.575442
+920949,Mableton Pkwy SW at Community Rd,33.800272,-84.566573
+920950,Mableton Pkwy at Gordon Valley Lane,33.795822,-84.562692
+920951,Mableton Pkwy at South Gordon Rd,33.793866,-84.560947
+920952,S Gordon Rd at Riverside Intermediate Sc,33.790847,-84.563161
+920953,Hillcrest Dr SE at Shenandoah Trail,33.789107,-84.56444
+920954,Hillcrest Dr SE at Bonnes Dr SW,33.787121,-84.55893
+920955,Hillcrest Dr SE at Wilhelmia Dr,33.78532,-84.555661
+920956,Hillcrest Dr SE at Hillcrest Chase Ln,33.781719,-84.551161
+920957,Hillcrest Dr SE at Six Flags Pkwy,33.778967,-84.546086
+920958,Six Flags Pkwy SW at Silver Arrow Cir,33.775674,-84.55011
+920959,Six Flags Pkwy SW at Silver Arrow Cir,33.775477,-84.550111
+920960,Six Flags Pkwy SW at Bishop Rd,33.777999,-84.546797
+920961,Residential,33.780746,-84.548148
+920962,Hillcrest Dr SE at Satterlee Woods Ln,33.783447,-84.553184
+920963,Hillcrest Dr SE at Brumley Cove Dr,33.784613,-84.554586
+920964,Hillcrest Dr SE at Bridgewood Dr,33.78695,-84.557869
+920965,Hillcrest Dr SE at South Gordon Rd,33.789358,-84.564531
+920966,S Gordon Rd at Riverside Intermediate Sc,33.790954,-84.562967
+920967,Mableton Pkwy SW at South Gordon Rd SW,33.794213,-84.560913
+920968,Mableton Pkwy SW at Twain Cir,33.799466,-84.565471
+920969,Mableton Pkwy SW at Factory Schoals Rd S,33.801628,-84.567174
+920970,Old Alabama Rd at Mableton Pkwy,33.810656,-84.572634
+920971,Old Alabama Rd SW at Old Powder Springs,33.809658,-84.575004
+920972,Old Alabama Rd SW at Pisgah Rd,33.809111,-84.577649
+920973,Old Alabama Rd SW at Sunset Blvd,33.8083,-84.580308
+920974,Old Alabama Rd SW at Dunn Rd,33.808162,-84.589126
+920975,Old Alabama Rd SW at James Rd,33.808178,-84.597878
+920976,Old Alabama Rd SW at Hickory Hill Dr,33.804757,-84.611457
+920977,Old Alabama Rd at Shadygrove Walk (Not 2,33.802801,-84.617774
+920978,Maxham Rd at Poldar Way,33.808303,-84.619678
+920979,Maxham Rd at Maxham Rd,33.812614,-84.619066
+920980,Austell Rd at Landington Dr,33.819274,-84.617895
+920981,Austell Rd at Perkerson Mill Rd SW,33.827724,-84.614381
+920982,Austell Rd at Austell Plaza,33.830284,-84.613072
+920983,Austell Rd at Roberta Cir Ext,33.836599,-84.611288
+920984,Austell Rd at Stallion Pkwy SW,33.838908,-84.61098
+920985,Austell Rd at Elmwood Dr,33.846173,-84.609038
+920986,Austell Rd at Lowes,33.851094,-84.605742
+920987,Austell Rd at Orange Grove Pl,33.848114,-84.608288
+920988,Hurt Rd at Floyd Rd,33.861813,-84.59494
+920989,Hurt Rd at Creek Forest Ln,33.862817,-84.591579
+920990,Hurt Rd at Dyer Parke Ln SW,33.864215,-84.585331
+920991,Hurt Rd at Tranquil Dr,33.864577,-84.581807
+920992,Hurt Rd at Hicks Rd,33.863713,-84.575708
+920993,Hurt Rd at Donald Rd,33.863538,-84.573608
+920994,Hurt Rd at S Hurt Rd,33.864383,-84.569809
+920995,Hurt Road @ Herren Drive,33.86875,-84.566683
+920996,Hurt Rd SW at Lakeshore Dr,33.869831,-84.561049
+920997,Hurt Rd SW at Lakeshore Dr,33.869859,-84.558367
+920998,Hurt Rd SW at Brooks Ct,33.869744,-84.554468
+920999,Hurt Rd SE at Lucia Dr,33.868329,-84.550349
+921000,Hurt Rd SE at Springbrook Trail,33.867565,-84.544776
+921001,Hurt Rd at Hurt Rd,33.867172,-84.540779
+921002,Concord Rd at Alcott Dr,33.869383,-84.536889
+921003,Concord Rd SE at S Cobb Dr,33.874525,-84.529186
+921004,Cumberland Blvd at Cotton St,33.88709,-84.476188
+921005,Cumberland Blvd at Spring Rd,33.886695,-84.476125
+921012,Cumberland Blvd at Residence Inn Loop,33.885726,-84.476594
+921013,Cumberland Blvd at Cotton St,33.884908,-84.476825
+921014,Cumberland Pkwy at Home Services At Home,33.86921,-84.475457
+921015,Cumberland Pkwy at Kaiser Permanente,33.866996,-84.476801
+921016,Cumberland Pkwy at Unipro Corporate Offi,33.86722,-84.476506
+921017,Cumberland Pkwy at Home Services At Home,33.869382,-84.475673
+921027,Akers Mill Rd at Cumberland Blvd,33.888798,-84.456164
+921035,Cumberland Pkwy SE at Hampton Inn,33.877812,-84.472588
+921036,Cumberland Pkwy SE at Mt Wilkinson Pkwy,33.871957,-84.474485
+921099,Cumberland Pkwy at Mt Wilkinson Pkwy,33.871956,-84.474893
+921101,Roswell St at Waddell St,33.952302,-84.548003
+921102,S Marietta Pkwy at Whitlock Ave,33.951438,-84.552101
+921103,Rossbacher Way at East Visitor Parking,33.94113,-84.519938
+921104,Aviation Rd at S Park Dr,33.945553,-84.526739
+921105,Aviation Rd at S Park Dr,33.945431,-84.526926
+921106,Roswell St at Dodd St,33.951049,-84.522196
+921107,Roswell St at Cobb Pkwy,33.950824,-84.521569
+921108,Barrett Pkwy at Cobb Place Blvd,34.006472,-84.573206
+921109,Cherokee St at Lawrence St,33.953542,-84.548892
+921110,W/H @ Bouldercrest Dr,33.894651,-84.552044
+921111,Aviation Rd at Roswell St,33.950339,-84.527911
+921112,Aviation Rd at Roswell St,33.950511,-84.527853
+921113,Gresham Rd at Woolco Dr Tt,33.95517,-84.517248
+921114,Cobb Pkwy at Industrial Park Dr,33.971164,-84.540282
+921118,S Cobb Dr at Ridge Rd / Smyrna Towers,33.854525,-84.512609
+921119,Eloison Park,33.889855,-84.471021
+921178,Arboretum West Parking Lot,34.035651,-84.586209

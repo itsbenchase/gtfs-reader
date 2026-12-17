@@ -119,6 +119,7 @@ rockies;id-vrt;Valley Regional Transit (Boise);https://www.valleyregionaltransit
 south;fl-broward;Broward County Transit (Fort Lauderdale);https://www.broward.org/bct/documents/google_transit.zip
 south;capmetro;CapMetro (Austin);https://data.texas.gov/download/r4v4-vz24/application/zip
 south;nc-cats;CATS (Charlotte);https://gtfsrealtime.ridetransit.org/GTFSStatic/GTFS.zip
+south;ga-cobblinc;CobbLinc (Cobb County, GA);https://cobb.rideralerts.com/InfoPoint/GTFS-Zip.ashx
 south;tx-dart;DART (Dallas);http://www.dart.org/transitdata/latest/google_transit.zip
 south;okc;Embark (Oklahoma City);https://mna.mecatran.com/utw/ws/gtfsfeed/static/okc?apiKey=6a3b186a334d1e3e064f42782f6002520e60394c
 south;fl-hart;HART (Tampa);http://www.gohart.org/google/google_transit.zip
