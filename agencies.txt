@@ -43,7 +43,6 @@ midwest;ia-davenport;CitiBus (Davenport, IA);https://github.com/itsbenchase/feed
 midwest;il-connect;Connect Transit (Bloomington / Normal, IL);https://github.com/itsbenchase/feeds/raw/refs/heads/main/il-connect.zip
 midwest;oh-cota;COTA (Columbus);http://www.cota.com/data/cota.gtfs.zip
 midwest;cta;CTA (Chicago);tba
-midwest;ia-dart;DART (Des Moines);https://www.ridedart.com/gtfs/data/gtfsdata
 midwest;mi-ddot;DDOT (Detroit);https://www.detroitmi.gov/Portals/0/docs/deptoftransportation/pdfs/ddot_gtfs.zip
 midwest;mcts;MCTS (Milwaukee);https://kamino.mcts.org/gtfs/google_transit.zip
 midwest;metra;Metra (Chicago);https://github.com/itsbenchase/feeds/raw/refs/heads/main/metra.zip
