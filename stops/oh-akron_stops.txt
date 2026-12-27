@@ -1,0 +1,1832 @@
+2176,E. Aurora Rd @ Grande Village,41.311362,-81.44401
+2354,Hadden Rd & Cambridge St,41.306863,-81.45511
+4002,Southgate Transit Center,41.413475,-81.536087
+0344,S. Hawkins Ave & Edgemoor Ave,41.103373,-81.569329
+2949,Northfield Rd @ Meadowbrook Shooping Cnt,41.407067,-81.527396
+0809,Kenmore Blvd  & 27th St Overpass,41.037543,-81.571818
+0732,2nd St NW & W. Paige Ave,41.01541,-81.607514
+1843,Graham Rd  & Lake Run Blvd,41.166663,-81.411339
+2979,Darrow Rd @ Twinsburg Cleveland Clinic,41.301506,-81.440256
+2909,Olde Eight Rd & Valley View Rd,41.326616,-81.53627
+2001,W. Prospect Ave  & Superior Ave,41.497907,-81.695778
+0119,S. Arlington St & E. Exchange St,41.070385,-81.49071
+0565,Canton Rd & Coach Ln,41.036366,-81.431533
+1094,E. Waterloo Rd & Redwood,41.028822,-81.509718
+0164,S. Arlington St & N. Firestone Blvd,41.044091,-81.491325
+2987,Valley View Rd & E Highland Rd,41.299083,-81.490998
+1015,Portage Trail & Munroe Falls Ave,41.136247,-81.478414
+0345,S. Hawkins Ave & Jefferson Ave,41.10125,-81.569348
+1102,S. Main St & W. Emerling Ave,41.048028,-81.527636
+0810,Kenmore Blvd  & Wilbeth Rd,41.039792,-81.568057
+0882,East Ave & W. Wilbeth Rd,41.039269,-81.575362
+1180,5th St NE & E. Huston St,41.018244,-81.589772
+1296,Inman St & Baird St,41.058232,-81.500355
+2956,21100 Southgate Park Blvd,41.414544,-81.531654
+5020,Buchtel & Franklin St,41.076667,-81.501834
+1860,Wyoga Lake Rd @ CVCA,41.196535,-81.494485
+1174,W. State St & Glenn St,41.03325,-81.588299
+1685,W. Exchange St & Gordon Dr,41.094394,-81.549066
+2976,Darrow Rd & Terex Rd,41.216987,-81.440539
+0076,W. Market St @ Fairlawn Town Center,41.124264,-81.60191
+2829,Eastwood Ave @ Goodyear Hts Metro Park,41.084305,-81.448134
+1251,Euclid Ave & East Ave,41.075821,-81.548271
+1565,Hudson Dr & Hollywood Ave,41.158851,-81.476584
+0394,Delia Ave & Burton Ave,41.092283,-81.551043
+1357,E. Waterloo Rd & Chaffin Rd,41.029457,-81.499094
+0840,Norton Ave & 5th St NW,41.024486,-81.611363
+0895,Battles Ave & 18th St SW,41.046574,-81.562785
+0404,S. High St & Buchtel Ave,41.07725,-81.520196
+1778,Darrow Rd & Newton St,41.072879,-81.441912
+1706,Garman Rd & Portage Path,41.11644,-81.549421
+1146,E. Exchange St & Arc Dr,41.074424,-81.517034
+0369,S. Hawkins Ave  & Thorndale Dr,41.09363,-81.569307
+0584,Canton Rd & Calvin Dr,41.029288,-81.425542
+3008,East Ave & S. Munroe Rd,41.100869,-81.416516
+5011,Buchtel & Spicer St,41.076638,-81.505705
+1469,N. Arlington St & McNaughton St,41.074089,-81.49063
+1062,E. Tallmadge Ave & Vane Ave,41.102038,-81.479979
+1267,Brown St & Stanton Ave,41.052867,-81.510096
+2734,N. Howard & Ridge,41.089312,-81.516236
+0066,W. Market St & S. Revere Rd,41.12205,-81.597058
+0250,2086 Romig Rd,41.056566,-81.581204
+0413,E. Market St & Carroll St,41.075607,-81.494817
+2682,S. High St @ 401 Lofts,41.074481,-81.522069
+0028,W. Market St & S. Balch St,41.092194,-81.533
+1814,Darrow Rd & Eastwood Ave,41.083467,-81.441703
+2329,S. Main St & Clinton Ave,41.034441,-81.526801
+2825,Goodyear Blvd & Eastwood Ave,41.084283,-81.461998
+2009,2nd St & Cuyahoga Falls Blue Parking Deck,41.1354,-81.48429
+2692,Wooster Rd & 15th St NW,41.01111,-81.621699
+2986,E Highland Rd & Corporate Park Dr,41.297776,-81.477486
+2172,Hadden Rd & Case St,41.303674,-81.455115
+1858,Wyoga Lake Rd @ CVCA,41.196661,-81.494367
+1144,Grant St & Able St,41.060987,-81.518101
+1568,Hudson Dr & Grove Ave,41.151877,-81.474441
+1645,Lakeshore Blvd & W. Long St,41.057728,-81.541189
+5010,University Townhomes,41.076674,-81.497636
+3135,Tallmadge Ave & Crieghton Ave,41.102126,-81.476712
+1350,Brownstone Apartments,41.070455,-81.509703
+1396,Manchester Rd & Nola Ave,41.013463,-81.553413
+0830,Norton Ave & Parkway Blvd,41.025857,-81.63298
+0315,Copley Rd & Wildwood Ave,41.084512,-81.547432
+1811,Goodyear Blvd  & Pondview Ave,41.068571,-81.47555
+0591,Canton Rd & Triplett Blvd,41.044381,-81.436809
+0775,Wooster Rd & Keller St,41.026493,-81.592203
+0517,Gilchrist Rd & Kennedy Rd,41.063538,-81.427996
+1154,Akron General Ave @ Akron General Medical Center,41.077932,-81.532891
+2798,Stow Meijer,41.158902,-81.403592
+2705,Romig Rd & Vernon Odom Blvd,41.059546,-81.581481
+1841,Graham Rd & Liberty Rd,41.16673,-81.421724
+2326,S. Main St & Linwood Ave,41.032013,-81.527028
+1041,Davis St & Ralph St,41.099639,-81.492129
+1921,E. Tallmadge Ave & Patterson Ave,41.102197,-81.502331
+1312,E. Waterloo Rd & Chaffin Rd,41.029541,-81.499334
+3131,Fairfax Rd @ Firestone CLC,41.119678,-81.563974
+2769,Triplett Blvd & Massillon Rd,41.043336,-81.465655
+2234,Kelly Ave & Georgia Ave,41.043499,-81.481881
+0578,Sanitarium Rd & Iroquois Ave,41.019051,-81.420994
+1844,Graham Rd  & Lawrence Saltis Dr,41.166595,-81.406942
+2845,Mogadore Rd & Pearl Rd,41.051044,-81.394975
+1273,Brown St & McKinley Ave,41.056436,-81.509868
+0114,W. Market St @ Fairlawn Lutheran,41.133842,-81.622069
+0275,Little St & Valdes Ave,41.082168,-81.574009
+0859,Vernon Odom Blvd @ Vernon Odom Library,41.071705,-81.544438
+0454,7th Ave  & Robert St,41.057466,-81.486752
+1514,Eastland Ave & Frase Ave,41.081902,-81.471073
+2865,Front St & Oakwood Dr,41.138801,-81.481583
+0968,N. Howard St & Glenwood Ave,41.09496,-81.515927
+0397,N. Hawkins Ave  & Westvale Ave,41.114152,-81.569144
+1178,5th St NE & Fairview Ave,41.022761,-81.589678
+1237,W. State St & Glenn St,41.033364,-81.588008
+0875,Battles Ave & I-76 Overpass,41.046676,-81.565169
+0053,W. Market St & Twin Oaks Rd,41.103639,-81.556518
+0939,State Rd & N. Haven Blvd,41.136909,-81.508471
+0320,Copley Rd @ Buchtel HS,41.084208,-81.559769
+1065,E. Tallmadge Ave & Yellowstone Ave,41.101879,-81.471299
+5005,Student Union,41.075362,-81.512875
+1846,Graham Rd  @ Oregon Trail Park,41.166624,-81.409613
+2887,E Aurora Rd & Golden Link,41.314109,-81.52647
+1850,State Rd  & Chart Rd,41.174877,-81.508473
+0997,High St & Tallmadge Rd,41.130687,-81.475695
+0715,E. Cuyahoga Falls Ave & Keener St,41.110173,-81.505862
+1992,Munroe Falls Ave & Prentiss St,41.140046,-81.446997
+0133,E. Exchange St & Sumner St,41.073177,-81.513869
+0839,1372 Kenmore Blvd,41.038106,-81.569195
+0766,Kenmore Blvd & Wilbeth Rd,41.039781,-81.568321
+1512,Brittain Rd @ Six Corners,41.085319,-81.467065
+0342,S. Hawkins Ave & Woodbine Ave,41.106344,-81.569366
+0992,Portage Trail & Newberry St,41.136144,-81.477994
+0984,Portage Trail & 14th St,41.144432,-81.499915
+2131,Darrow Rd & Faymont Dr,41.224426,-81.440352
+1403,Carnegie Ave & Cory Ave,41.024926,-81.565836
+0978,N. Howard St & Lowell Ave,41.113652,-81.514655
+1423,Carnegie Ave & Hancock Ave,41.024436,-81.553827
+1399,Carnegie Ave & Hancock Ave,41.024282,-81.552508
+1450,W. Waterloo Rd & Larue Ave,41.032367,-81.560174
+0806,Wooster Rd & Norwood St,41.034276,-81.580436
+1868,State Rd  &  Chart Rd,41.174631,-81.508641
+3035,Thornton & Wolf Ledges,41.06588,-81.520262
+0179,2282 S. Arlington Rd,41.009511,-81.491986
+1038,Davis St & Ralph St,41.099812,-81.492025
+1418,Cory Ave & Sutherland Dr,41.026437,-81.566422
+2901,E Aurora Rd & Vesta Ave,41.314267,-81.534164
+1581,2nd St & Grant Ave,41.127316,-81.487498
+0871,13th St SW & Chester Ave,41.04976,-81.557486
+1057,801 Davis St,41.095908,-81.492126
+1406,Cory Ave & W. Waterloo Rd,41.032239,-81.566561
+1098,Wolf Ledges Pkwy & E. Thornton St,41.065529,-81.520566
+0230,W. Exchange St & Locust St,41.078363,-81.526526
+2917,Northfield Rd & Hannan Pky,41.364403,-81.526532
+2738,N. Portage & Monmouth,41.124639,-81.549277
+3146,5891 Akron Cleveland Rd,41.228679,-81.491305
+3060,Munroe Falls @ City Hall,41.139394,-81.440977
+1088,Brown St & E. Waterloo Rd,41.029699,-81.510412
+0059,W. Market St & Wallhaven Cir,41.108921,-81.567745
+0293,S. Hawkins Ave & Thurston St,41.075471,-81.569505
+0341,S. Hawkins Ave & Marion Ave,41.107815,-81.56936
+0232,W. Cedar St & Pine St,41.077705,-81.528559
+2691,Wooster Rd & Taylor Rd,41.000638,-81.649828
+2837,Darrow Rd & Eastlawn Ave,41.071067,-81.442179
+0159,S. Arlington St & Maywood Ave,41.05313,-81.491119
+1662,White Pond Dr @ First Energy,41.107217,-81.584704
+0270,Copley Rd & Greenwood Ave,41.08407,-81.565757
+1337,Inman St & McKinley Ave,41.056734,-81.500301
+0061,W. Market St & Waldorf Dr,41.114266,-81.580043
+1501,Brittain Rd & Evans Ave,41.09608,-81.466492
+0671,West Ave & Nottingham St,41.101523,-81.450643
+2072,Northfield Park,41.350544,-81.524075
+0177,2132 S. Arlington Rd,41.013428,-81.491893
+1108,Grant St & Cole Ave,41.050971,-81.518558
+1087,Brown St & E. Waterloo Rd,41.029943,-81.510562
+0672,West Ave & Sperry St,41.101463,-81.446675
+0418,E. Market St & Adams St,41.078049,-81.499143
+1200,Wooster Rd & 27th St NW,41.007134,-81.633406
+0453,7th Ave & Chittenden St,41.057462,-81.488953
+0668,West Ave & Carmen Rd,41.101676,-81.458336
+1417,Cory Ave & Ivor Ave,41.028287,-81.566787
+3042,Kelly Ave & Austin Ave,41.045339,-81.481826
+0867,Clearview Ave & East Ave,41.057133,-81.559842
+1295,Inman St & 5th Ave,41.061488,-81.500307
+0267,Copley Rd & Dover Ave,41.08416,-81.561929
+5013,Wolf Ledges & University,41.077735,-81.515921
+2136,Darrow Rd & Barlow Rd,41.2224,-81.440465
+2967,Darrow Rd & Mac Dr,41.197067,-81.440386
+1625,3885 Hudson Dr,41.174904,-81.477354
+0892,East Ave & Battles Ave,41.04651,-81.570359
+1092,Brown St & Mission Dr,41.03743,-81.510341
+1002,Tallmadge Rd & Clyde Ave,41.120924,-81.467572
+1862,Wyoga Lake Rd & Hardman Dr,41.187252,-81.494436
+0407,E. Market St & Adolph St,41.079325,-81.502658
+0604,E. Market St & Massillon Rd,41.061989,-81.4619
+2262,Cole Ave  & Allendale Ave,41.051583,-81.503484
+0082,W. Market St & Sand Run Rd,41.117268,-81.587158
+0893,Battles Ave & Prentiss Park,41.046603,-81.567338
+2972,Darrow Rd & Norton Rd,41.201977,-81.440483
+0913,Vernon Odom Blvd & Edgewood Ave,41.072844,-81.539762
+0106,W. Market St @ Shops of Fairlawn E,41.135928,-81.631887
+1082,Brown St & Mission Dr,41.037565,-81.510446
+0448,Kelly Ave  & Tech Way Dr,41.051908,-81.481553
+1186,5th St SE & Snyder Ave,41.003284,-81.589102
+3017,East Ave & Woodland Dr,41.101159,-81.422905
+2910,Olde Eight Rd & Valley View Rd,41.325939,-81.536867
+0579,Sanitarium Rd @ Springfield HS,41.019435,-81.416726
+0912,Vernon Odom Blvd & Raymond St,41.072275,-81.541867
+2721,Hazel St & N. Arlington St,41.07906,-81.490799
+3103,Hudson Dr & Ellsworth Rd,41.189231,-81.464896
+1405,Cory Ave & Ivor Ave,41.028828,-81.566661
+0325,W. Exchange St & Rhodes Ave,41.086613,-81.538238
+1018,Portage Trail & 4th St,41.136997,-81.487566
+0827,Norton Ave @ Alcoa,41.025129,-81.619312
+2873,Front St & Bailey Rd,41.145144,-81.473962
+2351,Euclid Ave  & E. 100th St @ Cleveland Clinic,41.503753,-81.618119
+1693,W. Exchange St & Elmdale Ave,41.103834,-81.561919
+0422,E. Market St & Fir Hill,41.081407,-81.507609
+0838,Norton Ave  & 17th St NW,41.025507,-81.625047
+1172,Vernon Odom Blvd  & Zemil Ave,41.065374,-81.568081
+2718,Hazel St & N. Adams St,41.078996,-81.497778
+2685,S. Broadway  @ Depot Apartments,41.074809,-81.520131
+1250,Euclid Ave & Abbott Ave,41.075868,-81.550592
+1476,Eastland Ave & Arnold Ave,41.078805,-81.475089
+1306,Virginia Ave & Barbara Ave,41.037561,-81.496783
+0125,S. Arlington St & 6th Ave,41.059336,-81.490826
+1870,State Rd & Ascot Pkwy,41.163215,-81.508667
+0636,Howe Ave & Cliffside St,41.119106,-81.473377
+0078,W. Market St & Southwood Rd,41.121246,-81.595731
+3123,W.Thornton & Laurel Ave,41.06554,-81.5464
+1003,Clyde Ave & Buchholzer Blvd,41.120286,-81.470967
+1839,Graham Rd & Genevieve Blvd,41.166754,-81.428339
+0224,S. Arlington Rd & Archmere Dr,41.004403,-81.492107
+0379,N. Hawkins Ave & Garman Rd,41.116143,-81.569121
+0255,2171 Romig Rd,41.056726,-81.580993
+2995,Wooster Rd & W Paige Ave,41.01502,-81.605511
+0446,Kelly Ave  & Wyley Ave,41.04909,-81.481741
+1023,Portage Trail & 14th St,41.144318,-81.499495
+0901,13th St SW & Lakewood Blvd,41.0558,-81.557221
+1413,W. Waterloo Rd & Wintergreen Ave,41.032324,-81.556831
+1118,E. Archwood Ave & Sherman St,41.046583,-81.516686
+0338,S. Hawkins Ave & Idlewood Ave,41.105203,-81.569162
+0932,State Rd @ High Level Bridge,41.124761,-81.508539
+0987,Portage Trail & 8th St,41.14032,-81.493221
+0349,Delia Ave & Storer Ave,41.09238,-81.556059
+1241,Vernon Odom Blvd & Maxen Dr,41.065475,-81.567206
+0317,Copley Rd & Grace Ave,41.08438,-81.552549
+0337,S. Hawkins Ave & Edgemoor Ave,41.103012,-81.569195
+2667,W. Market St & Main St,41.085164,-81.517449
+0639,Howe Ave @ Home Depot,41.119271,-81.481157
+0094,W. Market St & Portage Path,41.097075,-81.544953
+1285,Brown St & E. Exchange St,41.070853,-81.50982
+1817,Fishcreek Rd @ Cypress Park Apts,41.163612,-81.402364
+0008,1732 W. Market St,41.110966,-81.572524
+3114,620 West Ave,41.101904,-81.46468
+0215,S. Arlington St & 7th Ave,41.057141,-81.490847
+0272,Copley Rd & Nome Ave,41.083961,-81.570411
+1561,Graham Rd & Lloyd St,41.162066,-81.486811
+2958,Southgate Park Blvd & Sunnyslope Rd,41.414215,-81.53431
+2717,N. Forge St & E. Market St,41.08098,-81.505636
+1629,Hudson Dr & Springdale Rd,41.177369,-81.476685
+0242,W. Exchange St & Bishop St,41.081719,-81.531557
+1017,Portage Trail & 2nd St,41.13647,-81.484823
+1847,State Rd & Ascot Pkwy,41.162184,-81.508588
+1050,Dayton St & E. Glenwood Ave,41.096343,-81.50776
+0701,Bailey Rd & Kennedy Blvd,41.124718,-81.46558
+0353,Delia Ave & Roslyn Ave,41.092454,-81.566867
+1779,Darrow Rd & Income Dr,41.074969,-81.441823
+1513,Eastland Ave @ Six Corners,41.084117,-81.468061
+0514,2850 Gilchrist Rd,41.061124,-81.423884
+2923,Northfield Rd & Henry St,41.375207,-81.526954
+1207,Wooster Rd & Flickinger St,41.004911,-81.640447
+0285,S. Hawkins Ave & Redbush Rd,41.069413,-81.569762
+0192,S. Arlington Rd & Ironwood Rd,41.010247,-81.491834
+2741,Valley View & Migliorini Way,41.308055,-81.501306
+0592,Canton Rd & Albrecht Ave,41.046424,-81.437071
+1361,W. Thornton St & Harvard St,41.066066,-81.53149
+1552,Hudson Dr & 2nd St,41.147877,-81.47299
+1735,Garman Rd & N. Portage Path,41.1163,-81.549559
+0816,Kenmore Blvd & 8th St SW,41.043923,-81.552453
+0068,W. Market St @ Fairlawn Town Center,41.124035,-81.601214
+0965,N. Howard St & Vesper St,41.101389,-81.515342
+0380,N. Hawkins Ave & Bond St,41.118304,-81.56909
+3074,Kelly Ave & Archwood Ave,41.046904,-81.481812
+2834,Eastwood Ave & Meadow Glen,41.084461,-81.45008
+0350,Delia Ave & S. Rose Blvd,41.092289,-81.558862
+1042,Dan St & Floyd St,41.096109,-81.49796
+1546,Graham Rd  & 14th St,41.154008,-81.500033
+2791,Brimfield Meijer,41.102201,-81.383453
+0763,Kenmore Blvd & 19th St SW,41.041603,-81.56418
+0874,Battles Ave & 18th St SW,41.046648,-81.562152
+1684,W. Exchange St & Grand Ave,41.093272,-81.547525
+2757,Brittain Rd & Independence Ave,41.112327,-81.465978
+1579,2nd St & Prospect Ave,41.130895,-81.485276
+9011,Southwest Zone,40.989079,-81.668863
+1402,Carnegie Ave & Wingate Ave,41.024872,-81.563292
+2840,Akron Cleveland Rd & Fern St,41.210937,-81.491823
+2931,Northfield Rd & Union St,41.382156,-81.527037
+1005,Clyde Ave & Tallmadge Rd,41.1206,-81.467538
+1412,749 W. Waterloo Rd,41.032093,-81.552865
+1063,E. Tallmadge Ave & Creighton Ave,41.101992,-81.477107
+0331,W. Exchange St & Work Dr,41.090126,-81.543215
+1299,Inman St & Morgan Ave,41.05532,-81.500405
+1587,2nd St & Chestnut Blvd,41.128213,-81.486709
+1315,E. Waterloo Rd @ Giant Eagle,41.028283,-81.510466
+0754,Kenmore Blvd & Lakeshore Blvd,41.049704,-81.541876
+0638,Howe Ave @ Target,41.119191,-81.477483
+0390,Delia Ave & Dorchester Rd,41.092363,-81.562584
+0739,Lakeshore Blvd & Lake St,41.055235,-81.541283
+0720,E. Cuyahoga Falls Ave & Corwin Ave,41.114593,-81.496121
+2821,Goodyear Blvd & Onondago Ave,41.081728,-81.461962
+2333,S. Main St & Stanton Ave,41.052447,-81.527998
+0563,Canton Rd & Shadybrook Dr,41.04171,-81.435625
+0609,E. Market St & Elm Dr,41.063135,-81.473766
+2813,Goodyear Blvd & Brittain Rd,41.070022,-81.467454
+1813,Darrow Rd & Eastwood Ave,41.083722,-81.441512
+1265,Wooster Rd & 10th St,41.01198,-81.617839
+0995,High St & Myrtle Ave,41.134986,-81.472996
+0410,E. Market St & Adolph St,41.079493,-81.502613
+2661,State Rd  & Cochran Rd,41.166478,-81.508677
+0304,Copley Rd & Noble Ave,41.084231,-81.554201
+1809,Goodyear Blvd  & Pioneer St,41.070501,-81.471699
+1474,Eastland Ave & Wellington Ave,41.074709,-81.480855
+1008,Tallmadge Rd & Searl St,41.129005,-81.474763
+1259,Robinson Ave & S. Van Buren Ave,41.010341,-81.602064
+1321,Virginia Ave & Eller Ave,41.035671,-81.496234
+1072,E. Glenwood Ave & Oxford Ave,41.0974,-81.501533
+3044,Lovers Ln & Sylvan Ave,41.05457,-81.493859
+9008,Northwest Zone,41.201346,-81.678473
+1586,2nd St & Harmon Ct,41.125359,-81.488937
+2880,Akron-Cleveland Rd & Hidden Lake Ln,41.205533,-81.495044
+0030,W. Market St & S. Balch St,41.092266,-81.533428
+1090,Brown St & Clinton Ave,41.033994,-81.510417
+0801,Wooster Rd & State St,41.029525,-81.587832
+0595,E. Market St @ Ellet Library,41.056227,-81.442264
+0626,Brittain Rd & Independence Ave,41.107907,-81.46619
+2794,West Ave & Nottingham Street,41.10162,-81.449423
+0759,Kenmore Blvd & 8th St SW,41.044219,-81.552155
+0415,E. Market St & Arlington,41.07391,-81.492458
+1240,Vernon Odom Blvd & S. Hawkins Ave,41.065147,-81.568422
+3054,East Ave & Metric Dr,41.101387,-81.435453
+1214,Wooster Rd & 19th St NW,41.010069,-81.625452
+0087,W. Market St & Wallhaven Cir,41.108437,-81.566939
+1052,E. Glenwood Ave & Zeller Ave,41.096836,-81.503952
+0167,S. Arlington St & Wilbeth Rd,41.03922,-81.491403
+0929,State Rd & Chestnut Blvd,41.129237,-81.508517
+1493,Eastland Ave & Brandon Ave,41.080799,-81.472384
+1408,W. Waterloo Rd & Larue Ave,41.032271,-81.560587
+0776,Wooster Rd & Orchard Ave,41.02439,-81.594706
+0291,S. Hawkins Ave & Courtland Ave,41.071634,-81.569695
+1212,Wooster Rd & 23 St NW,41.008678,-81.629055
+1978,35 Montrose West Ave,41.134896,-81.654379
+0092,W. Market St @ Ohio Living Rockynol,41.101744,-81.553294
+0006,W. Market St & Westgate Cir,41.110489,-81.571076
+0721,Munroe Falls Ave & Anderson Rd,41.140334,-81.460409
+1608,Graham Rd & Wyoga Lake Rd,41.160605,-81.489261
+0991,Portage Trail & Front St,41.136245,-81.483069
+1690,W. Exchange St & Mull Ave,41.099483,-81.555924
+2010,Ghent Rd @ James Fisher Park N Ride,41.143911,-81.618683
+1011,High St & Myrtle Ave,41.134759,-81.472916
+1124,S. Firestone Blvd & Aster Ave,41.040804,-81.514938
+0628,Brittain Rd & Alphada Ave,41.103802,-81.466362
+2827,Goodyear Blvd & Onondago Ave,41.081549,-81.462075
+1020,Portage Trail & 7th St,41.139633,-81.491801
+1500,1169 Brittain Rd,41.094366,-81.466552
+3001,Inman & Triplett Blvd,41.041539,-81.500283
+0988,Portage Trail & 6th St,41.138697,-81.490571
+0247,Vernon Odom Blvd & Fredrick Blvd,41.064381,-81.57177
+1603,Hudson Dr & Alameda Ave,41.158049,-81.476343
+0395,Delia Ave & W. Exchange St,41.092254,-81.54695
+0463,Triplett Blvd & S. Seiberling St,41.043061,-81.469237
+2331,S. Main St & E. Rosewood Ave,41.037596,-81.526753
+2900,E Aurora Rd & Beechwood Dr,41.31407,-81.530305
+0256,Romig Rd & Vernon Odom Blvd,41.05933,-81.58137
+1453,Robinson Ave & Manchester Rd,41.010552,-81.553376
+0340,S. Hawkins Ave & Marion Ave,41.107526,-81.569207
+1990,Munroe Falls Ave & N. Main St,41.139479,-81.440921
+1127,Aster Ave & N. Firestone Blvd,41.044163,-81.514954
+0281,S. Hawkins Ave & Slosson St,41.07841,-81.569614
+0290,S. Hawkins Ave & Redbush Rd,41.069598,-81.56955
+0117,W. Market St & Bancroft Rd,41.134913,-81.624252
+1938,Home Ave & Kyle Ln,41.105854,-81.487749
+1169,Vernon Odom Blvd  & White Ave,41.066863,-81.562527
+0653,Munroe Falls Ave & Providence Blvd,41.140383,-81.458541
+0551,E. Market St @ East End,41.065316,-81.482004
+2699,N. Main St & Rosa Parks Dr,41.072749,-81.523221
+1294,Inman St @ Hoban Stadium,41.06325,-81.500265
+1730,Castle Blvd & Winhurst Dr,41.118303,-81.562076
+0138,E. Exchange St & Sumner St,41.073139,-81.513286
+1400,Carnegie Ave & Shoreline Dr,41.024677,-81.55546
+0371,S. Hawkins Ave & Elmdale Ave,41.097877,-81.569267
+1404,Cory Ave & Sutherland Dr,41.026388,-81.5663
+0576,Sanitarium Rd & Pawnee Blvd,41.019067,-81.424572
+0284,S. Hawkins Ave & Bellevue Ave,41.07345,-81.569667
+2777,South St. & Brown St.,41.061861,-81.510523
+2818,Eastwood Ave & Eric Dr,41.084527,-81.452526
+0455,7th St & Hart St,41.057466,-81.485486
+0986,Portage Trail & 10th St,41.141391,-81.494963
+0424,E. Market St & Prairie Dr,41.058956,-81.451244
+2811,N Canton Rd & Gilchrist Rd,41.066546,-81.440621
+0278,Copley Rd & S. Hawkins Ave,41.083822,-81.569864
+1244,Vernon Odom Blvd & White Ave,41.066742,-81.562527
+1208,Wooster Rd & 29th St SW,41.006178,-81.636599
+3080,Waterloo & Nesbit Ave,41.030315,-81.545445
+2882,Akron Cleveland Road & Keenan Rd,41.212988,-81.491499
+2320,E. South St & Sumner St,41.06184,-81.51455
+1075,Dayton St & Way St,41.097847,-81.507628
+1680,W. Exchange St & Mull Ave,41.099901,-81.556664
+1664,S. Frank Blvd & Thompson St,41.111028,-81.581826
+1922,E. Tallmadge Ave & Rainey St,41.102244,-81.495883
+0844,Romig Rd & Grand Blvd,41.039333,-81.582
+0722,Munroe Falls Ave & Waterworks Drive,41.140282,-81.455446
+1223,Snyder Ave  & Krieder Ave,41.002831,-81.592989
+1443,W. Thornton St & Celina Ave,41.065774,-81.547644
+1091,Brown St & Catawba Ave,41.035485,-81.510393
+0481,High Grove Blvd & Robindale Ave,41.055421,-81.429398
+0145,E. Exchange St & Goodkirk St,41.071076,-81.505352
+0148,E. Exchange St & Windsor St,41.071056,-81.497699
+1468,N. Arlington St & E. Buchtel St,41.076775,-81.490593
+0219,Interstate Pkwy  & S. Arlington Rd,40.979137,-81.492697
+0249,Vernon Odom Blvd & McTaggart Dr,41.062891,-81.577291
+2179,Darrow Rd @ Giant Eagle,41.309492,-81.44018
+1224,Snyder Ave  & Lilac Pl,41.002859,-81.590266
+0519,Gilchrist Rd & I-76,41.064477,-81.430603
+1829,Darrow Rd @ Stow Public Library IB,41.161211,-81.440511
+0150,E. Exchange St @ Dave's Market,41.071175,-81.493062
+1769,Goodyear Blvd & Tonawanda Ave,41.078286,-81.462048
+0226,Interstate Pkwy & S. Arlington Rd,40.978979,-81.492475
+0025,W. Market St & Goodwin Ave,41.089844,-81.527394
+5012,North Deck Parking,41.078163,-81.512344
+1006,Tallmadge Rd & Loomis Ave,41.12332,-81.469599
+0156,S. Arlington St & 7th Ave,41.057221,-81.491003
+3016,East Ave & S. Munroe Rd,41.101013,-81.415233
+1724,N. Portage Path & Barcelona Dr,41.132267,-81.549225
+0545,E. Market St & Fulton St,41.068924,-81.48648
+1692,W. Exchange St & Clemmer Ave,41.102705,-81.560338
+2838,Darrow Rd & Eastlawn Ave,41.070598,-81.442057
+5007,Wolf Ledges & Univeristy,41.077698,-81.515828
+2712,N. Forge St & E. Market St,41.081002,-81.505188
+2684,E. Cedar St & S. Main St,41.075151,-81.522401
+1249,Diagonal Rd & Noble Ave,41.075685,-81.553139
+0260,Vernon Odom Blvd & Fredrick Blvd,41.064321,-81.571392
+0581,Canton Rd & Sanitarium Rd,41.020459,-81.416573
+1510,Brittain Rd & Lola St,41.089711,-81.466888
+0154,E. Exchange St & Spicer St,41.071226,-81.506254
+0794,Wooster Rd & Antles Ave,41.020406,-81.600917
+0729,2nd St NW & W. Tuscarawas Ave,41.013146,-81.60749
+2905,Olde Eight Rd & Leonard Ave,41.315702,-81.538958
+0095,W. Market St & Casterton Ave,41.095745,-81.541694
+0690,E. Cuyahoga Falls Ave & Big Falls Ave,41.1122,-81.502781
+0200,S. Arlington St @ S. Arlington Plaza,41.033955,-81.491292
+0919,Battles Ave @ Kenmore HS,41.046643,-81.559388
+0884,Kenmore Ave & Alberta St,41.038667,-81.579163
+2746,Romig Rd @ Amazon,41.049108,-81.580826
+0979,N. Howard St & Salome Ave,41.111993,-81.51472
+3068,Thornton St & Sumner St,41.065981,-81.514713
+1677,W. Exchange St & Elmdale Ave,41.104089,-81.562419
+0085,W. Market St & Waldorf Dr,41.114234,-81.580272
+5009,Fir Hill Towers,41.07974,-81.50722
+0241,S. Hawkins Ave & Thorndale Dr,41.094065,-81.569431
+1364,W. Thornton St & Harvard St,41.065982,-81.531803
+0327,W. Exchange St & Hyde Ave,41.088942,-81.541392
+0670,West Ave & Industry St,41.10157,-81.452584
+1107,Grant St & Stanton Ave,41.053217,-81.518505
+1585,Front St @ Gorge Metropark,41.117515,-81.493744
+0738,Lakeshore Blvd & Theodore St,41.052458,-81.541337
+0075,W. Market St @ St. Hilary,41.124919,-81.603353
+0089,W. Market St & Castle Blvd,41.106071,-81.561921
+0512,Gilchrist Rd @ Rubbermaid West,41.057842,-81.41214
+0295,S. Hawkins Ave & Slosson St,41.077812,-81.569477
+0096,W. Market St & Marshall Ave,41.094853,-81.53958
+1001,Tallmadge Rd & Loomis Ave,41.123303,-81.469724
+1976,Hollythorn Dr & Montrose West Ave,41.128624,-81.654598
+1508,Brittain Rd & Sparhawk Ave,41.092617,-81.466789
+0229,S. Arlington Rd @ Target,40.98351,-81.493139
+0727,W. Lake Ave  & 6th St NW,41.016525,-81.612082
+3129,Canton Rd & Ardwell Ave,41.058025,-81.43982
+1175,W. State St & W. Hiram St,41.030949,-81.589558
+1320,Virginia Ave & Jenkins Blvd S,41.033935,-81.496179
+0475,Canton Rd & Ardwell Ave,41.057654,-81.439626
+2950,Northfield Rd & Rockside Rd,41.40946,-81.52742
+1599,Hudson Dr & Ashland Ave,41.149936,-81.473692
+1030,Brittain Rd & Alphada Ave,41.104588,-81.466185
+0071,W. Market St & Shiawassee Ave,41.127057,-81.607502
+2759,Brittain Rd @ Chapel Hill,41.115365,-81.466017
+1266,Wooster Rd & 10th St NW,41.011976,-81.617102
+1188,Snyder Ave  & 3rd St SE,41.00292,-81.592554
+0891,East Ave @ Acme,41.045456,-81.571111
+0778,Wooster Rd & Merryweather Foam,41.020998,-81.600269
+1365,W. Thornton St & Yale St,41.06598,-81.529918
+1854,E. Steels Corners Rd & Lippman Pkwy,41.180966,-81.500894
+1119,Aster Ave & Ivy Place,41.046011,-81.51574
+1796,Goodyear Blvd & Ottawa Ave,41.076296,-81.463447
+0141,S. Arlington St & Waterloo Rd,41.03066,-81.491354
+0283,S. Hawkins Ave & Thurston St,41.07515,-81.569653
+1676,W. Exchange St & Avondale Dr,41.106017,-81.56506
+1550,Graham Rd & E. Bath Rd,41.158105,-81.493473
+2993,Wooster & 8th St NW,41.012178,-81.614993
+1193,S. Van Buren Ave & Pasadena Pl,41.004728,-81.600954
+1688,W. Exchange St & Jefferson Ave,41.096213,-81.551422
+0343,S. Hawkins Ave & Idlewood Ave,41.105127,-81.569312
+0012,S.Main & Bowery,41.081344,-81.518817
+0814,Kenmore Blvd  & Florida Ave,41.042375,-81.560941
+0876,Battles Ave & Prentiss Park,41.046688,-81.567493
+1071,E. Glenwood Ave & Gorge Blvd,41.097734,-81.499255
+2182,Hadden Rd & E. Aurora Rd,41.310956,-81.453902
+3118,S.Main & Cole,41.050902,-81.528065
+1991,Munroe Falls Ave & Guise Park Dr,41.139769,-81.443988
+3045,Lovers Ln & Bertha Ave,41.054534,-81.497921
+0982,Portage Trail & Schiller Rd,41.146222,-81.502879
+1227,5th St SE @ Alpeter Apts,41.007253,-81.589941
+1855,Wyoga Lake Rd & Hardman Dr,41.183597,-81.49428
+0955,N. Howard St & E. Cuyahoga Falls Ave,41.105289,-81.514853
+1022,Portage Trail & 12th St,41.143021,-81.497385
+0590,859 Canton Rd,41.041032,-81.434704
+0088,W. Market St & Harcourt Dr,41.107277,-81.564487
+2091,Commerce Dr & Boyce Pkwy,41.190858,-81.449498
+0961,N. Howard St & Charles St,41.094743,-81.515806
+0204,S. Arlington St & Minota Ave,41.04085,-81.491198
+1537,1234 Weathervane Ln,41.135789,-81.552723
+0704,Bailey Rd & Cooper Dr,41.128311,-81.465459
+3066,Darrow Rd & Kent Rd,41.158973,-81.440139
+0921,State Rd & Maitland Ave,41.143653,-81.508612
+2230,Kelly Ave & Georgia Ave,41.043189,-81.481732
+0717,E. Cuyahoga Falls Ave & Big Falls Ave,41.111944,-81.50299
+0115,W. Market St @ Summit Mall,41.132448,-81.619034
+2974,Darrow Rd & Georgetown Rd,41.207939,-81.440556
+0562,Canton Rd  & Ogden Ave,41.046678,-81.437273
+0438,E. Market St & N. Summit St,41.084003,-81.513396
+0635,N. Main St & E. York St,41.09929,-81.511122
+0245,Romig Road Transit Center,41.050731,-81.581415
+0582,Canton Rd @ Lakemore Plaza,41.026298,-81.422575
+0252,Romig Rd & Harlem Rd,41.052626,-81.58074
+1837,Fishcreek Rd & Graham Rd,41.165324,-81.403691
+2799,Stow Aldi,41.159672,-81.402188
+2989,Wooster & 3rd St SW,41.012058,-81.608886
+1661,White Pond Dr & Scudder Dr,41.105633,-81.585347
+0709,Munroe Falls Ave & Shirley Ann Dr,41.140346,-81.465102
+2797,Gilbert Rd & Quail Creek,41.166013,-81.481209
+3081,Robinson Ave & Manchester Rd,41.01046,-81.553378
+1520,Eastland Ave & Newton St,41.073483,-81.482717
+0098,W. Market St & Rhodes Ave,41.093885,-81.537314
+2130,Darrow Rd & Barlow Rd,41.221873,-81.44033
+3109,N Main @ Hillcrest Apartments,41.149207,-81.440515
+2886,Front St & Wadsworth Ave,41.139658,-81.480823
+3136,Commerce Dr & Hudson Dr,41.191682,-81.458818
+2984,E Highland Rd & Chamberlain Rd,41.297717,-81.472221
+0484,High Grove Blvd & Ellet Ave,41.049701,-81.430391
+0852,Romig Rd & Kendale Dr,41.042766,-81.581543
+1230,5th St NE @ Barberton Citizens Hospital,41.015845,-81.589706
+1129,E. Archwood Ave & Grant St,41.046678,-81.518439
+1681,W. Exchange St & Rose Blvd,41.099005,-81.555425
+0017,S. Main St & Bowery St,41.081444,-81.518562
+1511,Brittain Rd & Tioga Ave,41.088147,-81.466947
+1768,Goodyear Blvd & Ottawa Ave,41.076069,-81.463299
+0504,7th Ave & Fuller St,41.057408,-81.483811
+1695,W. Exchange St & Sheldon Dr,41.107275,-81.566621
+2941,Northfield Rd & Marion Dr,41.398935,-81.526636
+0319,Copley Rd & Noah Ave,41.084302,-81.555631
+0931,State Rd @ High Level Bridge,41.125229,-81.508586
+0419,E. Market St & Summit St,41.083863,-81.513405
+0257,Vernon Odom Blvd & I-77,41.063102,-81.576027
+2959,Southgate Park Blvd & Sunnyslope Rd,41.414166,-81.534215
+3021,N Main St & River Ridge,41.146289,-81.440393
+3101,Hudson Dr @ Vitalia Residences,41.184476,-81.470004
+2780,Dean Memorial Pkwy & Hines Hill Rd,41.262045,-81.504335
+0436,E. Market St & College St,41.082709,-81.510278
+0029,W. Market St & Merriman Rd,41.09298,-81.534893
+2824,Eastwood Ave & Morningview Ave,41.084663,-81.46006
+0268,Copley Rd & Mineola Ave,41.084128,-81.563448
+2159,N. Main St & E. Prospect St,41.247883,-81.440468
+3036,Thornton St & Sumner St,41.065895,-81.515038
+2817,Goodyear Blvd & Battery B St,41.070438,-81.465063
+0391,Delia Ave & Moreley Ave,41.092177,-81.558559
+0862,East Ave & Manchester Rd,41.067437,-81.550557
+1215,Wooster Rd & 15th St SW,41.010913,-81.622183
+1840,Graham Rd & Oneida St,41.166635,-81.422158
+2060,Northfield Rd & Ledge Rd,41.336977,-81.530624
+1635,Hudson Dr & Graham Rd,41.162709,-81.477284
+0941,State Rd & Valley Rd,41.142107,-81.508456
+0111,Medina Rd @ Rosemont Commons,41.135767,-81.634138
+0719,E. Cuyahoga Falls Ave & Lexington Ave,41.113546,-81.499083
+0757,Kenmore Blvd & 4th St SW,41.045119,-81.548649
+0459,7th Ave & S. Arlington St,41.057461,-81.490349
+1816,Kent Rd @ Target Plaza,41.156478,-81.409545
+0178,S.  Arlington Rd & Ironwood Rd,41.011345,-81.491942
+2700,S. High St & E. Bowery St,41.08102,-81.517604
+2860,2nd St & Portage Trail,41.136642,-81.484176
+1140,Grant St & Morgan Ave,41.05526,-81.518106
+0890,East Ave & Harpster Ave,41.044351,-81.571896
+2858,2nd St & Falls Ave,41.132137,-81.485065
+0760,Kenmore Blvd & 11th St SW,41.043877,-81.555071
+2006,Creekside Dr @ Creekside Park N Ride,41.30686,-81.437165
+1362,W. Thornton St @ Callis Tower,41.066105,-81.533645
+0414,E. Market St & N. Arlington St,41.073621,-81.492255
+2852,Goodyear Blvd & Brittain Rd,41.069896,-81.468153
+0037,Medina Rd & Flight Memorial Dr,41.135854,-81.642515
+2722,Hazel St & N. Arlington St,41.079131,-81.491176
+0348,Delia Ave & Noble Ave,41.092363,-81.553676
+0879,East Ave & Harpster Ave,41.044397,-81.572012
+1392,Manchester Rd & Cove Blvd,41.019302,-81.550524
+0299,Copley Rd & Crestview Ave,41.083979,-81.565121
+1627,Hudson Dr & Walmart,41.165245,-81.476743
+1196,Wooster Rd & 19th St NW,41.010325,-81.625122
+0034,Medina Rd & Flight Memorial Dr,41.135985,-81.643052
+1750,Goodyear Blvd & Kelly Ave,41.066766,-81.479776
+0649,N. Main St & E. Tallmadge Ave,41.101694,-81.510858
+0587,Canton Rd & Farmdale Rd,41.034746,-81.430396
+0383,Zahn Dr & Thurmont Rd,41.122225,-81.572307
+1220,Snyder Ave  & George St,41.002807,-81.597875
+2988,Valley View Rd & E Highland Rd,41.298781,-81.490532
+2330,S. Main St & E. Catawba Ave,41.035622,-81.526782
+0787,4th St NW & Creedmore Ave,41.019721,-81.609621
+2927,Northfield Rd & Interstate St,41.379078,-81.526808
+2756,Gilchrist Rd @ ASW,41.05726,-81.406427
+1305,Virginia Ave & Wilbeth Rd,41.039374,-81.496821
+2321,S. Main St & Stanton Ave,41.052939,-81.528201
+0431,Canton Rd & Triplett Blvd,41.045077,-81.437103
+0873,Battles Ave & 16th St SW,41.04664,-81.560188
+0351,Delia Ave & Dorchester Rd,41.092427,-81.562048
+1838,Graham Rd & Charring Cross Dr,41.166664,-81.42803
+3107,Main St & Ravenna Rd,41.238897,-81.440379
+2153,Hadden Rd @ Pinewood Gardens,41.308954,-81.455197
+0311,Copley Rd & Cedar St,41.084627,-81.537209
+1222,Snyder Ave  & Edward St,41.002826,-81.594147
+2851,N Cleveland Ave & Riverside Dr,41.052162,-81.393068
+0323,W. Exchange St & S. Maple St,41.085034,-81.536086
+0856,Opportunity Pkwy & Pier Dr,41.07329,-81.533762
+1064,E. Tallmadge Ave & Breiding Rd,41.101946,-81.474977
+1025,Portage Trail & Schiller Ave,41.146097,-81.502435
+2775,Darrow Rd & Corporate Dr,41.214283,-81.440521
+0689,E. Cuyahoga Falls Ave & Murray Ave,41.112729,-81.501768
+0886,Swinehart Ave & East Ave,41.038553,-81.576134
+0811,Kenmore Blvd  & 22nd St SW,41.041184,-81.567039
+0033,W. Market St & West St,41.089325,-81.526454
+0688,E. Cuyahoga Falls Ave & Lexington Ave,41.113461,-81.499668
+1867,State Rd & E. Steels Corners Rd,41.179126,-81.508637
+1078,Tallmadge Ave & Whitestone Ave,41.101923,-81.473626
+2848,Cleveland Ave & Spring St,41.053341,-81.393232
+0010,W. Market St & Bryden Dr,41.111572,-81.573615
+1924,E. Tallmadge Ave & E. Glenwood Ave,41.102241,-81.491789
+0207,S. Arlington St & Austin Ave,41.045489,-81.491056
+0244,W. Exchange St & Bonnie Brae Ave,41.083545,-81.534061
+0773,Wooster Rd & State St,41.029385,-81.588323
+0557,E. Market St & Brittain Rd,41.062363,-81.466454
+1185,5th St SE & Austin Dr,41.005458,-81.590081
+0166,S. Arlington St & Minota Ave,41.040829,-81.491375
+0669,West Ave & Osceola Ave,41.101632,-81.456038
+2059,E. Aurora Rd @ Macedonia Commons,41.313997,-81.518013
+0306,Copley Rd & East Ave,41.084333,-81.549795
+0588,Canton Rd @ Hillside Cemetary,41.037062,-81.431656
+2058,Aurora Rd & S. Bedford Rd,41.313765,-81.510728
+0313,Copley Rd & S. Portage Path,41.084612,-81.542625
+1367,W. Thornton St & Boulevard St,41.066093,-81.534997
+3059,Munroe Falls & Prenstiss St,41.139937,-81.447352
+2803,Grant St & E Emerling Ave,41.047893,-81.518654
+0726,W. Lake Ave  & 4th St NW,41.016399,-81.610129
+1309,Virginia Ave & Jonathan Ave,41.032738,-81.496243
+0228,Interstate Pkwy  & Fortuna Dr,40.979029,-81.488742
+2841,Gilchrist Rd & Mogadore Industrial Pkwy,41.054256,-81.399851
+0107,W. Market St @ Shops of Fairlawn W,41.13592,-81.63416
+1609,Graham Rd & 7th St,41.159245,-81.491658
+0515,Gilchrist Rd & I-76,41.064606,-81.431512
+1733,Garman Rd & Molane Ave,41.11642,-81.555537
+1059,804 Davis St,41.096008,-81.492203
+3128,Howard & Cuyahoga St,41.092765,-81.516064
+0401,S. Broadway St & E. Mill St,41.081454,-81.515645
+1340,Inman St @ Hoban Stadium,41.062739,-81.500185
+1707,Garman Rd & Reynolds Ave,41.116465,-81.553378
+0712,Munroe Falls Ave @ Cuy. Falls Parks Dept.,41.140315,-81.457406
+2076,Northfield Rd & Chestnut Ave,41.340609,-81.529485
+2883,Akron Cleveland Rd & Barlow Rd,41.220212,-81.490856
+2793,West Ave & Sperry St,41.101592,-81.446736
+3148,Northfield Park (Depart),41.350546,-81.526147
+0300,Copley Rd & Hartford Ave,41.084026,-81.563181
+1314,E. Waterloo Rd & Highview Ave,41.029117,-81.506227
+0567,Canton Rd & Old Home Rd,41.03261,-81.429083
+1580,2nd St & Chestnut Blvd,41.128514,-81.48666
+2737,N. Portage Path & Romayne,41.124654,-81.549427
+2707,Main St & Thornton St,41.066181,-81.526435
+0298,Copley Rd & Greenwood Ave,41.083952,-81.566178
+3108,Main St & Ravenna Rd,41.238871,-81.440493
+0531,High Grove Blvd  & Shelburn Ave,41.05196,-81.430012
+0927,State Rd & Falls Ave,41.133055,-81.508577
+0097,W. Market St & Beck Ave,41.09441,-81.538544
+2715,N. Forge St & N. Adams St,41.083032,-81.498995
+1628,Hudson Dr & Graham Rd,41.164987,-81.477077
+0610,E. Market St & N. Johns Ave,41.063534,-81.476435
+0072,W. Market St & Miller Rd,41.128501,-81.610543
+0593,Canton Rd & Terrace Ave,41.048584,-81.437316
+1734,Garman Rd & Reynolds Ave,41.116382,-81.553264
+0186,S. Arlington Rd @ Walmart,40.993077,-81.492167
+0308,Copley Rd & S. Portage Path,41.084493,-81.543172
+0573,Park St & Short St,41.021921,-81.431046
+0687,E. Cuyahoga Falls Ave & Riverside Dr,41.114529,-81.496556
+2178,Darrow Rd @ Giant Eagle,41.309707,-81.440333
+2257,Brown St & McKinley Ave,41.056396,-81.510053
+0289,S. Hawkins Ave & Diagonal Rd,41.068559,-81.569548
+1226,5th St SE & Austin Dr,41.005302,-81.589999
+2709,S. Main St & W. Bartges St,41.068347,-81.526339
+2918,Northfield Rd & Hannan Pky,41.364863,-81.526879
+2925,Northfield Rd & Justin St,41.37717,-81.526928
+0321,Copley Rd & Orlando Ave,41.08402,-81.567868
+0209,S. Arlington St & Eva Ave,41.049217,-81.49097
+0426,E. Market St & Eastholm Ave,41.058113,-81.448626
+0045,W. Market St & Marshall Ave,41.094833,-81.539304
+0900,13th St SW & Jason Ave,41.054225,-81.557264
+0214,S. Arlington St & Bittaker St,41.05601,-81.490873
+0287,S. Hawkins Ave & Vernon Odom Blvd,41.067038,-81.569827
+0225,S. Arlington Rd @ Walmart,40.992094,-81.4924
+1606,Graham Rd & Bailey Rd,41.163316,-81.483267
+2664,Norton Ave  @ Stark State College,41.024557,-81.61375
+1342,Johnston St & Hammel St,41.06514,-81.502842
+0658,Bailey Rd & Myrtle Ave,41.135221,-81.46841
+2758,Brittain Rd & Independence Ave,41.112502,-81.466093
+2789,Munrore Falls & Waterworks Drive,41.140361,-81.454357
+3110,West Ave @ Rocco Plaza,41.101693,-81.45331
+0864,East Ave & Longview Ave,41.063908,-81.553997
+0149,E. Exchange St @ Dave's Market,41.071007,-81.493282
+2772,Northfield Rd & Vincent Ave,41.348787,-81.527127
+2968,Darrow Rd & Mac Dr,41.197065,-81.44054
+1784,Darrow Rd & Income Dr,41.076145,-81.441988
+2969,Darrow Rd & Fishcreek Rd,41.199838,-81.440415
+0307,Copley Rd & Beechwood Dr,41.084401,-81.546956
+2903,E Aurora Rd & Pomona Ave,41.314266,-81.535793
+0981,Portage Trail  & Lillis Dr,41.147558,-81.505113
+0346,Delia Ave & W. Exchange St,41.092319,-81.546612
+1507,1176 Brittain Rd,41.094405,-81.466721
+2735,N. Howard & Ridge,41.089425,-81.516429
+1646,Lakeshore Blvd & W. South St,41.061051,-81.540307
+0046,W. Market St & Hawthorne Ave,41.095465,-81.540823
+2863,2nd St & Stow Ave,41.137773,-81.484108
+0817,Kenmore Blvd  & 4th St SW,41.04495,-81.548401
+0762,Kenmore Blvd & 16th St SW,41.042879,-81.560393
+0160,S. Arlington St & Cole Ave,41.051319,-81.491155
+0060,W. Market St & Hawkins Ave,41.109472,-81.568924
+9010,Southeast Zone,40.989234,-81.40563
+1497,Brittain Rd & Tioga Ave,41.088035,-81.4668
+1243,Vernon Odom Blvd & Tyler St,41.066434,-81.563676
+0647,N. Main St & Frances Ave,41.105013,-81.510957
+0548,E. Market St & Goodyear Blvd,41.067185,-81.484048
+0625,Brittain Rd & Independence Ave,41.109821,-81.466145
+0173,S. Arlington St & Alfred Rd,41.02295,-81.491699
+0399,S. Broadway  & E. Butchel Ave,41.076449,-81.518956
+1548,Graham Rd  @ Cardinal Village,41.1529,-81.502691
+0518,Gilchrist Rd & Kennedy Rd,41.063335,-81.427906
+1442,W. Thornton St & LaCroix Ave,41.066077,-81.54936
+1929,Home Ave & Midway St,41.116015,-81.485198
+3000,Inman St & Firestone Blvd,41.044245,-81.500229
+0483,High Grove Blvd & Shelburn Ave,41.051906,-81.430161
+1336,Inman St & Lovers Ln,41.054867,-81.500336
+2352,Euclid Ave  & E. 21st St @ Cleveland State,41.501757,-81.675475
+0021,W. Market St @ Acme #1,41.112169,-81.57501
+2884,Akron Cleveland Rd & Barlow Rd,41.219861,-81.49104
+0654,Munroe Falls Ave & Anderson Rd,41.140393,-81.460248
+0336,S. Hawkins Ave & Jefferson Ave,41.101339,-81.569229
+5015,Braymor Student Housing,41.068234,-81.509931
+0276,Little St & Frederick Blvd,41.08214,-81.572889
+0866,East Ave & Marie Ave,41.058126,-81.559645
+2066,E. Highland Rd & Capital Blvd,41.29919,-81.512347
+0039,Ghent Rd & Crawfish Blvd,41.131195,-81.614424
+1324,Wilbeth Rd & Inman St,41.039847,-81.50009
+2350,Euclid Ave  & E. 100th St @ Cleveland Clinic,41.503448,-81.618595
+1518,Eastland Ave & Bethany Ave,41.076107,-81.479071
+1545,Graham Rd & Prior Dr,41.156413,-81.495881
+3147,Russell Ave & Laurel Ave,41.062186,-81.547327
+1679,W. Exchange St @ O.L. Elms HS,41.101761,-81.559204
+0112,W. Market St & Fairlawn Service Dr,41.135716,-81.629325
+2874,State Rd & Bath Rd,41.158952,-81.510147
+1517,Eastland Ave & Arnold Ave,41.078632,-81.475516
+0535,Mogadore Rd & Cheney Ave,41.061514,-81.435546
+0476,Canton Rd & Beverly Ave,41.061779,-81.439287
+2348,Magnolia Dr @ Wade Park VA Clinic,41.514208,-81.613294
+2961,Hudson Dr & Allen Rd,41.181907,-81.472703
+1536,Weathervane Ln @ Weathervane Circle,41.137768,-81.55374
+0566,Canton Rd & Farmdale Rd,41.034716,-81.430614
+0765,Kenmore Blvd & 22nd St SW,41.041385,-81.567132
+1584,Front St & 2nd St,41.12209,-81.490956
+0238,S. Hawkins Ave & Elmdale Ave,41.098222,-81.569411
+1170,Vernon Odom Blvd  & Tyler St,41.066574,-81.563609
+3057,East Ave & Parliment Dr,41.100481,-81.390104
+0832,Norton Ave & Hawthorne Dr,41.025879,-81.636051
+0608,1671 E. Market St,41.062552,-81.468808
+2062,E. Aurora Rd @ Macedonia Commons,41.31384,-81.517695
+0406,S. High St & Main Library,41.082997,-81.516456
+2877,State Rd & Valencia Dr,41.17665,-81.508743
+0849,2511 Romig Rd,41.04678,-81.580895
+1637,Front St & Cuyahoga Falls Ave,41.116311,-81.493981
+0437,E. Market St & Prospect St,41.083203,-81.511491
+0018,W. Market St & Dart Ave,41.08556,-81.518204
+2332,S. Main St & E. Firestone Blvd,41.042726,-81.526986
+1675,W. Exchange St & Marion Ave,41.107804,-81.56754
+2324,S. Main St & W. Catawba Ave,41.035975,-81.526974
+3038,Lovers Ln & Bertha Ave,41.054363,-81.497944
+0429,E. Market St & Hoover Ave,41.056416,-81.443339
+4001,Mogadore Rd & Cleveland Ave,41.051151,-81.395233
+1083,Brown St & E. Catawba Ave,41.035706,-81.51048
+0521,Gilchrist Rd & Canton Rd,41.065986,-81.439029
+1857,Wyoga Lake Rd & Wyoga Lake Blvd,41.192531,-81.494341
+0086,W. Market St & S. Frank Blvd,41.113348,-81.578237
+1560,Graham Rd & Oakwood Dr,41.159856,-81.490392
+0409,E. Market St @ City Hospital,41.078873,-81.501132
+1932,Main St & Howe Ave,41.118036,-81.484988
+0052,W. Market St @ Ohio Living Rockynol,41.10166,-81.553031
+0035,Flight Memorial Dr & Medina Rd,41.134355,-81.643483
+2955,Southgate Park Blvd & Northfield Rd,41.413842,-81.528318
+1691,W. Exchange St @ O.L. Elms HS,41.101722,-81.559005
+2919,Northfield Rd & Krick Rd,41.366427,-81.526741
+0907,East Ave & W. Thornton St,41.066098,-81.551731
+0598,E. Market St @ 7 Stories East,41.057229,-81.445588
+0183,S. Arlington Rd @ Home Depot,40.994611,-81.492345
+0923,State Rd & Phelps Ave,41.139868,-81.508622
+1975,Heritage Woods Dr & Adena Trce,41.130116,-81.658093
+2945,477 Northfield Rd (Bedford Board of Edu),41.403458,-81.527327
+1899,Home Ave & Devalera St,41.104678,-81.488027
+1085,Brown St & E. Dresden Ave,41.032651,-81.510565
+0877,Battles Ave & East Ave,41.046691,-81.569204
+0354,Delia Ave & S. Hawkins Ave,41.092458,-81.568978
+0713,E. Cuyahoga Falls Ave & Thayer St,41.108584,-81.508437
+0570,Canton Rd & Springfield Lake Dr,41.027814,-81.424205
+2666,Hadden Rd & Cambridge St,41.307013,-81.455205
+0799,Wooster Rd & Keller St,41.026309,-81.592236
+0172,S. Arlington St & Emmitt Rd,41.025518,-81.491644
+2859,2nd St & Public Library,41.13534,-81.484455
+2073,Northfield Rd & Heights Ave,41.344851,-81.528341
+2322,S. Main St & W. Firestone Blvd,41.043574,-81.527239
+1184,5th St SE & Portsmouth St,41.006907,-81.590065
+2135,S. Main St & Veteran's Way,41.235975,-81.440334
+1731,Garman Rd & Kenilworth Dr,41.116433,-81.559992
+0002,S. Main St & Selle St,41.07423,-81.523507
+1895,Home Ave & Devalera St,41.104242,-81.487967
+2875,State Rd  & Bath Rd,41.158318,-81.510594
+1674,Park West Dr @ Park West,41.100909,-81.592229
+0009,W. Market St & Westgate Cir,41.110636,-81.57173
+0667,West Ave & Thomas Rd,41.101714,-81.460576
+1308,Virginia Ave & Jenkins Blvd S,41.033861,-81.496263
+1047,E. York St & Elma St,41.099721,-81.509847
+0105,W. Market St & Fairlawn Service Dr,41.135909,-81.629297
+2816,Goodyear Blvd & Battery B St,41.070127,-81.465583
+0417,E. Market St & E. Buchtel Ave,41.076409,-81.495528
+0564,Canton Rd & Rhoadesdale Ave,41.039338,-81.433216
+0847,Romig Rd & Kendale Dr,41.042928,-81.58138
+1602,Hudson Dr & Orrville Ave,41.156409,-81.47576
+1100,E. South St & Wolf Ledges Pkwy,41.0617,-81.518757
+2137,Dean Memorial Pkwy & Hines Hill Rd,41.262006,-81.504235
+0777,Wooster Rd & Lloyd St,41.02264,-81.597711
+1219,Snyder Ave  & S. Van Buren Ave,41.002796,-81.600162
+1142,Grant St & E. Crosier St,41.059307,-81.518001
+0889,East Ave & Florida Ave,41.042389,-81.57331
+1709,Garman Rd & Kenilworth Dr,41.116533,-81.55981
+3145,5891 Akron Cleveland Rd,41.228706,-81.491134
+0883,Swinehart Ave & East Ave,41.038627,-81.576309
+2000,Lakeside Ave & E. 9th St,41.505311,-81.692222
+1582,2nd St & Harmon Ct,41.125677,-81.488815
+2978,Darrow Rd & E Enterprise Pkwy,41.291629,-81.440436
+1767,Goodyear Blvd & Honodle Ave,41.074308,-81.463362
+1341,Johnston St & Bettie St,41.066046,-81.501505
+0612,E. Market St @ East End,41.065009,-81.481394
+0899,13th St SW & Witner Ave,41.052559,-81.557308
+0292,S. Hawkins Ave & Bellevue Ave,41.073154,-81.569533
+1280,Johnston St & Lumiere St,41.065159,-81.503021
+1751,Goodyear Blvd  & Kelly Ave,41.066924,-81.479647
+0999,Tallmadge Rd & Taylor Ave,41.126189,-81.472323
+0555,E. Market St & Seiberling St,41.062792,-81.472327
+1624,Hudson Dr & Springdale Dr,41.177342,-81.476862
+0920,State Rd & Schiller Ave,41.146075,-81.508601
+0539,7th Ave  & Chittenden St,41.057536,-81.488457
+2261,Cole Ave & Neptune Ave,41.051402,-81.507103
+2928,Northfield Rd & Interstate St,41.379533,-81.526995
+0077,W. Market St & Revere Rd,41.122202,-81.597726
+0070,W. Market St & Hampshire Rd,41.125832,-81.604938
+1198,Wooster Rd & 23rd St NW,41.008776,-81.629132
+1009,Tallmadge Rd & High St,41.130206,-81.475901
+0181,2600 S. Arlington Rd,41.001037,-81.492184
+3138,Graham Road & Sanford Ave,41.166639,-81.435453
+2867,2nd & Wadsworth,41.140449,-81.481961
+2688,Norton Ave & Parkway Blvd,41.025766,-81.633136
+1920,E. Tallmadge Ave & Lucille Ave,41.102144,-81.504148
+1310,Jonathan Ave @ Boys & Girls Club,41.03258,-81.495186
+0065,W. Market St & N. Wheaton Rd,41.119281,-81.591276
+1416,Cory Ave @ Hope UMC,41.030881,-81.566692
+0850,2400 Romig Rd,41.046744,-81.580979
+0020,W. Market St & S. Walnut St,41.087686,-81.52271
+2939,Northfield Rd & Taft Ave,41.396992,-81.526526
+0036,Springside Dr & Medina Rd,41.135075,-81.645186
+1248,Diagonal Rd & Bellevue Ave,41.073869,-81.555388
+0091,W. Market St @ O.L. Elms School,41.1038,-81.557128
+0447,Kelly Ave & Wyley Ave,41.049045,-81.481602
+0277,Frederick Blvd & Copley Rd,41.083651,-81.572759
+0170,S. Arlington St @ S. Arlington Plaza,41.033329,-81.491509
+0700,Bailey Rd & W. Howe Ave,41.120297,-81.465694
+0691,E. Cuyahoga Falls Ave & Sawyer Ave,41.110822,-81.504993
+1179,5th St NE & Lincoln Ave,41.019519,-81.58975
+2765,Eastwood Ave & Darrow Rd,41.084371,-81.443432
+0865,East Ave & Biruta St,41.062032,-81.555841
+0412,E. Market St & Buchtel Ave,41.076906,-81.496924
+0062,W. Market St @ Resnik School,41.116208,-81.584614
+2671,Norton Ave & Stark State College,41.024687,-81.614147
+1977,125 Montrose West Ave,41.132395,-81.653324
+1261,5150 Wooster Rd,40.996976,-81.655408
+1297,Inman St & E. Crosier St,41.059884,-81.500321
+3053,70 East Ave,41.10134,-81.438701
+0541,E. Market St & Broad St,41.070742,-81.48847
+0333,W. Exchange St & Rhodes Ave,41.086823,-81.538738
+0553,E. Market St & Johns Ave,41.063429,-81.47672
+3014,East Ave & Washburn Rd,41.100715,-81.397107
+1004,Buchholzer Blvd & Clyde Ave,41.119347,-81.471415
+1766,Goodyear Blvd & Newton St,41.073538,-81.463385
+1755,Goodyear Blvd & Pioneer St,41.070351,-81.471691
+2802,Ellet Ave & Stetler Ave,41.049488,-81.434782
+0262,S. Main St & Canal Place,41.07156,-81.525605
+0922,State Rd & Valley Rd,41.14198,-81.508608
+5001,Grant & Exchange,41.073642,-81.515993
+0294,S. Hawkins Ave & Stoner St,41.076258,-81.569497
+2820,Goodyear Blvd & Huguelet St,41.079266,-81.462186
+2975,Darrow Rd & Terex Rd,41.217703,-81.440114
+0314,Copley Rd & Hillwood Dr,41.084555,-81.545514
+0080,W. Market St & Wheaton Rd,41.118832,-81.59062
+2773,Northfield Rd & Vincent Ave,41.348749,-81.526932
+1143,Grant St & E. South St,41.061297,-81.517973
+0532,High Grove Blvd  & Morrison St,41.053404,-81.429006
+0916,Opportunity Pkwy & Dart Ave,41.073165,-81.536732
+2171,Hadden Rd & Highland Rd,41.298348,-81.455164
+1304,Wilbeth Rd & Inman St,41.039747,-81.500175
+1863,4237 Wyoga Lake Rd,41.183648,-81.494391
+1533,Brittain Rd & Midway Plaza,41.10083,-81.466316
+2998,Bedford Rd @ Nordonia High School,41.300797,-81.509146
+2318,Cole Ave & Allendale Ave,41.05167,-81.503402
+1262,Akron General Ave  & Hunington Cir,41.076234,-81.536089
+2008,Chittenden Rd & ODOT Park N Ride,41.232716,-81.489743
+0140,S. Arlington St & Waterloo Rd,41.030928,-81.491494
+2108,Commerce Dr & Darrow Rd,41.190864,-81.441454
+1515,Eastland Ave & Brandon Ave,41.081037,-81.472235
+1864,E. Steels Corners Rd & Lippman Pkwy,41.181051,-81.500863
+0633,N. Main St @ St. Thomas Hospital,41.096778,-81.512305
+2680,S. College St @ UA Arts & Sciences,41.077704,-81.510986
+1313,697 E. Waterloo Rd,41.0294,-81.501969
+0702,1301 Bailey Rd,41.122066,-81.465656
+2912,Olde Eight Rd & Seiberling Dr,41.330096,-81.534386
+1191,Snyder Ave  & George St,41.00289,-81.597378
+0969,N. Howard St & W. Salome Ave,41.112157,-81.51458
+0330,W. Exchange St & Dodge Ave,41.091891,-81.545658
+0574,Lake Rd & South St,41.019944,-81.430086
+0898,13th St SW & Chester Ave,41.049508,-81.557402
+1155,Akron General Ave  & Huntington Cir,41.076061,-81.536231
+0011,South Main St @ Cascade Plaza,41.084048,-81.517404
+2703,S. Main St & Wilbeth Rd,41.039482,-81.526939
+0326,W. Exchange St & Beck Ave,41.087858,-81.539933
+0615,1891 E. Market St,41.061734,-81.460239
+1068,Tallmadge Ave & Piedmont Ave,41.102171,-81.478445
+1366,W. Thornton St & S. Main St,41.06589,-81.52724
+2916,7401 Northfield Rd,41.362391,-81.526618
+0047,W. Market St & Casterton Ave,41.095982,-81.541983
+1199,Wooster Rd & 24th St NW,41.008122,-81.630854
+2260,Cole Ave & Brown St,41.051227,-81.509629
+0385,N. Hawkins Ave & Liberty Dr,41.11716,-81.569207
+0056,W. Market St & Melbourne Ave,41.106611,-81.562823
+1815,Darrow Rd & Newton St,41.0726,-81.442147
+1452,Cormany Rd & Robinson Ave,41.011305,-81.550041
+1440,Manchester Rd & Arbutus St,41.06306,-81.550391
+1254,Euclid Ave & Raymond St,41.075821,-81.542119
+0917,Opportunity Pkwy & Bell St,41.073323,-81.535491
+1566,Hudson Dr & Orrville Ave,41.156816,-81.476043
+1446,W. Thornton St & Raymond St,41.065683,-81.541338
+1538,Merriman Rd & N. Portage Path,41.133684,-81.550015
+2774,Darrow Rd & Corporate Dr,41.214639,-81.440158
+1097,E. South St & Wolf Ledges Pkwy,41.061832,-81.51871
+2760,Brittain Rd @ Chapel Hill,41.115319,-81.46589
+1103,Wolf Ledges Pkwy & E. Thornton St,41.065128,-81.520441
+0050,W. Market St & N. Rose Blvd,41.098825,-81.54799
+3056,East Ave & Ernest Dr,41.100583,-81.402205
+1252,Euclid Ave & Fern St,41.075799,-81.545713
+0393,Delia Ave & Noble Ave,41.092293,-81.553279
+1933,Home Ave & Midway St,41.116094,-81.485382
+2920,Northfield Rd & Krick Rd,41.366608,-81.526848
+0656,Munroe Falls Ave & Shirley Ann Dr,41.140417,-81.465194
+0652,N. Main St & E. Cuyahoga Falls Ave,41.106718,-81.510593
+0093,W. Market St & Mull Ave,41.099709,-81.549812
+1016,Portage Trail & Front St,41.13637,-81.483115
+0329,W. Exchange St & Dodge Ave,41.091211,-81.544523
+1079,Tallmadge Ave & Hyde Park,41.102058,-81.472558
+1037,E. Tallmadge Ave @ The Job Center,41.100522,-81.476938
+0143,E. Exchange St & Huntington Ave,41.071228,-81.503177
+1689,W. Exchange St & Storer Ave,41.097757,-81.553536
+0051,W. Market St & Mull Ave,41.099705,-81.549596
+3010,East Ave & Washburn Rd,41.100446,-81.3966
+0908,East Ave & Manchester Rd,41.067492,-81.550361
+0027,W. Market St & Aqueduct St,41.091442,-81.531181
+2814,Eastwood Ave & Morningview Ave,41.08451,-81.459271
+3013,Maplecrest Dr & Tallmadge Rd,41.100669,-81.386732
+1210,Wooster Rd & 27th St NW,41.007169,-81.633012
+0870,13th St SW & Jason Ave,41.054005,-81.557352
+1194,S. Van Buren Ave & Foundation Pl,41.006707,-81.600809
+0190,S. Arlington Rd & Chenoweth Ct,41.001759,-81.492031
+1694,W. Exchange St & Avondale Dr,41.105979,-81.564846
+2272,S. Main St & Boxwood Ave,41.029705,-81.526864
+0954,N. Howard St & W. Cuyahoga Falls Ave,41.103227,-81.515036
+0221,S. Arlington Rd @ Target,40.983804,-81.492915
+1927,Home Ave & Belden Ave,41.111629,-81.486191
+0869,13th St SW & Lakewood Blvd,41.056017,-81.557299
+2853,Akron Cleveland Road & Fern St,41.210952,-81.491911
+3003,Inman & Triplett Blvd,41.041607,-81.500127
+0756,Kenmore Blvd & Manchester Rd,41.045966,-81.546763
+2790,Munroe Falls Ave & Winter PKWY,41.14023,-81.453497
+0623,1886 Buchholzer Blvd,41.113869,-81.471494
+2702,S. Main St & Wilbeth Rd,41.039654,-81.526724
+1752,Goodyear Blvd  & E. Market St,41.066948,-81.482872
+1026,Portage Trail & 21st  St,41.147066,-81.504028
+1849,State Rd  & Chart Rd,41.17231,-81.508488
+2061,Northfield Rd & Easton Ridge Dr,41.336944,-81.530797
+2946,Northfield Rd & Willard Av,41.405337,-81.527221
+2732,S. Main St and E. Miller Ave,41.057279,-81.527893
+0184,2850 S. Arlington Rd,40.994027,-81.492388
+0396,Delia Ave & Crestview Ave,41.092367,-81.564925
+0708,Bailey Rd & Munroe Falls Ave,41.14014,-81.468888
+2779,Exchange & Market,41.07112,-81.489912
+0619,Buchholzer Blvd & Howe Ave,41.117385,-81.471395
+0966,N. Howard St & W. York St,41.099681,-81.515511
+2151,Hadden Rd & Case St,41.303817,-81.455216
+0335,Thurmont Rd  & Treeside Dr,41.122098,-81.571024
+2871,S Bedford Rd & S Bedford Ct,41.312072,-81.510045
+1356,Jonathan Ave & S. Arlington St,41.032678,-81.491852
+0949,N. Howard St & Uhler Ave,41.107963,-81.514883
+3065,Darrow Rd & Kent Rd,41.158942,-81.440381
+1101,S. Main St & W. Emerling Ave,41.048087,-81.527797
+1601,Hudson Dr & Franklin Ave,41.154827,-81.475228
+3070,Thornton & Brown,41.066013,-81.510196
+3015,East Ave & Indian Hills,41.100915,-81.409868
+0959,N. Howard St & Mildred Ave,41.110281,-81.514651
+5003,Sherman & Power,41.068711,-81.516606
+3009,East Ave & Indian Hills,41.100723,-81.409423
+0428,E. Market St & Highpoint Ave,41.057088,-81.445427
+0646,N. Main St & E. Cuyahoga Falls Ave,41.106421,-81.510875
+1498,Brittain Rd & Chapman Dr,41.091512,-81.466666
+2334,Inman St & Cole Ave,41.051432,-81.499895
+0905,East Ave & Sheridan St,41.063835,-81.553893
+3120,Raymond & Westerly,41.073625,-81.542015
+0558,E. Market St & Massillon Rd,41.062026,-81.463746
+1926,Home Ave & Hogue Ave,41.11006,-81.486621
+1084,Brown St & Clinton Ave,41.034248,-81.510526
+0934,State Rd & Chestnut Blvd,41.128732,-81.508345
+0458,7th Ave  & Robert St,41.05754,-81.486718
+2162,Darrow Rd & Summit Commerce Park,41.286039,-81.44034
+0948,N. Howard St & Alfaretta Ave,41.109741,-81.514808
+0003,S. Main St & Selle St,41.074017,-81.523952
+0202,S. Arlington St & Barbara Ave,41.037337,-81.491205
+1636,Graham Rd & Wyoga Lake Rd,41.160673,-81.489411
+0189,S. Arlington Rd & Killian Rd,40.997874,-81.492096
+2828,Eastwood Ave & Narragansett Dr,41.084339,-81.451011
+2317,Inman St & Eva Ave,41.049175,-81.49995
+0807,Kenmore Blvd & Wooster Rd,41.035931,-81.577263
+2981,Highland Rd & N Boyle Pkwy,41.297806,-81.461757
+0064,W. Market St & Sand Run Rd,41.117801,-81.588051
+0198,S. Arlington St & Emmitt Rd,41.02539,-81.491484
+1120,Aster Ave & N. Firestone Blvd,41.043996,-81.515023
+0544,E. Market St & Fulton St,41.069451,-81.486829
+1202,Wooster Rd & 29th St SW,41.006317,-81.636518
+2063,E. Aurora Rd & S. Bedford Rd,41.313949,-81.510941
+1856,Wyoga Lake Rd & Americana Dr,41.186523,-81.494273
+2966,Darrow Rd & Hibbard Dr,41.194195,-81.440523
+0554,E. Market St & Elm Dr,41.063049,-81.474195
+2951,Northfield Rd & Rockside Rd,41.408959,-81.527137
+2733,S. Main St and South St,41.059408,-81.527931
+0253,Romig Rd & Harlem Rd,41.052758,-81.580549
+1666,White Pond Dr & Parkgate Ave,41.103,-81.586237
+0155,E. Exchange St & Brown St,41.071585,-81.509439
+0222,Interstate Pkwy Turnaround,40.97746,-81.484365
+1754,Goodyear Blvd & Colony Crescent,41.06954,-81.473575
+2915,7400 Northfield Rd,41.361651,-81.527001
+0423,E. Market St & Mogadore Rd,41.060826,-81.455203
+0162,S. Arlington St & Eva Ave,41.049255,-81.491193
+2177,E. Aurora Rd @ Grande Village,41.311476,-81.444088
+1881,N. Main St & Iuka Ave,41.115773,-81.509967
+0240,S. Hawkins Ave @ Bella Dora Apts,41.095196,-81.569418
+0828,Norton Ave & Mt Vernon Blvd,41.025858,-81.628146
+2952,Northfield Rd & Applegate Rd,41.411171,-81.527284
+0781,Wooster Rd & Hopocan Ave,41.017115,-81.60499
+2165,Darrow Rd & Pinnacle Pkwy,41.289809,-81.440516
+0880,East Ave & Florida Ave,41.042625,-81.573277
+1007,Tallmadge Rd & Viewpoint Ave,41.124882,-81.471014
+0084,W. Market St @ Resnik School,41.115933,-81.584292
+1529,N. Adams St & Upson St,41.080314,-81.498192
+0194,S. Arlington Rd & Krumroy Rd,41.015237,-81.491717
+0516,Gilchrist Rd @ Janor Pot,41.057932,-81.412033
+0740,Lakeshore Blvd & W. Miller Ave,41.056223,-81.541249
+0136,E. Exchange St & Brown St,41.071844,-81.5105
+2809,Vernon Odom Blvd & Pontiac Ave,41.068639,-81.555948
+0069,W. Market St & St. Hilary,41.124789,-81.602771
+2970,Darrow Rd & Fishcreek Rd,41.19983,-81.440554
+0435,E. Market St & Union St,41.081532,-81.507558
+1076,Dayton St & Cranz Pl,41.099537,-81.507449
+0808,Kenmore Blvd  & 29th St SW,41.036782,-81.574417
+3034,Summit County Juvenile Court,41.091824,-81.496954
+0643,Howe Ave @ Chapel Hill Plaza East,41.119047,-81.478201
+0796,Wooster Rd & Lloyd Ave,41.022733,-81.597285
+2764,Glenwood Ave & Dayton St,41.096298,-81.507565
+2161,Darrow Rd & Middleton Rd,41.26943,-81.440419
+0542,E. Market St & E. Exchange St,41.071676,-81.489882
+1824,Fishcreek Rd & Graham Rd,41.166041,-81.404623
+0058,W. Market St & Beauparc Dr,41.108263,-81.566353
+2942,Northfield Rd & Berwyn Dr,41.401001,-81.526852
+0001,RKP Transit Center,41.070195,-81.522881
+2876,State Rd & Valencia Dr,41.176946,-81.508428
+0552,E. Market St & Martha Ave,41.063727,-81.478531
+2770,Waterloo Rd & Main St,41.028822,-81.529066
+1344,Johnston St & Johnston Ct,41.063623,-81.505635
+0947,N. Howard St & E. North St,41.090828,-81.516063
+0201,S. Arlington St & Rosemary Blvd,41.035944,-81.491233
+0605,E. Market St & General St,41.062202,-81.464359
+1187,Snyder Ave  & Lilac Pl,41.002941,-81.590668
+1046,E. Tallmadge Ave & Anaconda Rd,41.102269,-81.483517
+2815,Eastwood Ave & Burbank Ave,41.084467,-81.45705
+0928,State Rd & Sackett Ave,41.131548,-81.508553
+2075,Northfield Rd & Maple Ave,41.342028,-81.529202
+0100,W. Market St & Hampshire Rd,41.125764,-81.605113
+2997,Bedford Rd @ Nordonia High School,41.300814,-81.509023
+0282,S. Hawkins Ave & Stoner St,41.076663,-81.569635
+0157,S. Arlington St & Bittaker St,41.055433,-81.491002
+1171,Vernon Odom Blvd  @ Stuart Preschool,41.06623,-81.564885
+0223,S. Arlington Rd & Archmere Dr,41.004024,-81.491978
+0233,W. Exchange St  & Dart Ave,41.079633,-81.528699
+0782,Lake Ave & Wooster Rd,41.0164,-81.605587
+1852,State Rd & E. Steels Corners Rd,41.180666,-81.508431
+2996,Wooster Rd & W Park Ave,41.013591,-81.605967
+0522,2791 Mogadore Rd,41.058853,-81.430722
+0269,Copley Rd & Crestview Ave,41.084102,-81.56468
+2926,Northfield Rd & Justin St,41.377289,-81.526816
+0203,S. Arlington St & Wilbeth Rd,41.039565,-81.491161
+2164,Darrow Rd & Pinnacle Pkwy,41.289435,-81.440305
+2160,N. Main St & W. Prospect St,41.247544,-81.440349
+2964,Darrow Rd & Higby Dr,41.192598,-81.44054
+0861,East Ave & Vernon Odom Blvd,41.069878,-81.548354
+1494,Eastland Ave & Frase Ave,41.081484,-81.471417
+0858,Vernon Odom Blvd & Raymond St,41.072491,-81.541498
+1708,Garman Rd & Molane Ave,41.116491,-81.555713
+0131,S. Arlington St & Crouse St,41.069784,-81.490573
+2843,Mogadore Rd & Gilchrist Rd,41.051041,-81.397189
+3064,Darrow Rd & Maple Rd,41.154963,-81.440491
+1519,Eastland Ave & Wellington Ave,41.074555,-81.481221
+1096,E. Waterloo Rd @ Goodwill Industries,41.028907,-81.506986
+0044,W. Market St & N. Rhodes St,41.093562,-81.536235
+0206,S. Arlington St & Neville Ave,41.044008,-81.491085
+0663,Bailey Rd & Hanover St,41.127075,-81.465584
+2913,7540 Northfield Rd,41.360324,-81.526948
+0897,13th St SW & Iona Ave,41.048041,-81.557445
+2742,Valley View & Migliorini Way,41.307727,-81.501202
+2074,Northfield Rd & Summit Ave,41.345009,-81.52811
+2255,E. South St & Sumner St,41.061734,-81.515204
+0962,N. Howard St & Penfield Ave,41.09836,-81.515525
+1780,Darrow Rd & Cooledge Ave,41.080036,-81.441667
+1225,5th St SE & Snyder Ave,41.003578,-81.589201
+2731,S. Main St and E. Miller Ave,41.056864,-81.528202
+2755,Gilchrist Rd @ Rubbermaid East,41.057062,-81.406664
+0543,E. Market St & N. Arlington St,41.072267,-81.49035
+1360,W. Thornton St & Yale St,41.066063,-81.529899
+0163,S. Arlington St & Archwood Ave,41.047136,-81.491206
+1471,N. Case Ave & Kent St,41.072076,-81.485723
+1206,Wooster Rd & Gale Dr,41.003531,-81.643794
+2766,Eastwood Ave & Darrow Rd,41.084221,-81.442973
+2810,Vernon Odom Blvd & Diana Ave,41.069253,-81.553715
+0994,Portage Trail & Cook St,41.136156,-81.474496
+3127,Howard & Lods,41.092756,-81.515957
+2971,Darrow & Norton Rd,41.203881,-81.440362
+2985,E Highland Rd & Corporate Park Dr,41.297685,-81.477482
+1522,N. Case Ave & E. Market St,41.070645,-81.487498
+1749,Goodyear Blvd & E. Market St,41.066805,-81.482523
+3130,Canton Rd & Beverly Ave,41.061624,-81.439452
+1732,Garman Rd & Foursome Ave,41.116418,-81.557669
+1698,W. Exchange St & Sheldon Dr,41.107034,-81.566466
+0953,N. Howard St & Lauer Apts,41.103385,-81.515149
+0297,Copley Rd & Roslyn Ave,41.083917,-81.567421
+2904,E Aurora Rd & Pomona Ave,41.314163,-81.535961
+1944,E. Tallmadge Ave & Dayton St,41.10223,-81.506827
+1918,E. Tallmadge Ave & Thayer St,41.102108,-81.50916
+0736,Lakeshore Blvd & Vincent St,41.052008,-81.541482
+0607,E. Market St & N. Seiberling St,41.062794,-81.471438
+3124,Grant St & Cole Ave,41.051102,-81.51836
+0575,Sanitarium & Tana Taylor Trl,41.019102,-81.428055
+1077,E. York St & Elma St,41.099763,-81.510133
+1823,Fishcreek Rd & Lake Run Blvd,41.160856,-81.401237
+1343,Johnston St & Johnston Ct,41.063388,-81.505758
+1080,E. Tallmadge Ave & Graystone Ave,41.101989,-81.468622
+2256,Brown St & E. South St,41.060353,-81.509911
+0967,N. Howard St & Penfield Ave,41.098604,-81.51562
+0382,Zahn Dr  & Cromwell Dr,41.124457,-81.571197
+1316,696 E. Waterloo Rd,41.029327,-81.501723
+1563,Graham Rd & Hudson Dr,41.163503,-81.479396
+0123,S. Arlington St & Fifth Ave,41.060957,-81.490946
+0914,Opportunity Pkwy & Pier Dr,41.073156,-81.533773
+2947,Northfield Rd & Willard Av,41.405947,-81.527433
+9007,Northeast Zone,41.202858,-81.411855
+1683,W. Exchange St & Burton Ave,41.096032,-81.551346
+0121,S.  Arlington  St & Clark St,41.065445,-81.490801
+0388,Bryden Dr @ ACME #1,41.112366,-81.57372
+1798,Goodyear Blvd & Newton St,41.073388,-81.463549
+1463,N. Adams St & Upson St,41.079749,-81.49838
+2953,Northfield Rd & Applegate Rd,41.411379,-81.527393
+3004,Inman St & Firestone Blvd,41.044305,-81.500037
+2689,Rothrock Rd @ Montrose,41.132843,-81.646399
+1043,Davis St & Fouse Ave,41.097977,-81.492174
+0197,1809 S. Arlington St,41.022582,-81.49154
+1643,Lakeshore Blvd & W. Long St,41.057724,-81.541351
+1192,S. Van Buren Ave & Snyder Ave,41.003463,-81.601038
+5006,Engineering Building,41.076129,-81.51682
+1235,5th St NE & State St,41.025722,-81.586475
+2914,Northfield & Alexander,41.360899,-81.526481
+2648,Brittain Rd & Evans Ave,41.097148,-81.466583
+1317,E. Waterloo Rd @ Donzell Garden Ctr,41.029541,-81.49512
+0402,S. Broadway St & E. State St,41.078204,-81.517725
+1419,Carnegie Ave & Wingate Ave,41.024816,-81.563795
+2776,South St & Brown St.,41.061769,-81.510497
+0784,4th St NW & Creedmore Ave,41.019306,-81.609519
+1311,E. Waterloo Rd @ Donzell Garden Ctr,41.029628,-81.495244
+0152,E. Exchange St & Windsor St,41.071221,-81.497667
+2943,Northfield Rd & Berwyn Dr,41.401084,-81.526952
+1410,800 W. Waterloo Rd,41.031967,-81.552724
+0616,1860 E. Market St,41.061691,-81.460865
+1660,White Pond Dr & Scudder Dr,41.1056,-81.58528
+1319,Jonathan Ave @ Boys & Girls Club,41.032643,-81.495339
+2940,Northfield Rd & Marion Dr,41.398587,-81.526464
+2936,Northfield Rd & Avery Ave,41.393087,-81.526292
+2683,Rosa Parks Dr & S. Main St,41.072986,-81.523517
+0940,State Rd & Phelps Ave,41.139039,-81.508466
+1524,N. Arlington St & E. Buchtel Ave,41.076433,-81.490478
+1019,Portage Trail & 6th St,41.138851,-81.490546
+3052,45 East Ave,41.101421,-81.438924
+1686,W. Exchange St & Grant Ave,41.093076,-81.547091
+0408,E. Market St @ City Hospital,41.078615,-81.500964
+0957,N. Howard St & Uhler Ave,41.106826,-81.514825
+0693,E. Cuyahoga Falls Ave & Thayer St,41.10842,-81.5089
+1013,E. Portage Trail & Cook St,41.136236,-81.474484
+0915,Locust St @ Belcher Apts,41.076538,-81.527974
+1263,Vernon Odom Blvd  & Maxen Dr,41.065689,-81.566957
+3116,Darrow Rd & Highland Rd,41.297856,-81.440423
+1086,Brown St & Woodsdale Ave,41.031108,-81.510558
+0780,Wooster Rd & Sylvester St,41.018667,-81.603581
+0611,E. Market St & N. Martha Ave,41.063977,-81.479025
+2869,2nd & Northland,41.143369,-81.478366
+0571,Lakemore Plaza,41.024105,-81.424057
+3149,Aldi Arlington Rd,40.990096,-81.492245
+1205,Wooster Rd & Taylor Rd,41.00071,-81.649507
+1104,Grant St & Baird St,41.058105,-81.518146
+0661,Bailey Rd & Highland Ave,41.130271,-81.465484
+0790,W. Lake Ave  & Wooster Rd,41.016286,-81.60561
+3150,White Pond Dr @ Blick Center,41.108835,-81.584906
+2842,Gilchrist Rd & Mogadore Industrial Pkwy,41.054371,-81.399756
+0642,Howe Ave @ Plaza Chapel Hill West,41.119142,-81.48213
+0015,S. Main St @ Main Library,41.083759,-81.517266
+0620,1912 Buchholzer Blvd,41.115329,-81.471464
+2152,Hadden Rd & Stanford St,41.302083,-81.455271
+0888,East Ave & Kansas Ave,41.041295,-81.574029
+1153,Akron General Ave  & W. Cedar St,41.078488,-81.530525
+0894,Battles Ave & 22nd St SW,41.046601,-81.565749
+0795,Wooster Rd &  Merryweather Foam,41.021566,-81.599105
+3119,S. Main & Cole,41.05026,-81.528244
+2739,Wyoga Lake,41.182337,-81.494368
+1217,S. Van Buren Ave & Quincy Ave,41.007362,-81.600857
+1663,S. Frank Blvd & W. Market St,41.112913,-81.578333
+0860,Vernon Odom Blvd & Ruth Ave,41.071257,-81.546138
+1475,Eastland Ave & Kline Ave,41.076823,-81.477903
+1509,Brittain Rd & Chapman Dr,41.091633,-81.466821
+1307,Virginia Ave & Eller Ave,41.035831,-81.496466
+0171,S. Arlington St @ Herzig College,41.027708,-81.491647
+0038,Medina Rd & Brookmont Rd,41.13583,-81.640047
+2977,Darrow Rd & E Enterprise Pkwy,41.291899,-81.440333
+2054,E. Highland Rd & Capital Blvd,41.299092,-81.51198
+5018,South Hall,41.073078,-81.516012
+1056,Evans Ave & Clyde St,41.094645,-81.493045
+0666,West Ave & Brittain Rd,41.101814,-81.464198
+2854,Chittenden Rd & E Boston Mills Rd,41.253979,-81.497857
+0104,W. Market St @ Fairlawn Lutheran,41.134051,-81.622177
+0042,W. Market St & Merz Blvd,41.129953,-81.613584
+1919,E. Tallmadge Ave & Dayton St,41.102125,-81.506778
+0603,E. Market St & Mogadore Rd,41.060295,-81.454204
+0786,4th St NW & Harrington Ave,41.023766,-81.609509
+1203,Wooster Rd & Krancz Dr,41.005016,-81.640457
+2911,Olde Eight Rd & Seiberling Dr,41.330058,-81.534315
+1407,W. Waterloo Rd & Wingate Ave,41.032328,-81.56344
+1122,S. Firestone Blvd & Cypress Ave,41.040359,-81.514407
+1617,Hudson Dr & Ashland Ave,41.150156,-81.473915
+1264,E. Robinson Ave & S. Van Buren Ave,41.010487,-81.601561
+2930,Northfield Rd & Union St,41.381725,-81.526894
+0180,S. Arlington Rd & Warner Rd,41.005729,-81.492129
+0217,2292 S. Arlington Rd,41.008218,-81.491997
+3113,West Ave & North Thomas Rd,41.101837,-81.461368
+0005,S. Main St & Exchange St,41.076958,-81.521713
+2933,Northfield Rd & Solon Rd,41.388823,-81.524669
+0386,N. Hawkins Ave & Garman Rd,41.114989,-81.569244
+0989,Portage Trail & 4th St,41.13686,-81.487569
+1239,W. State St & Elmwood Ave,41.036401,-81.584744
+0792,Wooster Rd & W. Huston St,41.018752,-81.603284
+3048,Waterloo Rd & Nesbitt Ave,41.030384,-81.545078
+0175,S. Arlington St  & Deluxe Ave,41.018917,-81.491787
+0004,S. Main St & State St,41.078579,-81.520839
+0099,W. Market St & N. Rose Blvd,41.098767,-81.5481
+1607,Graham Rd & Wilson St,41.162209,-81.486875
+1089,Brown St & Dresden Ave,41.032323,-81.510471
+0146,E. Exchange St & Huntington Ave,41.071098,-81.502949
+2804,Grant St & E Emerling Ave,41.048168,-81.518459
+1229,5th St SE & Tuscarawas Ave,41.01247,-81.58979
+0583,Canton Rd & Springfield Lake Dr,41.027551,-81.423809
+2710,701 S. Broadway St,41.067648,-81.524337
+0963,N. Howard St & W. York St,41.100358,-81.51532
+3126,Fredrick & Al-Kaf Way,41.0652,-81.571549
+3055,East Ave & Ernest Dr,41.100786,-81.402074
+1622,Hudson Dr & Steels Corners Rd,41.180497,-81.474065
+1411,681 W. Waterloo Rd,41.031696,-81.551067
+0387,N. Hawkins Ave & Bryden Ave,41.113437,-81.569241
+1783,Darrow Rd & Cooledge Ave,41.079909,-81.441848
+0449,Kelly Ave  & 9th Ave,41.055893,-81.481474
+1940,E. Tallmadge Ave & E. Glenwood Ave,41.102373,-81.491321
+1253,Euclid Ave & Mallison Ave,41.075779,-81.543301
+2325,S. Main St & Clinton Ave,41.034326,-81.526997
+1753,Goodyear Blvd & Pondview Ave,41.068463,-81.475449
+2316,Inman St & E. Archwood Ave,41.046674,-81.499983
+3144,Heritage Woods Dr & Heritage Center Dr,41.134596,-81.659864
+0231,W. Cedar St @ Akron General Hospital,41.078418,-81.529871
+1444,W. Thornton St & Taylor St,41.065435,-81.544922
+1256,Akron General Ave @ Akron General Hospital,41.077876,-81.532972
+0572,Main St @ Lakemore Village Hall,41.023405,-81.428725
+0144,E. Exchange St & Brown St,41.071321,-81.509211
+0976,N. Howard St & Creston Ave,41.11685,-81.512992
+1673,Frank Blvd & W. Market St,41.113096,-81.578039
+0445,Kelly Ave  & Tech Way Dr,41.051824,-81.481694
+0191,S. Arlington Rd & Warner Rd,41.005589,-81.491897
+1177,5th St NE & Wilson Ave,41.024521,-81.588422
+2833,Eastwood Ave & Village Pkwy,41.084401,-81.446203
+0724,6th St NW & W. Park Ave,41.013558,-81.612442
+0520,2887 Gilchrist Rd,41.066024,-81.43786
+1535,1237 Weathervane Ln,41.136316,-81.552283
+0885,Swinehart Ave @ Harter Park,41.038602,-81.578165
+1398,Manchester Rd & Cove Ave,41.019822,-81.550148
+0761,Kenmore Blvd & 13th St SW,41.043727,-81.557706
+0716,E. Cuyahoga Falls Ave & Columbia Ave,41.110674,-81.504994
+1048,E. York St & Dayton St,41.099769,-81.507828
+0381,N. Hawkins Ave @ 7 Stories Apts,41.121402,-81.570037
+0725,6th St NW & W. Lake Ave,41.016079,-81.612343
+0629,Brittain Rd & E. Tallmadge Ave,41.102246,-81.46645
+1069,E. Tallmadge Ave & Industrial Pkwy,41.102209,-81.480208
+0187,2863 S. Arlington Rd,40.994062,-81.49218
+3104,Hudson Dr & Ellsworth Rd,41.189122,-81.465259
+1204,Wooster Rd @ JR Wheel,40.995745,-81.656264
+0199,S. Arlington St @ Herzig College,41.027908,-81.491417
+1651,Park West Blvd & White Pond Dr,41.097656,-81.589148
+2992,Wooster & 5th St NW,41.011997,-81.610023
+2889,E Aurora Rd & Beechwood Dr,41.314205,-81.5303
+2694,State Rd & Wooster Rd,41.029665,-81.588786
+0103,W. Market St @ Summit Mall,41.132953,-81.61976
+1351,Inman St & Edge St,41.064846,-81.500176
+1338,Inman St & Baird St,41.058165,-81.500276
+1128,Aster Ave & E. Archwood Ave,41.046488,-81.515776
+1882,N. Main St & Medford Ave,41.118901,-81.509902
+1233,5th St NE & Fairview Ave,41.022385,-81.589567
+1982,145 Montrose West Ave,41.130491,-81.653559
+0785,4th St NW & Brady Ave,41.021571,-81.609415
+1495,Eastland Ave @ Six Corners,41.083935,-81.468149
+1470,S. Case Ave & E. Market St,41.070526,-81.487422
+0316,Copley Rd & Madison Ave,41.084428,-81.550522
+0791,Wooster Rd & Hopocan Ave,41.017191,-81.604787
+1189,Snyder Ave  & Joseph St,41.002924,-81.594329
+0074,W. Market St & Shiawassee Ave,41.12688,-81.607425
+0372,Bryden Dr  @ ACME #1,41.112277,-81.573627
+0854,Locust St & W. Cedar St,41.077624,-81.527421
+0220,S. Arlington Rd & Moore Rd,40.981297,-81.493023
+0024,W. Market St & West St,41.088799,-81.524929
+0416,E. Market St & Carroll St,41.075341,-81.494188
+2729,S. Main St and South St,41.059668,-81.528181
+0622,Buchholzer Blvd @ Chapel Hill Mall,41.113821,-81.471269
+0196,S. Arlington St & Derbydale Rd,41.02086,-81.491577
+2982,Highland Rd & N Boyle Pkwy,41.29774,-81.461336
+1181,5th St NE @ Barberton Citizens Hospital,41.015205,-81.589889
+0122,S. Arlington St & 2nd Ave,41.06407,-81.490864
+3005,East Ave & Metric Dr,41.101287,-81.435349
+1998,Superior Ave & E. 9th St,41.501991,-81.688851
+1942,E. Tallmadge Ave & Dan St,41.102335,-81.49781
+2580,Valley View Dr & Cliffview Dr,41.305749,-81.498569
+1502,1263 Brittain Rd,41.097215,-81.466448
+1936,Home Ave & Hogue Ave,41.109882,-81.486814
+0958,N. Howard St & Uhler Ave,41.108069,-81.514751
+2349,Euclid Ave  & E. 21st St @ Cleveland State,41.50143,-81.676277
+2808,Vernon Odom Blvd & Superior Ave,41.06776,-81.55934
+2801,Ellet Ave & Stetler Ave,41.049627,-81.434783
+0026,W. Market St & N. Valley St,41.090683,-81.529349
+1275,Brown St & Courtney Pl,41.060747,-81.509793
+0116,W. Market St @ Fairlawn Hilton,41.130414,-81.614931
+1182,5th St NE & E. Tuscarawas Ave,41.013032,-81.589932
+3043,Kelly Ave & Austin Ave,41.045718,-81.481685
+1393,Manchester Rd & Rood Dr,41.015546,-81.552464
+3077,Triplett & Akron Water Divison,41.041849,-81.474432
+0771,Wooster Rd & Oakwood St,41.032227,-81.584048
+0168,S. Arlington St & Barbara Ave,41.036991,-81.491436
+1234,5th St NE & Wilson Ave,41.024473,-81.588306
+0651,N. Main St & Frances Ave,41.104674,-81.510757
+1448,W. Thornton St @ Williams Tower,41.065982,-81.53675
+0843,2409 Romig Rd,41.049245,-81.580602
+1974,Heritage Woods Dr & Brookrun Dr,41.131594,-81.659373
+1173,W. State St & Elmwood St,41.036624,-81.584698
+2879,Akron-Cleveland Rd & Hidden Lake Ln,41.205152,-81.494915
+0213,S. Arlington St & Lovers Lane,41.053907,-81.490934
+3112,West Ave & Carmen Rd,41.101787,-81.458325
+1659,White Pond Dr & Parkgate Ave,41.103075,-81.586153
+3041,Triplett Blvd & Anderson Ave,41.041658,-81.480756
+0296,S. Hawkins Ave & Little St,41.081974,-81.569419
+2980,Darrow Rd @ Twinsburg Cleveland Clinic,41.301476,-81.440404
+2748,W. Exchange St & W. Bowery St,41.077854,-81.525299
+0904,East Ave & Russell Ave,41.062185,-81.555521
+2723,Hazel St & Jewett St,41.079113,-81.493465
+1598,Hudson Dr & 2nd St,41.147891,-81.472825
+2668,White Pond Dr & Mull Ave,41.10118,-81.586445
+1070,Glenwood Ave & Davis St,41.101139,-81.491857
+0831,Norton Ave & Hawthorne Dr,41.025746,-81.636366
+0370,S. Hawkins Ave & Sunset View Dr,41.096473,-81.569279
+0630,N. Broadway St & E. Market St,41.085713,-81.513869
+1567,Hudson Dr & Kathron Ave,41.153528,-81.474969
+0273,Copley Rd & Seward Ave,41.083915,-81.572074
+0502,Triplett Blvd & Seiberling St,41.043347,-81.46972
+2725,Hazel St & N. Adams St,41.07907,-81.498078
+1139,Grant St & Stanton Ave,41.052533,-81.518361
+0118,S. High St & Exchange St,41.075767,-81.521181
+2902,E Aurora Rd & Vesta Ave,41.314139,-81.533838
+0022,W. Market St & S. Frank Blvd,41.11325,-81.577584
+2934,860 Northfield Rd,41.390614,-81.525655
+2708,S. Main St & W. Voris St,41.064236,-81.526531
+0540,E. Market St & Broad St,41.07079,-81.48879
+2870,East Highland Rd & South Beford Rd,41.29917,-81.510045
+0872,13th St SW & Iona Ave,41.048248,-81.557548
+1298,Inman St & McKinley Ave,41.056805,-81.500373
+0945,N. Main St & MLK,41.086143,-81.516483
+0829,Norton Ave & Park Dr,41.025759,-81.629666
+0288,S. Hawkins Ave & Vernon Odom Blvd,41.065814,-81.569583
+2264,Inman St & Eva Ave,41.049117,-81.500056
+1021,Portage Trail & 10th St,41.141784,-81.495355
+0147,E. Exchange St & Beaver St,41.071076,-81.500116
+2341,W. Market St & Marvin Ave,41.09807,-81.546835
+1853,E. Steels Corners Rd & Koir Dr,41.180937,-81.505144
+2328,S. Main St & E. Woodsdale Ave,41.031314,-81.526857
+0783,4th St NW & Hopocan Ave,41.0175,-81.609592
+0538,Gilchrist Rd & Munroe Falls Rd,41.058509,-81.417266
+0803,Wooster Rd & Glenn St,41.031709,-81.584604
+0482,Morrison St & High Grove Blvd,41.053718,-81.429065
+1641,Lakeshore Blvd & W. South St,41.060562,-81.540518
+3102,Hudson Dr @ Vitalia Residences,41.184706,-81.469524
+1547,Graham Rd  & Prange Dr,41.153281,-81.501228
+0305,Copley Rd & Grace Ave,41.084266,-81.552332
+0887,East Ave & W. Wilbeth Rd,41.039238,-81.575253
+0617,Springfield Lake Dr & Fairdale Dr,41.026453,-81.428373
+1395,Manchester Rd @ Acme,41.012669,-81.550974
+2122,Commerce Dr & Darrow Rd,41.190763,-81.441646
+2963,Darrow Rd & Higby Dr,41.193061,-81.440298
+0309,W.Cedar St & S.Maple Ave,41.084171,-81.537153
+2706,S. Main St & E. Thornton St,41.065574,-81.526135
+1031,Brittain Rd @ Nimmer Apts,41.106484,-81.466114
+1542,Graham Rd & State Rd,41.152282,-81.507944
+0946,N. Main St & MLK,41.086018,-81.51632
+3137,Commerce Dr & Hudson Dr,41.191644,-81.45892
+1246,Diagonal Rd & Courtland Ave,41.071566,-81.558178
+0332,W. Exchange St & S. Portage Path,41.088836,-81.541464
+3037,Spicer St & Johnston St,41.063001,-81.508658
+2792,Brimfield Walmart,41.098839,-81.38485
+3115,Darrow Rd & Highland Rd,41.297877,-81.440279
+1505,Brittain Rd & Gaslight Village,41.09862,-81.466543
+0737,Lakeshore Blvd & Kenmore Blvd,41.050591,-81.541416
+2749,W. Cedar St & W. Bowery St,41.076801,-81.526262
+1959,E. Tallmadge Ave & Columbia Ave,41.102242,-81.505045
+0734,Lakeshore Blvd & Lake St,41.055261,-81.541385
+0265,S. Main St @ GOJO,41.071939,-81.525059
+1504,Brittain Rd & Midway Plaza,41.100776,-81.466491
+0857,Vernon Odom Blvd & Edgewood Ave,41.072887,-81.540008
+0952,N. Howard St & E. Cuyahoga Falls Ave,41.105022,-81.515011
+2938,Northfield Rd & Taft Ave,41.396578,-81.526349
+1997,Superior Ave & E. 3rd St,41.500429,-81.692037
+0174,S. Arlington St & Derbydale Rd,41.021247,-81.491741
+0182,S. Arlington Rd & Killian Rd,40.997746,-81.492283
+0944,State Rd & Portage Trl,41.148096,-81.508418
+1939,Home Ave & Kyle Ln,41.10594,-81.48758
+0352,Delia Ave & Crestview Ave,41.092449,-81.565262
+1797,Goodyear Blvd & Honodle Ave,41.074625,-81.463517
+2319,Cole Ave & Neptune Ave,41.051559,-81.506647
+0227,Interstate Pkwy & Fortuna Dr,40.978963,-81.489109
+1551,Graham Rd & Bath Rd,41.157771,-81.493715
+5017,Sherman St & Wheeler St,41.070598,-81.516489
+0911,Vernon Odom Blvd @ Vernon Odom Library,41.071652,-81.544181
+1930,Main St & Howe Ave,41.117411,-81.484905
+0127,S. Arlington St & Fifth Ave,41.061696,-81.490745
+0600,E. Market St & Eastholm Ave,41.058211,-81.448578
+0826,Norton Ave & 17th St NW,41.025621,-81.6249
+5016,Sherman & Power St,41.068439,-81.516462
+0110,Medina Rd & S. Cleveland-Massillon Rd,41.135752,-81.635953
+2888,E Aurora Rd & Golden Link,41.313978,-81.525947
+1073,E. Glenwood Ave & Zeller Ave,41.096975,-81.503664
+1034,Dan St & Floyd St,41.096474,-81.498195
+9012,South Zone,40.910605,-81.51642
+0586,Canton Rd & Old Home Rd,41.032353,-81.428499
+2924,Northfield Rd & Henry St,41.375397,-81.526805
+0798,Wooster Rd & Orchard Ave,41.02428,-81.59465
+0815,Kenmore Blvd  & 11th St SW,41.043685,-81.555468
+0480,Mogadore Rd & High Grove Blvd,41.057769,-81.428935
+2663,Park West Blvd & White Pond Dr,41.097466,-81.589134
+0813,Kenmore Blvd  & 19th St SW,41.041418,-81.564028
+2716,N. Forge St @ Summa City Hospital,41.082159,-81.501739
+0692,E. Cuyahoga Falls Ave & Dayton St,41.109628,-81.506957
+0942,State Rd & Maitland Ave,41.143688,-81.508455
+0208,S. Arlington St & Archwood Ave,41.047191,-81.491037
+2836,Eastwood Ave & Burbank Ave,41.084609,-81.458101
+0420,E. Market St & N. Prospect St,41.083065,-81.511545
+2132,Darrow Rd & Stoney Hill Dr,41.227934,-81.440319
+1106,Grant St & Morgan Ave,41.055069,-81.51822
+2714,N. Forge St & N. Adams St,41.083039,-81.498657
+2134,S. Main St & Veterans Way,41.23624,-81.440468
+1827,Darrow Rd @ Marc's,41.166198,-81.440483
+0977,N. Howard St & Iuka Ave,41.11566,-81.514033
+0403,S. High St & State St,41.078442,-81.519366
+1121,Aster Ave @ Firestone Library,41.042537,-81.514651
+2796,S. Main & Gregory Ave,41.053856,-81.528027
+0510,Triplett Blvd @ Akron Fulton Airport,41.042757,-81.462613
+3100,S Bedford Rd & S Park Dr,41.312409,-81.510927
+2906,Olde Eight Rd & Leonard Ave,41.315618,-81.539054
+1534,Merriman Rd & N. Portage Path,41.13391,-81.55027
+0556,1680 E. Market St,41.062407,-81.468721
+1583,2nd St & Francis Ave,41.124783,-81.489486
+0108,Medina Rd & N. Cleveland-Massillon Rd,41.135928,-81.636476
+1822,Fishcreek Rd & Creekside Ct,41.161354,-81.401218
+3018,East Ave & S Alling Rd,41.101248,-81.427208
+2957,21101 Southgate Park Blvd,41.414481,-81.532024
+1232,5th St NE & Lincoln Ave,41.01976,-81.589637
+1363,W. Thornton St & Amherst St,41.065998,-81.533184
+0328,W. Exchange St & S. Portage Path,41.090292,-81.543235
+1058,Davis St & Fouse Ave,41.097645,-81.492066
+2908,Olde Eight Rd & Forestwood Dr,41.319535,-81.539056
+0589,Canton Rd & Rhoadesdale Ave,41.03959,-81.433229
+1810,Goodyear Blvd  & Colony Cresent,41.069551,-81.473804
+0392,Delia Ave & Storer Ave,41.092304,-81.555864
+1746,521 Treeside Drive,41.123324,-81.570429
+0878,East Ave & Kellogg Ave,41.045181,-81.571456
+1928,Home Ave & Annapolis Blvd,41.113859,-81.485663
+0659,Bailey Rd & E. Broadway St,41.132863,-81.466094
+1183,5th St SE & Conservatory Dr,41.009423,-81.590017
+2826,Goodyear Blvd & Osage Ave,41.083017,-81.462022
+0339,S. Hawkins Ave & Woodbine Ave,41.106354,-81.569216
+0924,State Rd @ Acme,41.137834,-81.508658
+0602,E. Market St & Devonshire Dr,41.059082,-81.451248
+1152,Akron General Ave & W. Exchange St,41.079352,-81.52941
+1934,Home Ave & Jean Ave,41.113127,-81.486027
+0896,Battles Ave & Kenmore HS,41.046556,-81.559425
+0142,S. Arlington St & Jonathan Ave,41.032824,-81.491285
+1045,E. Tallmadge Ave & Anaconda Rd,41.102085,-81.482237
+3076,Triplett Blvd & Akron Water Division,41.04163,-81.474162
+0130,S. Arlington St & Fairbanks Pl,41.068338,-81.490588
+1665,Frank Blvd & White Pond Dr,41.11026,-81.583926
+0985,Portage Trail & 12th St,41.143011,-81.497593
+0452,7th Ave & S. Arlington St,41.057383,-81.490177
+1523,N. Arlington St & McNaughton St,41.074547,-81.490524
+1176,W. State St & Wooster Rd,41.029246,-81.588705
+0665,Bailey Rd & Buckingham Gate Blvd,41.121784,-81.465726
+1145,Grant St & E. Crosiers St,41.059691,-81.518133
+1439,Manchester Rd & Russell Ave,41.062081,-81.550477
+1060,Evans Ave & Clyde St,41.094722,-81.492578
+0193,2143 S. Arlington Rd,41.013405,-81.49176
+1054,E. Glenwood Ave & Gorge Blvd,41.097652,-81.499072
+0405,S. High St @ County Courthouse,41.079771,-81.518396
+1236,W. State St & Hiram St,41.031237,-81.589405
+1943,E. Tallmadge Ave & Lucille Ave,41.102271,-81.503356
+3006,East Ave & S Alling Rd,41.101104,-81.427159
+1564,Hudson Dr & Graham Rd,41.162865,-81.47716
+0303,Copley Rd & Storer Ave,41.084183,-81.556773
+0779,Wooster Rd & Brown St,41.019528,-81.602432
+2994,Wooster & 8th St NW,41.012066,-81.614759
+1271,Brown St & Stanton Ave,41.052524,-81.509961
+0389,Delia Ave & Roslyn Ave,41.092378,-81.567225
+0918,13th St SW & Witner Ave,41.052473,-81.557401
+0836,Norton Ave  @ Alcoa,41.025086,-81.619902
+3139,Graham Rd & Sanford Ave,41.166821,-81.4354
+1544,Graham Rd & 13th St,41.154362,-81.499177
+0301,Copley Rd & Dover Ave,41.084046,-81.561994
+1228,5th St SE & Conservatory Dr,41.009003,-81.589843
+2812,N Canton Rd & Gilchrist Rd,41.067424,-81.441603
+1231,5th St NE & Huston St,41.018278,-81.589682
+2767,3400 Gilchrist Rd,41.056482,-81.40301
+2881,Akron Cleveland Rd & Keenan Rd,41.213793,-81.491174
+0421,E. Market St & S. College St,41.082239,-81.509567
+2948,Northfield Rd @ Meadowbrook Shopping Cnt,41.407575,-81.527118
+2954,Southgate Park Blvd & Northfield Rd,41.413915,-81.527767
+3023,Darrow Rd & Maple Rd,41.154716,-81.440207
+0456,7th Ave & Fuller St,41.057342,-81.484238
+1029,Brittain Rd & Tallmadge Ave,41.102528,-81.466297
+0845,Romig Rd & Grand Blvd,41.039379,-81.581796
+1851,3955 State Rd,41.179279,-81.508468
+0728,6th St NW & W. Tuscarawas Ave,41.013094,-81.612548
+0618,Independence Transit Center,41.110327,-81.468344
+1368,W. Thornton St & Channelwood  Cir,41.066097,-81.536589
+2965,Darrow Rd & Hibbard Dr,41.194715,-81.440236
+2163,Darrow Rd @ Summit Commerce Park,41.28604,-81.440555
+1035,Evans Ave & Dan St,41.094673,-81.496646
+2944,475 Northfield Rd (Bedford Board of Edu),41.403404,-81.527233
+0723,2nd St NW & W. Tuscarawas Ave,41.013018,-81.607599
+1415,W. Waterloo Rd & Cory Ave,41.032454,-81.566064
+1496,Brittain Rd @ Six Corners,41.085589,-81.466893
+0264,S. Main St & Bartges St,41.070228,-81.526196
+1028,N. Howard St & Iuka Ave,41.115634,-81.513888
+0855,Locust St @ Belcher Apts,41.077013,-81.527862
+2353,Darrow Rd & Middleton Rd,41.270941,-81.440571
+0478,Mogadore Rd & Woolf Ave,41.06189,-81.436535
+1414,W. Waterloo Rd & Wingate Ave,41.032411,-81.562987
+1099,Wolf Ledges Pkwy & E. Voris St,41.064644,-81.520601
+2263,Cole Ave & Inman St,41.051574,-81.501918
+2259,Brown St & Lovers Lane,41.054632,-81.510071
+0868,Clearview Ave & 13th St SW,41.057099,-81.557439
+1696,W. Exchange St & Hawkins Ave,41.108503,-81.568318
+2121,1366 Commerce Dr,41.190888,-81.455741
+0645,Howe Ave & Cliffside St,41.118996,-81.474344
+0705,Bailey St & Northmoreland Blvd,41.131782,-81.46534
+0384,N. Hawkins Ave @ 7 Stories Apts,41.121293,-81.570173
+0909,East Ave & Vernon Odom Blvd,41.069673,-81.548351
+0246,Vernon Odom Blvd & S. Hawkins Ave,41.064749,-81.570494
+1865,Wyoga Lake Rd & Chateau Dr,41.189627,-81.494305
+0023,W. Market St & Acme #1,41.112094,-81.575263
+1539,Graham Rd  & Lillis Dr,41.152568,-81.505052
+0014,S. Main St & University Ave,41.079363,-81.520076
+1447,W. Thornton St & Rhodes Ave,41.065819,-81.538884
+1352,Inman St & E. Crosier St,41.059584,-81.500236
+0664,Bailey Rd & Ridgecrest Dr,41.124271,-81.465663
+3061,N Main St & River Ridge,41.146288,-81.440498
+0569,Canton Rd & Calvin St,41.028763,-81.425143
+2839,Eastwood Ave & Village Pkwy,41.084233,-81.445742
+2823,Goodyear Blvd & Eastwood Ave,41.084095,-81.461822
+2109,1417 Commerce Dr,41.19114,-81.45644
+3079,Waterloo Rd & Edwin Ave,41.029699,-81.542386
+1842,Graham Rd @ Woodland Elementary,41.166532,-81.408961
+3022,N Main St & Oakhurst Dr,41.150424,-81.440341
+0568,Canton Rd & Waterloo Rd,41.030702,-81.427193
+2830,Eastwood Ave & Eric Dr,41.084413,-81.454243
+2778,Exchange & Market,41.071005,-81.490107
+2983,E Highland Rd & Chamberlain Rd,41.297816,-81.472228
+0881,East Ave & Kansas Ave,41.041247,-81.574168
+5004,Spicer Village,41.068554,-81.509696
+1632,Hudson Dr & Golf Ave,41.167914,-81.476545
+1257,Euclid Ave & Edgewood Ave,41.075926,-81.540283
+0825,Harrington St & 4th,41.023567,-81.609341
+1126,Aster Ave & Reed Ave,41.042519,-81.514369
+3020,Munroe Falls & Guise Park,41.139576,-81.443801
+3047,Waterloo Rd & Edwin Ave,41.029721,-81.542127
+0411,E. Market St & S. Adams St,41.077796,-81.499007
+0216,2351 S. Arlington Rd,41.007888,-81.491888
+0124,S. Arlington St & Sixth Ave,41.059679,-81.490919
+1678,W. Exchange St & Clemmer Ave,41.102865,-81.560739
+1323,Virginia Ave & Wilbeth Rd,41.039463,-81.49668
+1605,Graham Rd & Gilbert Rd,41.163551,-81.48063
+2265,Inman St & E. Archwood Ave,41.047299,-81.50011
+2693,Lakeside Ave & Ontario St,41.502883,-81.697066
+0824,Kenmore BLVD & Wooster,41.03665,-81.575312
+0211,S. Arlington St & Cole Ave,41.051777,-81.490929
+2855,Chittenden Rd & E Boston Mills Rd,41.25385,-81.498083
+1937,Home Ave & Moe Dr,41.107927,-81.487272
+1292,Johnston St & Gridley Ave,41.065838,-81.501629
+2991,Wooster & 5th St NW,41.012113,-81.61167
+0279,S. Hawkins Ave & Little St,41.082017,-81.56956
+0718,E. Cuyahoga Falls Ave & Patterson Ave,41.11264,-81.50168
+1941,E. Tallmadge Ave & Ranney St,41.10235,-81.495125
+1318,Jonathan Ave & S. Arlington St,41.032603,-81.491756
+3111,West Ave & Sunrise Dr,41.101735,-81.455869
+1218,S. Van Buren Ave & Pasadena Pl,41.005093,-81.60104
+0733,Kenmore Blvd  & Manchester Rd,41.045477,-81.54713
+3040,Triplett Blvd & Anderson Ave,41.041563,-81.480754
+1473,Eastland Ave & Newton St,41.073736,-81.482205
+0561,Canton Rd  & Terrace Ave,41.048968,-81.437549
+0120,S. Arlington St & Johnston St,41.067177,-81.490768
+1923,E. Tallmadge Ave & Iredell St,41.102234,-81.493129
+0102,W. Market St & Ghent Rd,41.130859,-81.615464
+9009,North Zone,41.334983,-81.508853
+2174,E. Aurora Rd & Twin Hills Pkwy,41.311321,-81.44754
+1869,State Rd  &  Chart Rd,41.172341,-81.508649
+1247,Diagonal Rd & Bisson Ave,41.072581,-81.556914
+1081,E. Glenwood Ave & Oxford Ave,41.097281,-81.501544
+0837,Cleveland Massillon Rd @ Norton Plaza,41.024159,-81.638374
+0280,S. Hawkins Ave & Lawton St,41.079796,-81.569596
+0444,Kelly Ave  & 9th Ave,41.056148,-81.481624
+1141,Grant St & Baird St,41.057873,-81.518036
+0903,East Ave & Marie Ave,41.058267,-81.559359
+2258,Brown St & Baird St,41.058484,-81.509965
+3075,Kelly Ave & Archwood Ave,41.047689,-81.48164
+1866,E. Steels Corners Rd & Koir Dr,41.181029,-81.504981
+1973,Cleveland Clinic Akron General Bath,41.137463,-81.658762
+1588,2nd St & Sackett Ave,41.129284,-81.486048
+0151,E. Exchange St & Cleveland St,41.071202,-81.495513
+0788,4th St NW & Hopocan Ave,41.017836,-81.609686
+0019,W. Market St & N. Walnut St,41.087432,-81.521916
+0800,Wooster Rd & Burt St,41.028068,-81.589965
+1543,Graham Rd & Prange Dr,41.153121,-81.501231
+1893,E. Tallmadge Ave & Dan St,41.102195,-81.498911
+1066,E. Tallmadge Ave & Graystone Ave,41.101841,-81.468908
+3062,N Main St & Bermont Ave,41.149126,-81.440333
+1826,Darrow Rd & Graham Rd,41.166373,-81.440266
+1503,Brittain Rd & Gaslight Village,41.098647,-81.466396
+2844,Mogadore Rd & Gilchrist Rd,41.051152,-81.397828
+3069,Thornton & Brown,41.065918,-81.50943
+0998,Tallmadge Rd @ Sill School,41.128799,-81.474724
+2868,2nd & Northland St,41.142103,-81.477704
+1521,Case Ave & Kent St,41.07222,-81.48575
+2713,N. Forge St @ Summa City Hospital,41.082203,-81.501387
+1626,3878 Hudson Dr,41.174233,-81.477629
+0533,High Grove Blvd  & Robindale Ave,41.054884,-81.42923
+2175,E. Aurora Rd & Twin Hills Pkwy,41.311463,-81.447243
+0251,2186 Romig Rd,41.055498,-81.580892
+0650,N. Main St & E. Tallmadge Ave,41.103167,-81.510794
+0910,Vernon Odom Blvd & Ruth Ave,41.071148,-81.546028
+0537,Gilchrist Rd & Munroe Falls Rd,41.058526,-81.416353
+0043,W. Market St & Merz Blvd,41.129689,-81.613349
+0632,N. Main St & E. York St,41.099336,-81.51133
+5002,Sherman & Wheeler,41.070597,-81.516594
+2173,Hadden Rd @ Pinewood Gardens,41.308969,-81.455109
+2720,Hazel St & Jewett St,41.07902,-81.493857
+0113,W. Market St & Bancroft Rd,41.134635,-81.623921
+1255,Euclid Ave & Edgewood Ave,41.075857,-81.54009
+1238,W. State St & Hazelwood Ave,41.034736,-81.586768
+1195,S. Van Buren Ave & Quincy Ave,41.008263,-81.600692
+1499,Brittain Rd & Sparhawk Ave,41.092511,-81.466621
+0686,E. Cuyahoga Falls Ave & Juniper Ave,41.114931,-81.495394
+2935,860 Northfield Rd (Lutheran Church),41.390495,-81.525821
+0049,W. Market St & Marvin Ave,41.098079,-81.546642
+3071,Spicer St (600 Block),41.06435,-81.508649
+1634,Hudson Dr & Hollywood Ave,41.159044,-81.476744
+1687,W. Exchange St & Elmore Ave,41.094563,-81.549144
+0055,W. Market St & Castle Blvd,41.106126,-81.561796
+1074,E. Glenwood Ave & Julien Ave,41.096519,-81.50613
+1999,E. 13th St & Rockwell Ave,41.504858,-81.685316
+1422,Carnegie Ave & Shoreline Dr,41.024607,-81.555932
+2340,Hadden Rd & Highland Rd,41.298039,-81.455304
+2581,Valley View Dr & Cliffview Dr,41.305691,-81.49864
+0153,E. Exchange St & Beaver St,41.071234,-81.500239
+2862,2nd St & Stow Ave,41.137899,-81.483996
+2338,Cory Ave & Carnegie Ave,41.025067,-81.566104
+0634,N. Main St & Olive St,41.096762,-81.511908
+1040,Evans Ave & Dan St,41.094759,-81.496958
+0513,2887 Gilchrist Rd,41.060304,-81.422855
+1049,Dayton St & Way St,41.09803,-81.507701
+0606,E. Market St & Brittain Rd,41.062181,-81.466054
+0534,High Grove Blvd  & Mogadore Rd,41.057522,-81.42881
+0774,Wooster Rd & Burt St,41.027957,-81.590344
+0648,N. Main St & E. Tallmadge Ave,41.101673,-81.511064
+0073,W. Market St & Miller Rd,41.127667,-81.609083
+1540,Graham Rd & Lillis Dr,41.152453,-81.504832
+1397,Manchester Rd & Root Dr,41.015849,-81.552125
+0109,W. Market St & Brookmont Rd,41.135944,-81.639202
+3039,Lovers Ln & Whitney Ave,41.05436,-81.492987
+0274,Cordova Ave & Copley Rd,41.083378,-81.575035
+2473,Bailey Rd & Munroe Falls Ave,41.13995,-81.469031
+0714,E. Cuyahoga Falls Ave & Dayton St,41.109213,-81.507402
+1623,Hudson Dr & Steels Corners Rd,41.180292,-81.474112
+1885,Wyoga Lake Rd & E. Steels Corners Rd,41.18206,-81.494246
+1848,State Rd  & Marc Dr,41.170688,-81.508485
+1682,W. Exchange St & Storer Ave,41.097884,-81.55388
+1032,Brittain Rd & Yorkshire Rd,41.10819,-81.466089
+1604,Graham Rd @ Graham Square Plaza,41.163605,-81.479275
+1828,Darrow Rd @ Stow Public Library OB,41.161176,-81.440235
+0128,S. Arlington St & Second Ave,41.064363,-81.490676
+0176,S. Arlington Rd & Krumroy Rd,41.016029,-81.491836
+3072,Spicer St (600 Block),41.064348,-81.508361
+0938,State Rd & Ohio Ave,41.135266,-81.508482
+0769,Wooster Rd & Norwood St,41.034496,-81.580318
+0169,S. Arlington St & Rosemary Blvd,41.03525,-81.49147
+0641,Howe Ave & Home Ave,41.119137,-81.483912
+0906,1259 East Ave,41.065112,-81.552686
+2819,Goodyear Blvd & Huguelet St,41.079613,-81.461978
+0031,W. Market St & Aqueduct St,41.091123,-81.530872
+2857,2nd St & Falls Ave,41.13255,-81.484813
+5008,Robinson Dining Hall,41.07809,-81.512944
+0188,2775 Arlington Rd,40.996068,-81.492138
+0048,W. Market St & Conger Ave,41.097169,-81.544654
+1445,W. Thornton St & Norka St,41.065619,-81.542377
+1061,Glenwood Ave & Davis St,41.101301,-81.491322
+1221,Snyder Ave  & 2nd St SE,41.002826,-81.59553
+1472,N. Case Ave & Bank St,41.07269,-81.484856
+2907,Olde Eight Rd & Forestwood Dr,41.320033,-81.538966
+0996,High St & E. Broadway St,41.13324,-81.473014
+0135,E. Exchange St & Arc Dr,41.074644,-81.517071
+0585,Canton Rd & Waterloo Rd,41.030445,-81.426611
+0631,N. High St & E. Market St,41.08583,-81.515238
+1190,Snyder Ave  & 2nd St SE,41.002906,-81.595684
+1245,Superior Ave  & Vernon Odom Blvd,41.068234,-81.559108
+0057,W. Market St & Harcourt Dr,41.107582,-81.564878
+0479,2808 Mogadore Rd,41.05862,-81.430508
+2346,S. Hawkins Ave & Lawton St,41.079556,-81.569451
+1293,Inman St & Edge St,41.064914,-81.500255
+1339,Inman St & 5th Ave,41.0612,-81.500214
+2864,2nd & Oakwood Dr,41.139004,-81.483273
+1409,W. Waterloo Rd & Wintergreen Ave,41.03223,-81.557035
+0236,W. Cedar St & Cedar Ct,41.082125,-81.534756
+0347,Delia Ave & Burton Ave,41.09236,-81.551114
+0768,Kenmore Blvd & 29th St SW,41.037339,-81.573602
+3063,N Main St & Trudy Ave,41.150672,-81.440515
+2768,Gilchrist Rd @ ASW,41.056483,-81.403483
+2973,Darrow Rd & Georgetown Rd,41.208013,-81.440258
+0767,Kenmore Blvd & 27th St Overpass,41.0379,-81.571083
+1272,Brown St & Lovers Ln,41.05427,-81.509887
+2323,S. Main St & W. Rosewood Ave,41.037147,-81.526937
+0239,S. Hawkins Ave & Sunset View Dr,41.096813,-81.569391
+3073,Spicer St & Johnston St,41.063109,-81.508417
+1322,Virginia Ave & Barbara Ave,41.037289,-81.49667
+1010,High St & Broadway St E,41.13293,-81.472918
+0129,S. Arlington St & Clark St,41.066157,-81.490667
+0842,Opportunity Pkwy & Wooster Ave,41.074811,-81.529189
+2711,E. Market St & N. Forge St,41.080609,-81.50558
+0210,S. Arlington St & Stroman Ave,41.05053,-81.491
+0139,S. Arlington St & Ericsson Ave,41.031947,-81.491473
+2921,Northfield Rd & Forbes Rd,41.372437,-81.526763
+2747,Portage Path & Barcelona Dr,41.132126,-81.549127
+0960,N. Howard St & North St,41.090691,-81.516254
+0902,Clearview Ave & East Ave,41.057217,-81.559972
+0550,Canton Rd & Brittany Blvd,41.023209,-81.419411
+1861,Wyoga Lake Rd @ Walsh Jesuit HS,41.192618,-81.494475
+2932,Northfield Rd & Solon Rd,41.387939,-81.5245
+0943,State Rd & Schiller Ave,41.146266,-81.508452
+2660,State Rd  & Cochran Rd,41.166192,-81.508502
+0863,East Ave & W. Thornton St,41.066471,-81.551524
+0286,S. Hawkins Ave & Diagonal Rd,41.068163,-81.569776
+0132,E. Exchange St & S. High St,41.07604,-81.520681
+0731,2nd St NW & W. Lake Ave,41.016255,-81.607322
+0318,Copley Rd & Noble Ave,41.084363,-81.553729
+1441,Manchester Rd & Blanche St,41.064915,-81.550239
+0547,E. Market St & Goodyear Blvd,41.0672,-81.484362
+0935,State Rd & Sackett Ave,41.131675,-81.508393
+0990,Portage Trail & 2nd St,41.136387,-81.485066
+1600,Hudson Dr & Kathron Ave,41.153282,-81.474731
+1925,Home Ave & Moe Dr,41.107981,-81.487058
+3058,East Ave & Parliment Dr,41.100353,-81.390842
+2327,S. Main St & W. Ralston Ave,41.030402,-81.527056
+0926,State Rd & Broad Blvd,41.135061,-81.508628
+2704,Kenmore Blvd  & 13th St SW,41.043553,-81.557621
+3007,East Ave & Elm Ave,41.100993,-81.421859
+2861,East Highland Rd & South Bedford Rd,41.299092,-81.51012
+0841,Opportunity Pkwy & Wooster Ave,41.074592,-81.529662
+2850,Russell Pry Blvd & Cleveland Ave,41.059108,-81.392897
+1562,Graham Rd & Bailey Rd,41.163118,-81.483847
+2962,Hudson Dr & Allen Rd,41.181831,-81.472617
+2937,Northfield Rd & Avery Ave,41.393498,-81.52651
+1818,Kent Rd @ Freedom Comm. Church,41.163365,-81.402121
+0237,W. Cedar St & Bishop St,41.080922,-81.533209
+3067,Thronton & Wolf Ledges,41.065966,-81.520319
+2922,Northfield Rd & Forbes Rd,41.372886,-81.526871
+0627,Brittain Rd @ Nimmer Apts,41.106731,-81.466246
+1274,Brown St & Baird St,41.057698,-81.509843
+0302,Copley Rd @ Buchtel HS,41.084119,-81.558846
+0195,S. Arlington St & Swartz Rd,41.018223,-81.491608
+0400,S. Broadway St & E. Bowery St,41.0802,-81.516278
+5014,Engineeering Research Center,41.076156,-81.516932
+2088,Commerce Dr & Boyce Pkwy,41.19076,-81.449528
+1093,Brown St & Palmetto Ave,41.038843,-81.510313

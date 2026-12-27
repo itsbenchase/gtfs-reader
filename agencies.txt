@@ -37,6 +37,8 @@ cal;ca-nctd;NCTD (San Diego);https://lfportal.nctd.org/staticGTFS/google_transit
 cal;ca-octa;OCTA (Orange County);https://www.octa.net/current/google_transit.zip
 cal;ca-slotransit;SLO Transit (San Luis Obispo);https://slocity.connexionz.net/rtt/public/resource/gtfs.zip
 cal;ca-slorta;SLORTA (San Luis Obispo);https://slo.connexionz.net/rtt/public/utility/gtfs.aspx
+midwest;mi-aaata;AAATA (Ann Arbor, MI);https://www.theride.org/sites/default/files/google/google_transit.zip
+midwest;oh-akron;Akron Metro (Akron, OH);https://www.yourmetrobus.org/Data/Sites/2/gtfs-data/metro_rta_gtfs.zip
 midwest;ia-bettendorf;Bettendorf Transit (Bettendorf, IA);https://github.com/itsbenchase/feeds/raw/refs/heads/main/ia-bettendorf.zip
 midwest;in-bloomington;Bloomington Transit (Bloomington, IN);https://s3.amazonaws.com/etatransit.gtfs/bloomingtontransit.etaspot.net/gtfs.zip
 midwest;ia-davenport;CitiBus (Davenport, IA);https://github.com/itsbenchase/feeds/raw/refs/heads/main/ia-davenport.zip

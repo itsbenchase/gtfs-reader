@@ -1,0 +1,1072 @@
+2,Michigan + Huron,42.241023,-83.612350
+3,Michigan + River,42.241013,-83.608362
+4,Michigan + Prospect,42.241053,-83.602525
+7,Emerick + Service Dr,42.230035,-83.596928
+8,Service Dr + Coleman,42.231075,-83.593534
+9,Service Dr. + Georgiana,42.231106,-83.591192
+10,Service Dr. + Gault,42.231144,-83.587643
+11,Service Dr. + Share,42.230098,-83.583317
+12,Foley + Harris,42.227047,-83.582145
+13,Foley + Gattegno,42.227084,-83.578475
+14,Foley + Harry,42.227938,-83.575972
+15,Harry + Heatherridge,42.225043,-83.572836
+16,Harry + Grove,42.221552,-83.572677
+17,Michigan + Grove,42.241199,-83.604208
+18,Michigan + Lincoln,42.241177,-83.607074
+19,Michigan + River,42.241146,-83.609477
+20,Ecorse + Harris,42.235071,-83.583592
+21,Ecorse + Glenwood,42.235162,-83.587590
+22,Ecorse + Redwood,42.235263,-83.590507
+23,Ecorse + Davis,42.236303,-83.596638
+24,MacArthur + Clark,42.261467,-83.594069
+25,MacArthur + Heather,42.263862,-83.592751
+26,MacArthur + Deering,42.267102,-83.588687
+27,Wiard + Bazley,42.266348,-83.573723
+28,Chidester + Catherine,42.235885,-83.610714
+30,W - Hamilton  south of Harriet,42.233248,-83.617526
+31,Perry  + Harriet,42.233049,-83.619413
+32,Monroe + Hawkins,42.231172,-83.620282
+33,Hawkins + Jefferson,42.229522,-83.619685
+34,Jefferson + First,42.228271,-83.624520
+35,E - First north of Armstrong,42.230890,-83.625731
+36,E - Hewitt north of Ellsworth,42.230832,-83.644117
+37,E - Hewitt south of Glory,42.233027,-83.644992
+38,Congress + Hewitt,42.236047,-83.645376
+39,S - Congress west of Merrill,42.236748,-83.643258
+40,S - Congress at Stevens,42.237965,-83.639625
+41,Congress + Mansfield,42.239269,-83.635655
+42,Congress + Wallace,42.240193,-83.632795
+43,Congress + Oakwood,42.240926,-83.629090
+44,Congress + Summit,42.240963,-83.624401
+45,Dexter + Archwood,42.287425,-83.785950
+46,N - Dexter east of Barber,42.289285,-83.791108
+47,Dexter + Landings,42.290350,-83.794667
+48,Main + Fieldcrest,42.251416,-83.749628
+49,Oakbrook +  Main,42.246316,-83.749824
+50,Oakbrook + Northbrook,42.245954,-83.754272
+52,Eisenhower + Waymarket,42.244618,-83.756452
+53,Northbrook + Eisenhower,42.245255,-83.756388
+55,Glen + Catherine,42.283393,-83.735561
+56,Fuller + Medical Center Dr,42.286464,-83.731703
+57,Fuller + Maiden,42.286433,-83.732902
+58,Main + Fieldcrest,42.252130,-83.749589
+59,Glazier Way + UM Day Care Cent,42.287762,-83.706865
+60,Glazier Way + Huron,42.287731,-83.707022
+62,S - Huron east of 5th,42.281304,-83.745536
+65,Michigan + Lemay,42.247509,-83.575093
+70,Waters Rd. + Target drive,42.243094,-83.769831
+71,S - Michigan east of Ellsworth,42.232094,-83.635919
+72,Pauline + South Maple,42.265460,-83.779585
+73,Plaza + Briarwood Circle,42.242807,-83.743619
+74,Plaza + Briarwood Cir,42.243019,-83.743427
+76,Washtenaw + McKenny,42.246063,-83.627019
+77,Huron  + Ingalls,42.281340,-83.738597
+78,S - Huron  east of Ingalls,42.281216,-83.738214
+79,Ann + Zina Pitcher,42.282276,-83.733364
+80,Broadway + Maiden Ln,42.290230,-83.738019
+81,Plymouth Brookside Apts,42.294666,-83.732952
+83,Plymouth + Barton,42.296215,-83.730820
+84,Plymouth + Murfin,42.297889,-83.721225
+85,Plymouth + Murfin,42.297997,-83.720708
+86,Hamilton + Michigan,42.240230,-83.617555
+87,Hamilton St. + Catherine,42.237162,-83.617545
+88,Sunset + Pomona,42.297535,-83.761519
+89,Eisenhower + Signature,42.243704,-83.752567
+90,Michigan Ave. + Meadow Woods Blvd,42.232225,-83.635955
+91,Jackson + Wagner Rd,42.284921,-83.798843
+92,Green + Plymouth,42.305434,-83.692941
+93,Green Rd. + Midwest Credit Unio,42.308589,-83.692722
+94,Green + Post Office,42.310212,-83.692772
+95,Green + Burbank,42.312168,-83.692794
+96,Nixon + Bluett,42.309764,-83.707604
+97,Geddes + CCTC,42.277757,-83.734992
+98,Jackson + Parklake,42.284116,-83.792952
+99,Wagner + Dexter,42.290743,-83.799608
+100,Dexter + Maple,42.285746,-83.781121
+101,YTC - Stop 1,42.242317,-83.614816
+102,Bonisteel + Beal,42.290213,-83.713746
+103,YTC - Stop 5,42.242301,-83.615670
+105,Golfside + Bynan,42.257475,-83.661287
+106,Golfside + Twin Lakes,42.253146,-83.661176
+107,Golfside + Washtenaw,42.251569,-83.661096
+108,YTC - Stop 4,42.242310,-83.615426
+109,Huron River + Cornell,42.256594,-83.633670
+110,Huron River Dr + Leforge,42.254574,-83.623268
+111,Huron River + Oakwood,42.255941,-83.629253
+114,Huron River + Oakwood,42.256118,-83.629655
+115,YTC - Stop 6,42.242301,-83.615853
+116,Nixon + Plymouth,42.303754,-83.707355
+117,Adams + Forest,42.248566,-83.616062
+119,First + Michigan,42.236204,-83.625769
+120,McAuley + Huron River,42.260131,-83.649751
+123,Ellsworth Rd. + Stone Sch,42.229895,-83.718865
+127,Main + HarborWay,42.247806,-83.749284
+128,Eisenhower + Signature,42.243389,-83.752523
+130,Summit + Daniel,42.289062,-83.750760
+131,Holyoke + 2752 Holyoke,42.314768,-83.767410
+132,Brooks + Summit,42.289497,-83.758216
+133,Miller + Newport Pl.,42.288722,-83.765256
+134,Green + Whisperwood,42.316578,-83.702687
+136,N - Jefferson east of Brooks,42.228904,-83.621748
+137,MacArthur + Stamford,42.268423,-83.586512
+139,Plymouth + Green,42.304987,-83.693262
+140,Congress + Ballard,42.241006,-83.619651
+141,Carpenter + Washtenaw,42.252986,-83.680815
+142,Carpenter + Central,42.249118,-83.680690
+143,Carpenter + Packard,42.246554,-83.680613
+144,Carpenter + Packard,42.246553,-83.680421
+146,Carpenter + Central,42.249690,-83.680517
+147,Michigan + Hamilton,42.240904,-83.618332
+156,MacArthur + Harris,42.270133,-83.583151
+157,MacArthur + MacArthur Dr,42.269726,-83.580237
+158,Wiard + Russett,42.264592,-83.570975
+161,Tyler + Zephyr,42.231906,-83.570420
+162,Pauline + Stadium,42.267853,-83.774289
+164,Pauline + Pauline Ct,42.266763,-83.776401
+165,Green Rd Park n Ride,42.300251,-83.693264
+166,Fuller + Beal,42.287600,-83.714740
+167,Fuller + Beal,42.287465,-83.714846
+168,Fuller + Fuller CT,42.287346,-83.717871
+170,YTC - EndPt,42.242309,-83.615170
+171,Clark + Dawn,42.259698,-83.583478
+172,Clark + Devon,42.260869,-83.587754
+174,Platt + Ellsworth,42.230790,-83.699605
+175,Packard + Bergen,42.244935,-83.657362
+176,Ellsworth + Ardis,42.230708,-83.641631
+179,Oakbrook + Northbrook,42.245878,-83.754113
+180,Spring + Grove,42.234989,-83.603220
+182,Ellsworth + Pallisades,42.230586,-83.671318
+183,Ellsworth + Ridgewood,42.230748,-83.675405
+184,NB Division + Catherine,42.283436,-83.743650
+185,Rudolf Steiner School,42.313966,-83.772447
+186,Cross + Park,42.246081,-83.605952
+188,Service Dr. + Emerick,42.231054,-83.597095
+189,NB Division + Detroit,42.286238,-83.743484
+190,Wiard + MacIntosh,42.261622,-83.566585
+191,Huron River Dr + Dixboro,42.266359,-83.666533
+192,Dixboro + River,42.272045,-83.670744
+193,Broadway + Wall,42.289160,-83.739093
+194,Huron River + Heartland,42.266302,-83.666283
+195,Dixboro + Old Dixboro,42.272108,-83.670537
+197,Main + Ann Arbor- Saline,42.254039,-83.750376
+198,Main + Lake Village,42.250339,-83.749501
+199,Main + Ponds View,42.248311,-83.749471
+200,Clark + Arbor Pointe Apt,42.259147,-83.667859
+201,Main + Lake Village,42.250278,-83.749361
+202,Bonisteel + Murfin,42.290214,-83.716561
+203,Lowell + Holyoke,42.312370,-83.765940
+205,Eisenhower + Eisenhower Cir,42.246222,-83.758963
+207,Grove + Tyler,42.232485,-83.601749
+208,Hubbard + Stone,42.295062,-83.700489
+209,Hubbard + Huron Pkwy,42.295542,-83.705320
+210,Hubbard + Huron Pkwy,42.295182,-83.703967
+211,Beal + Hayward,42.293635,-83.712635
+212,Beal + Hayward,42.293573,-83.712428
+214,Pontiac + Arrowwood,42.307981,-83.734806
+215,Pontiac + Arrowwood,42.306265,-83.735028
+217,VA Med Ctr. main,42.286422,-83.713979
+218,Liberty + Maple,42.273520,-83.779429
+219,Bonisteel + Beal,42.290447,-83.714150
+220,Huron Prkwy + Plymouth,42.300809,-83.704528
+221,Nixon + Clague School,42.311481,-83.707475
+222,Nixon + Westbury,42.313940,-83.707434
+223,Green + Whisperwood,42.316458,-83.702319
+224,Green + Sugarbush Park,42.316663,-83.699717
+225,Green + Kilburn Park,42.317523,-83.695558
+226,Green + Gettysburg,42.316459,-83.693311
+227,WB Plymouth + Pointe Ln,42.299540,-83.724531
+228,Green + Burbank,42.312304,-83.692982
+229,Green + Post Office,42.310587,-83.692937
+230,Green + Commonwealth,42.307736,-83.692782
+231,Maple + Krogers,42.277416,-83.780231
+237,Meijer Saline South Side,42.238912,-83.767591
+239,Briarwood Cir + TCF Bank,42.242862,-83.748062
+240,Briarwood Cir + TCF Bank,42.242700,-83.747891
+241,NB Pontiac + Starwick,42.301394,-83.735389
+242,NB Pontiac + Brookside,42.303924,-83.734945
+245,Ypsilanti District Library,42.208974,-83.615958
+246,Ypsilanti Township Civic Center,42.212363,-83.615740
+248,Tyler + Nash,42.231932,-83.565700
+249,Russell + Harris,42.241266,-83.582764
+250,Huron + James L Hart,42.223893,-83.617948
+251,Huron + Harret,42.234080,-83.613818
+258,SB Pontiac + Brookside,42.303922,-83.735107
+264,Russel + Ford Blvd,42.241281,-83.581142
+265,SB Pontiac + Starwick,42.301222,-83.735602
+266,Moore + Traver,42.290251,-83.738701
+267,Dhu Varren + Olmesaad,42.316909,-83.717002
+268,Dhu Varren + Omlesaad,42.317090,-83.717561
+269,Plymouth + Jones,42.295759,-83.731241
+270,SB Pontiac + Taylor,42.297911,-83.736845
+271,Fuller + UM Park + Ride,42.287302,-83.722489
+272,Michigan CVS Drug Store,42.245934,-83.581686
+274,Green + Burbank,42.314179,-83.692663
+276,SB Pontiac + Argo,42.295012,-83.737960
+277,Haywood + Draper,42.293992,-83.709892
+278,Haywood + Hubbard,42.295526,-83.707564
+279,Hubbard + Green,42.294876,-83.692601
+280,Pontiac + Taylor,42.298038,-83.736578
+281,Dhu Varren Foodgatherers,42.317273,-83.727358
+282,Dhu Varren + Carrot Way,42.316453,-83.727320
+283,Pontiac Trail + Bowen,42.291932,-83.738943
+284,Pontiac Tr + Apple,42.295526,-83.737558
+285,Dhu Varren + Foxridge Ct,42.317076,-83.713130
+286,Dhu Varren + Nixon,42.316328,-83.707686
+287,Dhu Varren + Foxridge,42.317219,-83.713509
+288,Hubbard + Green,42.294988,-83.692897
+289,SB Pontiac + Bowen,42.291951,-83.739144
+290,Hubbard + Dean,42.295178,-83.697429
+291,Hubbard + Stone,42.295149,-83.700120
+292,Hubbard + Huron Parkway,42.295118,-83.703099
+293,Golfside + Lakeridge,42.255883,-83.661243
+294,Bonisteel + Murfin,42.290439,-83.717799
+296,Hubbard + Hayward,42.295714,-83.707187
+297,SB Broadway + Swift,42.288988,-83.739837
+298,Packard + Arch,42.269329,-83.738840
+299,Harris + Parkwood,42.237725,-83.582851
+301,Ellsworth + Crystal Creek,42.230435,-83.670747
+302,Ellsworth + Ridgewood,42.230585,-83.675046
+303,Hayward + Draper,42.294169,-83.709558
+304,Harris + Duncan,42.239675,-83.582917
+305,SB Beakes + Summit,42.286877,-83.743985
+306,SB Fifth Av + Kerrytown,42.283730,-83.745972
+307,Ingalls Mall,42.278518,-83.738681
+308,Pontiac + Knightsbridge,42.314751,-83.734197
+309,Dhu Varren + Hunley,42.316359,-83.732119
+310,Hubbard + Dean,42.295147,-83.697647
+311,Washtnaw + Cross,42.245901,-83.627297
+312,Miller Rd Park + Ride,42.298582,-83.788145
+313,Pontiac + Manor,42.305567,-83.734858
+315,Clark + Clark Service Dr,42.261265,-83.590600
+316,Miller + Kuehnle,42.296683,-83.784284
+320,Dhu Varren + Hunley,42.316189,-83.732217
+321,Geddes + CCTC,42.278012,-83.734869
+324,Traver + Logan School,42.311626,-83.709428
+325,Traver + Lakehurst,42.311200,-83.713092
+326,Teubingen + Lancashire,42.309791,-83.717246
+327,Northwood Housing,42.294688,-83.719029
+328,Teubingen + Lancashire,42.309844,-83.717014
+329,Traver + Lakehurst,42.311155,-83.712567
+330,Traver + Logan School,42.311410,-83.709976
+331,Huron Pkwy + Nixon,42.306117,-83.709707
+332,Huron Pkwy + Traverwood,42.308258,-83.713317
+333,Huron Pkwy + Traverwood,42.308061,-83.713354
+334,Huron Pkwy + Nixon,42.306538,-83.710756
+341,Pauline + S Maple,42.265379,-83.779082
+342,Hamilton + Cross,42.246289,-83.617595
+344,Huron + State,42.281162,-83.741598
+347,NB Observatory + N University Ct,42.278485,-83.731121
+348,Zina Pitcher S of Ann,42.282046,-83.733643
+350,Dhu Varren + Carrot Way,42.316614,-83.727320
+351,Dhu Varren + Birchwood,42.316931,-83.720970
+352,NB Observatory + Washington Hts,42.280561,-83.731001
+353,EB E Medical Ctr Dr + E Hospital Dr,42.281324,-83.728192
+354,Green + Kilburn Park,42.317717,-83.695612
+355,NB E Medical Ctr Dr + U-M Taubman Ctr,42.283748,-83.726877
+356,Glazier Way + Arbor Crest,42.287634,-83.708910
+357,Huron Pkwy + HHS,42.283655,-83.701508
+359,Main s of Keech,42.267368,-83.750201
+362,Grove + Tyler,42.232363,-83.601242
+363,Maple + Maple Village,42.282731,-83.780469
+364,Maple + Maple Village,42.282711,-83.780281
+365,NB E Medical Ctr Dr + U-M Rogel Cancer Ctr,42.285551,-83.731510
+366,Division + Huron,42.281544,-83.743717
+367,Dorset + Tyler,42.231950,-83.574603
+368,S State + Airport Blvd,42.231735,-83.739270
+369,Skyline High School,42.305588,-83.780037
+370,Washtenaw + Geddes,42.277046,-83.733499
+371,Washtenaw + Pittsfield,42.255780,-83.689638
+373,Amtrak Station,42.287459,-83.742770
+374,Glazier Way + Arbor Crest,42.287678,-83.710717
+375,WB Maiden Ln + Maiden Lane Ct,42.288249,-83.734490
+376,Washtenaw + Pittsfield,42.255485,-83.689682
+377,WB Maiden Ln + Charlotte,42.289085,-83.736570
+378,Plymouth Park + Ride,42.306103,-83.688403
+379,Research Park + Ellsworth,42.230245,-83.731944
+380,Research Park + C.I.L,42.234226,-83.731790
+381,Plymouth + Green,42.305124,-83.692116
+385,EB Plymouth + Bishop,42.299511,-83.715671
+389,EB Plymouth + Beal,42.300441,-83.714285
+392,Ecorse + Parkwood,42.238298,-83.597070
+393,Ann Arbor Saline Rd + Brookfield,42.247627,-83.760986
+395,EB Plymouth + EPA Lab,42.302363,-83.709842
+396,Manchester Park,42.257630,-83.710454
+397,Maple + Foss,42.297358,-83.781087
+398,Dexter + Aldi,42.285097,-83.778985
+399,NB Nixon + Plymouth Mall/Traver Village,42.303970,-83.707180
+402,Research Park + KMS,42.235814,-83.733984
+403,Briarwood Mall - Main Stop,42.239929,-83.748737
+405,EB Plymouth + Prairie,42.302555,-83.702265
+406,Fifth + Depot,42.287858,-83.744697
+407,WCC South Side,42.261730,-83.666840
+408,Michigan + Ballard,42.240734,-83.619566
+409,Golfside + Washtenaw,42.251026,-83.660901
+410,Golfside + International,42.253915,-83.660967
+411,Golfside + Lakeridge,42.255999,-83.661023
+412,Golfside + Bynan,42.257877,-83.661079
+413,Carpenter + Washtenaw,42.252885,-83.680586
+414,Hogback + Washtenaw,42.255648,-83.680665
+415,Clark + Hogback,42.258900,-83.677791
+416,Glencoe + Clark,42.257967,-83.675548
+417,Glencoe Hills Apts,42.256035,-83.675260
+418,Glencoe Hills + Washtenaw,42.254075,-83.673727
+419,Hogback + Clark,42.257830,-83.680892
+420,EB Plymouth + Commonwealth,42.303742,-83.697165
+423,S - Huron River at Schooner Cove,42.211815,-83.589675
+426,Paint Creek (Kroger),42.213114,-83.621103
+427,W- Huron south of Joe Hall Dr.,42.222194,-83.618185
+428,SB Green + Plymouth,42.304293,-83.692807
+429,W-Huron north of Morgan,42.216741,-83.619226
+430,W- Whittaker south of Morgan,42.214551,-83.619306
+432,S- Huron River at Hubbard,42.211637,-83.604453
+433,S - Huron River east of Lakecrest,42.211149,-83.596920
+434,S - Huron River east of High Ridge,42.211829,-83.592308
+442,Whittaker + Stony Creek,42.210205,-83.619173
+443,Huron + Huron River,42.215892,-83.619082
+444,Huron + James L Hart,42.224241,-83.617678
+445,Huron + Catherine,42.237611,-83.612916
+446,Geddes + High Orchard,42.276216,-83.688295
+447,Geddes + High Orchard,42.276369,-83.688600
+453,SB Green + Green Brier,42.298382,-83.692673
+457,Towner + Prospect,42.239503,-83.600981
+462,SB Green + Frederick,42.296920,-83.692641
+463,Murfin + Plymouth,42.297067,-83.719965
+464,SB Green + Hubbard,42.294669,-83.692607
+465,SB Green + Vintage Valley,42.292648,-83.692563
+466,SB Green + Green Wood Church,42.289105,-83.692463
+467,EB Glazier + Tremont,42.288083,-83.686939
+468,NB Greenhills + Greenhills School,42.286054,-83.679763
+470,EB Glazier + Earhart,42.288173,-83.683992
+473,WB Glazier + Tremont,42.288214,-83.688017
+474,Glazier Way + Bardstown,42.288157,-83.689602
+475,NB Green + Green Wood Church,42.289147,-83.692303
+476,NB Green + Vintage Valley,42.292057,-83.692363
+477,NB Green + Hubbard,42.295983,-83.692426
+478,NB Green + Frederick,42.296789,-83.692456
+479,NB Green + Green Brier,42.298886,-83.692455
+480,NB Green + Plymouth Green Mall,42.303604,-83.692564
+481,WB Plymouth + Commonwealth,42.303744,-83.697842
+482,WB Plymouth + Prairie,42.302741,-83.702849
+483,WB Plymouth + EPA Lab,42.302542,-83.710180
+484,WB Plymouth + Beal,42.300348,-83.714773
+485,WB Plymouth + Bishop,42.299001,-83.717545
+486,EB Maiden Ln + Charlotte,42.289283,-83.737372
+487,EB Maiden Ln + Maiden Lane Ct,42.287722,-83.733620
+488,SB E Medical Ctr Dr + U-M Rogel Cancer Ctr,42.285217,-83.730982
+489,SB E Medical Ctr Dr + U-M Taubman Ctr,42.284049,-83.727350
+490,WB E Medical Ctr Dr + E Hospital Dr,42.281511,-83.728938
+491,SB Observatory + Washington Hts,42.280145,-83.731185
+492,SB Observatory + N University Ct,42.278173,-83.731083
+495,SB Fifth Av + Huron,42.281020,-83.746114
+497,EB Fuller + Fuller Park,42.286826,-83.728126
+498,EB Fuller + Cedar Bend,42.287292,-83.722740
+499,SB Huron Pkwy + Glazier,42.286931,-83.703554
+500,EB Geddes + Huron Pkwy,42.277354,-83.697799
+501,EB Geddes + Sumac,42.276690,-83.691108
+502,EB Geddes + Earhart,42.274619,-83.682487
+503,SB Dixboro + Geddes,42.273780,-83.671256
+504,NB WCC Campus Dr + Occupational Education Building,42.264349,-83.664293
+505,NB Holmes Dr + Trinity Health - AA Hospital,42.267090,-83.655394
+506,EB Huron River Dr + Hewitt,42.259615,-83.649389
+507,EB Huron River Dr + Westview,42.259353,-83.645102
+508,EB Huron River Dr + Superior,42.257356,-83.638213
+511,NB Adams + Florence,42.246591,-83.616010
+512,WB Cross + College,42.245806,-83.622642
+513,WB Huron River Dr + Cornell,42.256989,-83.635109
+514,WB Huron River Dr + Superior,42.257698,-83.639192
+515,WB Huron River Dr + Westview,42.259547,-83.645070
+516,WB Geddes + Dixboro,42.274405,-83.671850
+517,WB Geddes + Earhart,42.274648,-83.681114
+518,WB Geddes + Sumac,42.276765,-83.691165
+519,NB Huron Pkwy + Huron High School,42.284132,-83.701258
+520,WB Glazier + Huron Pkwy,42.287852,-83.704360
+521,WB Fuller + Bonisteel,42.287536,-83.718007
+522,WB Fuller + Fuller Park,42.287113,-83.728026
+526,SB Observatory + Ann,42.281884,-83.731209
+527,SB Washtenaw + S University,42.274841,-83.731228
+528,SB Washtenaw + Hill,42.272161,-83.727820
+529,SB Washtenaw + Cambridge,42.270415,-83.725606
+530,SB Washtenaw + Wayne,42.268830,-83.723598
+531,SB Washtenaw + Devonshire,42.267140,-83.721444
+532,SB Washtenaw + Tuomy,42.265183,-83.718963
+533,SB Washtenaw + Tappan Crosswalk,42.261972,-83.714892
+534,SB Washtenaw + 2350 Washtenaw,42.260541,-83.713066
+535,EB Washtenaw + Sheridan,42.258999,-83.709999
+536,EB Washtenaw + Platt,42.257447,-83.699786
+537,EB Washtenaw + Huron Pkwy,42.256477,-83.695018
+538,EB Washtenaw + Crystal,42.253725,-83.679734
+539,EB Washtenaw + Glencoe Hills,42.252651,-83.674566
+540,EB Washtenaw + Foster,42.251105,-83.666799
+542,EB Washtenaw + Golfside,42.249891,-83.659595
+543,EB Washtenaw + Fountain Square,42.249676,-83.656497
+544,EB Washtenaw + Brookside,42.248977,-83.650767
+545,EB Washtenaw + Hewitt,42.248396,-83.646771
+546,EB Washtenaw + Berkley,42.247767,-83.641855
+547,EB Washtenaw + Mansfield,42.247138,-83.636754
+548,EB Washtenaw + Roosevelt,42.246576,-83.632246
+549,EB Washtenaw + Summit,42.245141,-83.624265
+550,EB Washtenaw + Ballard,42.243621,-83.619819
+551,WB Cross + Ballard,42.245821,-83.618587
+552,WB Washtenaw + Roosevelt,42.246851,-83.632812
+553,WB Washtenaw + Mansfield,42.247437,-83.637496
+554,WB Washtenaw + Berkley,42.248060,-83.642647
+555,WB Washtenaw + Hewitt,42.248565,-83.646388
+556,WB Washtenaw + Maulbetsch,42.249104,-83.650128
+558,WB Washtenaw + Fountain Square,42.249904,-83.656411
+559,WB Washtenaw + Golfside,42.250102,-83.659426
+560,WB Washtenaw + 4825 Washtenaw,42.250907,-83.664553
+561,WB Washtenaw + Glencoe Crossing,42.251595,-83.667777
+562,WB Washtenaw + Glencoe Hills,42.252895,-83.674632
+563,WB Washtenaw + Crystal,42.253620,-83.678382
+564,Washtenaw + Chalmers,42.256203,-83.692625
+565,WB Washtenaw + Huron Pkwy,42.257183,-83.697310
+566,WB Washtenaw + Platt,42.257905,-83.700904
+567,WB Washtenaw + Arlington,42.258395,-83.703561
+568,SB Manchester + Manchester Park,42.258388,-83.710130
+569,WB Washtenaw + Sheridan,42.259184,-83.709441
+570,NB Washtenaw + 2350 Washtenaw,42.260428,-83.712650
+571,NB Washtenaw + Tappan Crosswalk,42.262286,-83.715007
+572,NB Washtenaw + Brockman,42.266107,-83.719906
+573,NB Washtenaw + Devonshire,42.267532,-83.721706
+574,NB Washtenaw + Wayne,42.269042,-83.723636
+575,NB Washtenaw + Oxford,42.271297,-83.726498
+576,NB Washtenaw + Hill,42.272698,-83.728275
+577,NB Washtenaw + S University,42.275490,-83.731775
+578,NB Observatory + Ann,42.281970,-83.730983
+581,EB William + Division,42.277775,-83.743796
+583,SB State + Michigan Union,42.275375,-83.740789
+584,SB State + Monroe,42.273060,-83.740713
+585,SB Packard + Arch,42.269627,-83.739335
+586,SB Packard + McKinley,42.267831,-83.737394
+587,SB Packard + Wells,42.265480,-83.734904
+588,SB Packard + Granger,42.263960,-83.733241
+589,SB Packard + Henry,42.261756,-83.730878
+590,SB Packard + Baldwin,42.259562,-83.729049
+591,SB Packard + Anderson,42.257236,-83.727462
+592,SB Packard + Jewett,42.254353,-83.725434
+593,SB Packard + Pine Valley,42.251449,-83.723152
+594,SB Stone School + Packard,42.247256,-83.720000
+595,SB Stone School + Eisenhower,42.243257,-83.719931
+596,SB Stone School + Pebble Creek,42.240920,-83.719884
+597,SB Stone School + Birch Hollow,42.239259,-83.720138
+598,SB Stone School + Pheasant Run,42.235028,-83.720003
+599,SB Stone School + Champagne,42.232792,-83.719689
+600,EB Ellsworth + Stone School,42.229735,-83.718150
+601,EB Ellsworth + Shadowood,42.229891,-83.713019
+602,EB Ellsworth + Jonathan,42.229983,-83.710599
+603,EB Ellsworth + Braeburn,42.230090,-83.706856
+604,NB Platt + Williamsburg,42.235921,-83.699882
+605,NB Platt + Verle,42.238851,-83.699935
+606,NB Platt + Redwood,42.242391,-83.699966
+607,EB Packard + Platt,42.244977,-83.699032
+608,EB Packard + Fernwood,42.245081,-83.694296
+609,EB Packard + Brandywine,42.245169,-83.689862
+610,EB Packard + Burton,42.245367,-83.684696
+611,EB Packard + Carpenter,42.245406,-83.682214
+612,SB Carpenter + Miles of Golf,42.243779,-83.680513
+613,SB Carpenter + Green Meadows,42.241624,-83.680468
+614,SB Carpenter Rd + Carpenter Place,42.239319,-83.680409
+615,SB Carpenter + Center Valley,42.236192,-83.680410
+616,EB Meijer Service Dr + Carpenter,42.231816,-83.679486
+617,Meijer + Carpenter Rd,42.232964,-83.677796
+618,NB Carpenter + Center Valley,42.236228,-83.680102
+619,NB Carpenter Rd + Carpenter Place,42.239352,-83.680134
+620,NB Carpenter + Green Meadows,42.241217,-83.680226
+621,NB Carpenter + Miles of Golf,42.243791,-83.680325
+622,EB Packard + Grant,42.245345,-83.678353
+623,EB Packard + Oakdale,42.245096,-83.672967
+624,EB Packard + Deake,42.244948,-83.667927
+625,EB Packard + Foster,42.244876,-83.665815
+626,EB Packard + Golfside,42.244860,-83.661500
+627,EB Packard + Clubview,42.244974,-83.654162
+628,EB Packard + Edison,42.244978,-83.650718
+629,EB Packard + Hewitt,42.245098,-83.646782
+630,EB Packard + Kewanee,42.245102,-83.643321
+631,Cross + Courtland,42.245168,-83.640757
+632,EB Cross + Douglas,42.245187,-83.638780
+633,EB Cross + Owendale,42.245247,-83.635857
+634,EB Cross + Wallace,42.245261,-83.632776
+635,EB Cross + Oakwood,42.245425,-83.628734
+636,WB Cross + Oakwood,42.245551,-83.628919
+637,WB Cross + Wallace,42.245395,-83.632070
+638,WB Cross + Owendale,42.245349,-83.635849
+639,WB Packard + Marion,42.245345,-83.639877
+640,Cross + Courtland,42.245316,-83.640957
+641,WB Packard + Kewanee,42.245278,-83.643611
+642,WB Packard + Hewitt,42.245205,-83.647927
+643,WB Packard + Boston,42.245131,-83.652865
+644,WB Packard + Bergen,42.245082,-83.656918
+645,WB Packard + Golfside,42.245071,-83.661372
+646,WB Packard + Foster,42.245067,-83.665996
+647,WB Packard + Hawks,42.245214,-83.670424
+648,WB Packard + Dalton,42.245379,-83.674294
+649,WB Packard + Grant,42.245493,-83.677284
+650,WB Packard + Carpenter,42.245630,-83.681576
+651,WB Packard + Burton,42.245551,-83.685007
+652,WB Packard + Brandywine,42.245317,-83.690199
+653,WB Packard + Fernwood,42.245246,-83.694126
+654,WB Packard + Bellwood,42.245238,-83.696577
+655,SB Platt + Packard,42.244469,-83.700250
+656,SB Platt + Redwood,42.242071,-83.700103
+657,SB Platt + Verle,42.238577,-83.700111
+658,Platt + Williamsburg,42.235817,-83.699993
+659,Ellsworth + Southeast Park,42.230374,-83.702174
+660,Ellsworth + Braeburn,42.230249,-83.707138
+661,Ellsworth + Jonathan,42.230099,-83.710478
+662,Ellsworth + Shadowood,42.230030,-83.714156
+663,Stone School  + Stone School Cir,42.234226,-83.719598
+664,Stone School + Birch Hol,42.239510,-83.719896
+665,Stone School + Baylis,42.241108,-83.719775
+666,Stone School + Eisenhower,42.243769,-83.719713
+667,Packard + King George,42.248759,-83.720729
+668,Packard + Pine Valley,42.251929,-83.723322
+669,Packard + Eastover,42.254993,-83.725690
+670,Packard + Anderson,42.257032,-83.727133
+671,Packard + Baldwin,42.259064,-83.728567
+672,Packard + Shadford,42.261853,-83.730800
+673,Packard + Granger,42.264526,-83.733682
+674,Packard + Dewey + Wells,42.265958,-83.735210
+675,Packard + McKinely,42.268095,-83.737546
+676,E- State north of Packard,42.271123,-83.740574
+677,State + Monroe,42.273499,-83.740633
+678,State + SU,42.276145,-83.740637
+679,State + Hoover,42.269298,-83.740636
+680,W - State opp McKinley,42.267533,-83.740587
+681,State + Dewey,42.265715,-83.740545
+682,W- State  north of Henry,42.262147,-83.740497
+683,S- Stimson east of State,42.260484,-83.739605
+684,Industrial + Stimson,42.260020,-83.737297
+685,W- Industrial opposite Astor,42.257034,-83.736514
+686,Industrial + Rosewood,42.255018,-83.735197
+687,W- Industrial opposite Jewett,42.253470,-83.734195
+688,Industrial + Bryant Heating,42.251045,-83.732697
+689,Industrial Hwy + AAATA,42.246756,-83.730827
+690,Eisenhower + Industrial,42.244411,-83.730192
+691,Eisenhower + Boardwalk,42.244153,-83.736051
+692,Briarwood Cir + State,42.240793,-83.740712
+693,State + State Cir,42.234215,-83.739153
+694,Ellsworth + State,42.229367,-83.737183
+695,Ellsworth + Research Park,42.229494,-83.732220
+696,Ellsworth + Varsity,42.229567,-83.726902
+697,Ellsworth + Stone Sch,42.229685,-83.723439
+698,Ellsworth + Platt,42.230321,-83.698915
+699,Ellsworth + Trade Center,42.230492,-83.688549
+700,Ellsworth + Rave Cinemas,42.230640,-83.681409
+702,Meijer service + Ellsworth,42.231786,-83.677328
+703,Glencoe Hills + Washtenaw,42.253057,-83.673829
+704,E- Glencoe Hills south of Clark,42.256084,-83.675160
+705,Glencoe Hills + Clark Rd,42.258271,-83.675560
+706,Clark  + Golfside,42.259248,-83.663552
+710,Ellsworth + Carpenter (ac,42.230777,-83.681524
+711,Ellsworth + Trade Center,42.230643,-83.688230
+712,Ellsworth + Stone School,42.229772,-83.723452
+713,Ellsworth + Varsity,42.229702,-83.726267
+714,State + Research Park,42.232400,-83.738884
+715,State + State,42.234083,-83.738938
+716,Briarwood Cir  + State,42.240894,-83.740193
+717,Eisenhower + Boardwalk,42.243864,-83.736919
+718,Industrial + Eisenhower,42.245591,-83.730190
+719,Industrial + AAATA,42.247245,-83.730873
+720,Industria + Jewett,42.253679,-83.734201
+721,Industrial + Marlborough,42.250932,-83.732554
+722,Industrial + Rose,42.255237,-83.735127
+723,Industrial + Asto,42.257054,-83.736386
+724,Industrial + Stimson,42.259785,-83.737157
+725,Stimson + White,42.260577,-83.738732
+726,State + Henry,42.261633,-83.740352
+727,E - State north of Granger,42.264354,-83.740299
+728,State + Dewey,42.266050,-83.740387
+729,E - State  north of Arch,42.269233,-83.740463
+730,E - State south of North U,42.278224,-83.740711
+734,Main + Madison,42.273893,-83.749136
+735,Main + Mosley,42.272478,-83.749605
+736,Main + Davis,42.269961,-83.750217
+737,Main + Keech,42.267317,-83.750369
+738,Main + Berkeley,42.265569,-83.750296
+739,Pioneer High School Park + Ride Lot,42.262145,-83.750574
+745,Eisenhower +  Industrial,42.244278,-83.729300
+746,Eisenhower + Hayes,42.244875,-83.726640
+747,Eisenhower + King George,42.245105,-83.724849
+748,Eisenhower + Stone School,42.243981,-83.717188
+749,Packard + Hikone,42.244648,-83.711828
+750,Packard + Woodmanor Ct.,42.244755,-83.708404
+751,Packard + Nordman,42.244918,-83.703562
+752,Platt  + Packard,42.246781,-83.700077
+753,Stadium + Federal,42.271168,-83.774519
+754,Platt + Edgewood,42.251051,-83.700159
+755,Huron Pkwy + Arlington Apts,42.254487,-83.696637
+756,Huron Pkwy + Washtenaw,42.257223,-83.695532
+757,Huron Pkwy + Boulder Dr.,42.260430,-83.693950
+758,Huron Pkwy + Huron River,42.272266,-83.697935
+759,Huron Pkwy + Geddes,42.278383,-83.698676
+760,Nixon + Aurora,42.306240,-83.707497
+761,Nixon + Sandlewood,42.307942,-83.707662
+762,Green + Burbank,42.313927,-83.692564
+763,Green + Burbank,42.316883,-83.693621
+764,Green + Sugarbush Park,42.316854,-83.699408
+765,Green + Nixon,42.316969,-83.706634
+766,Nixon + Westbury,42.314012,-83.707654
+767,Nixon + Traver,42.311430,-83.707610
+768,Nixon + Sandalwood,42.306097,-83.707644
+769,Huron Pkwy + Fuller,42.277049,-83.699019
+770,Huron Pkwy + Huron River,42.271421,-83.697531
+771,Huron Pkwy + Boulder,42.260140,-83.694512
+772,Stadium + Pauline,42.267752,-83.771146
+774,Huron Pkwy + Washtenaw,42.256274,-83.695987
+775,Huron Pkwy + 2350 Huron Parkway,42.253995,-83.697319
+776,Huron Pkwy + Platt,42.274990,-83.777096
+777,Platt + Canterbury Rd.,42.250960,-83.700349
+778,Platt + Lookout,42.278366,-83.779349
+779,Packard + Platt,42.245124,-83.700858
+780,Packard + Chesterfield,42.244991,-83.705157
+781,Packard + Easy St.,42.244893,-83.708766
+782,Packard + Buhr Park Entrance,42.244880,-83.711573
+783,Eisenhower + Homestead Commons,42.244375,-83.717102
+784,Eisenhower + Stone School,42.244109,-83.720025
+785,Eisenhower + King George,42.245177,-83.725281
+786,Eisenhower + Hayes St,42.244744,-83.727727
+787,Eisenhower + Plaza,42.243961,-83.744066
+788,Northbrook + Oakbrook,42.245949,-83.755699
+789,Eisenhower + Eisenhower Cr,42.246264,-83.758358
+791,Main + S.Ann Arbor Saline,42.254266,-83.750302
+792,Main + Berkeley,42.265787,-83.750178
+793,Main +  Hoover,42.269504,-83.750115
+794,Main + Hill,42.272012,-83.749599
+797,Pauline + Main,42.268622,-83.750679
+798,Pauline + Edgewood,42.268530,-83.754240
+799,Pauline + Seventh,42.268430,-83.758633
+800,Pauline + VanDusen,42.268324,-83.760586
+801,Pauline + Meadowbrook,42.268321,-83.763575
+802,Pauline + Arbordale,42.268204,-83.767210
+803,Pauline + Virnankay,42.268087,-83.770285
+804,Pauline + Stadium,42.268042,-83.772505
+805,Pauline + Park Place Apts.,42.267996,-83.774476
+806,Pauline + Pauline Court,42.267008,-83.776379
+807,Maple + Hanson,42.266415,-83.779745
+808,Maple + Pennsylvania,42.269243,-83.779815
+809,Maple + Bens,42.271911,-83.779916
+810,Maple + Liberty,42.273835,-83.779961
+811,Maple + Winewood,42.277300,-83.780100
+812,Stadium + Maple,42.278859,-83.780096
+813,Stadium + Winewood,42.277052,-83.778739
+814,Stadium + Liberty,42.273920,-83.776663
+815,Stadium + Federal,42.272103,-83.775424
+816,Stadium + Federal,42.269893,-83.773464
+817,Pauline + Stadium,42.268016,-83.770332
+818,Pauline + Kay Parkway,42.268143,-83.766739
+819,Pauline + Meadowbrook,42.268143,-83.763990
+820,Pauline + Van Dusen,42.268302,-83.760573
+821,Pauline + Hutchens,42.268378,-83.756729
+822,Pauline + Edgewood,42.268425,-83.754443
+823,Huron + Fourth,42.281472,-83.747451
+824,Huron + Main,42.281513,-83.749131
+825,Huron  + First,42.281584,-83.751619
+826,Huron  + Chapin,42.281641,-83.754244
+827,Huron  + Seventh,42.281804,-83.759375
+828,Huron + Arbana,42.281896,-83.761801
+829,Huron + Edmund,42.281956,-83.764292
+830,Jackson + Mason,42.283013,-83.789001
+831,Jackson + Westgate,42.280837,-83.781884
+832,S - Jackson east of Maple,42.280472,-83.778931
+833,Jackson  + Pleasant,42.280573,-83.777383
+835,S - Jackson at Hillside Terrace,42.281060,-83.772540
+836,Jackson  + Grandview,42.281411,-83.769694
+837,Jackson + Kenwood,42.281778,-83.766853
+838,Huron + Crest,42.281916,-83.764473
+839,Huron + Ninth,42.281766,-83.760616
+840,Huron + Seventh,42.281682,-83.757946
+841,Huron + Third,42.281551,-83.753854
+842,Huron + Main,42.281360,-83.749050
+845,Catherine. + Fourth,42.283318,-83.747490
+846,Miller + Ashley,42.283361,-83.750060
+847,Miller + Spring,42.283916,-83.752624
+849,Miller + Brooks,42.285735,-83.757348
+850,Miller + Red Oak,42.286987,-83.760486
+852,Miller Ave. + Newport Rd.,42.289189,-83.766187
+854,Miller Ave. + Saunders Crs,42.291364,-83.771711
+856,Miller Ave. + Fulmer,42.293642,-83.777580
+857,Maple + Sequoia Park,42.292921,-83.780807
+858,Maple + Pamela,42.289825,-83.780710
+859,Maple + Dexter,42.287272,-83.780611
+860,Maple + Dexter,42.284936,-83.780574
+861,Maple + Jackson,42.279982,-83.780410
+862,Liberty + Stadium,42.274331,-83.775567
+863,Liberty + Dartmoor,42.275121,-83.771958
+864,Liberty + Ridgemoor,42.276348,-83.766077
+866,Liberty + Seventh,42.278016,-83.758054
+867,Liberty + Fifth,42.278456,-83.755743
+868,W Liberty + Third St.,42.278838,-83.754007
+879,Maple + Jackson,42.280933,-83.780210
+880,Maple + Dexter,42.285777,-83.780376
+881,Maple + Haisley,42.289696,-83.780561
+882,Maple + North Circle,42.293837,-83.780693
+883,Miller + Fulmer,42.293130,-83.776493
+885,Miller Ave. + Saunders Cresent,42.291038,-83.771288
+888,Miller Ave. + Arborview,42.286769,-83.760252
+889,Miller Ave. + Brooks,42.285489,-83.756996
+891,Miller + Chapin,42.283837,-83.752671
+892,Miller + Ashley,42.283275,-83.749304
+893,Catherine + Fourth,42.283192,-83.747281
+896,Summit + Main,42.288569,-83.747576
+897,Summit + Wildt,42.288760,-83.748594
+898,Summit + Spring,42.289033,-83.752451
+899,Summit + Miner,42.288992,-83.755467
+900,Summit + Brooks,42.288938,-83.758023
+901,Brooks + Pearl,42.291084,-83.758224
+902,Brooks + Robin,42.293541,-83.758271
+903,Brooks + Sunset,42.296130,-83.758374
+904,Newport + Sunset,42.297733,-83.765826
+905,Newport + Downup Cir,42.301082,-83.765860
+906,Newport + Newport Creek,42.304359,-83.765970
+908,Warrington + Newport,42.309156,-83.766350
+909,Warrington + Lincolnshire,42.310111,-83.763843
+910,Holyoke + Newport,42.314569,-83.770487
+911,Newport + White Oak,42.313298,-83.769865
+913,Newport + Newport Creek,42.304696,-83.766109
+914,Newport + Down Up Cir,42.300782,-83.765986
+915,Newport + Sunset,42.297795,-83.765912
+916,Sunset + Pomona,42.297459,-83.764318
+917,Sunset + Brooks,42.296371,-83.758581
+918,Brooks + Robin,42.293363,-83.758369
+919,Brooks + Mixtwood,42.291244,-83.758307
+920,Summit + Miner,42.288926,-83.755874
+921,Summit + Spring,42.288989,-83.752725
+922,Summit + Daniel,42.289007,-83.750666
+923,Summit + Main,42.288673,-83.748342
+928,Geddes + Walnut,42.276617,-83.728883
+929,Geddes + Linden,42.276028,-83.726889
+930,Geddes + Oxford,42.275646,-83.725080
+931,Geddes + Onondaga,42.275160,-83.721603
+932,Geddes + Hill,42.274341,-83.717355
+933,Geddes + Vinewood,42.273633,-83.715020
+934,Geddes + Shipman,42.273046,-83.713045
+935,Arlington + Geddes,42.272534,-83.710689
+936,Arlington + Devonshire,42.270202,-83.709225
+937,Arlington + Aberdeen,42.268753,-83.707693
+938,Arlington + Heather Way,42.266475,-83.707148
+939,Arlington + Hawthorne,42.264321,-83.707060
+940,Arlington + Bedford,42.263200,-83.706953
+941,Overridge + Arlington,42.261972,-83.706591
+942,Overridge + Sheridan,42.260155,-83.708798
+943,Manchester + Medford,42.256794,-83.710977
+944,Medford + Needham,42.257505,-83.714324
+945,Medford + St  Francis,42.259178,-83.716407
+946,Stadium + St  Francis Dr,42.260693,-83.715996
+947,Tappan School,42.261158,-83.720754
+948,Stadium + Ferdon,42.260986,-83.725580
+949,Stadium + Packard,42.260836,-83.730617
+950,Stadium + Ferndale,42.260728,-83.734096
+951,Stadium + E  Park,42.261706,-83.737619
+952,Stadium + Crisler,42.263920,-83.744855
+953,Stadium + Kipke,42.263746,-83.744870
+954,Stadium + South Industrial,42.261112,-83.736676
+955,Stadium + Woodbury,42.260630,-83.734560
+956,Stadium + Packard,42.260762,-83.728343
+957,Stadium + Ferdon,42.260915,-83.723638
+958,Stadium + Cayuga,42.260978,-83.721305
+959,St. Francis + Stadium,42.260242,-83.715895
+960,Medford + St  Francis,42.259155,-83.716507
+961,Medford + Needham,42.257433,-83.714330
+962,Manchester + Medford,42.256724,-83.711192
+963,Overridge + Kenilworth,42.260427,-83.708168
+964,Overridge + Arlington,42.261899,-83.706410
+965,Arlington + Bedford,42.262992,-83.706699
+966,Arlington + Provincial,42.264771,-83.706992
+967,Arlington + Heather Way,42.266495,-83.707070
+968,Arlington + Aberdeen,42.268744,-83.707580
+969,Arlington + Devonshire,42.270054,-83.708871
+970,Arlington + Geddes,42.272780,-83.710655
+971,Geddes + Huntington,42.273070,-83.712823
+972,Geddes + Orchard Hills,42.273600,-83.714759
+973,Geddes + Awixa,42.274453,-83.717647
+974,Geddes + Highland,42.275014,-83.720497
+975,Geddes + Ridgeway,42.275440,-83.723095
+976,Geddes + Geddes Hgts,42.275643,-83.724500
+977,Geddes + Linden Street,42.276350,-83.727657
+978,Geddes + Elm Street,42.277021,-83.730026
+980,Madison + First,42.274061,-83.750879
+981,Madison + Fourth,42.274039,-83.754916
+982,Madison + Sixth,42.273973,-83.757517
+983,Seventh + Madison,42.273299,-83.758460
+984,Seventh + Davis,42.270376,-83.758354
+985,Seventh + Pauline,42.268266,-83.758306
+986,Seventh + Franklin,42.265913,-83.758246
+988,Seventh + Scio Church,42.256784,-83.760842
+989,Scio Church + Greenview,42.256709,-83.763756
+990,Scio Church + Mershon Dr.,42.256617,-83.766918
+991,Scio Church + Landmark Ct,42.256552,-83.770045
+992,Scio Church + Covington,42.256438,-83.773298
+993,Scio Church + Waltham Dr.,42.256367,-83.775464
+994,Maple + Tudor,42.257477,-83.778267
+995,Maple + Dicken,42.260116,-83.779550
+996,Maple + Surrey Park,42.262330,-83.779601
+997,Maple + Breckenridger Dr,42.263542,-83.779636
+998,Stadium + Stadium Ct,42.264928,-83.768047
+999,Stadium + Maywood,42.263852,-83.765844
+1000,Stadium + Greenview,42.263817,-83.763657
+1001,Franklin + Stadium,42.264216,-83.759767
+1002,Franklin St. + Seventh,42.265338,-83.758379
+1003,Seventh + Pauline,42.268609,-83.758221
+1004,Seventh + Davis,42.270371,-83.758292
+1005,Seventh + Princeton,42.272878,-83.758346
+1006,Madison + Sixth,42.273917,-83.757415
+1007,Madison  + Fourth,42.273933,-83.754992
+1008,Madison + First,42.274036,-83.751275
+1009,Dexter Rd + Wildwood,42.282291,-83.766880
+1010,Dexter Rd + Grandview,42.282870,-83.769732
+1011,Dexter Rd + Doty,42.283425,-83.772223
+1012,Dexter Rd w. of Lyn Anne Ct.,42.284349,-83.776450
+1013,Miller + Maple,42.295356,-83.782065
+1014,S- Dexter Rd. east of Maple,42.285222,-83.779905
+1015,S - Dexter west of Lyn Anne,42.284334,-83.776548
+1016,S- Dexter Rd. btw Worden and Allen,42.283520,-83.773360
+1017,Dexter + Grandview,42.282861,-83.769979
+1018,S - Dexter east of Wildwood,42.282278,-83.767099
+1019,E - First north of Frederick,42.233700,-83.625681
+1020,N - Michigan west of First,42.237269,-83.626275
+1021,Michigan + Wallace,42.235726,-83.629237
+1022,Michigan + Wilson,42.233237,-83.634054
+1023,Ellsworth  + Michigan,42.230700,-83.639287
+1024,Ellsworth + Hewitt,42.230656,-83.645316
+1025,Ellsworth + Fairhills,42.230598,-83.649025
+1026,Ellsworth + Clubview,42.230379,-83.656366
+1027,Ellsworth + Golfside,42.230308,-83.661906
+1028,Ellsworth + Cloverlawn,42.230422,-83.665536
+1029,Ellsworth + Cloverlawn,42.230269,-83.664953
+1030,S - Ellsworth east of Golfside,42.230164,-83.660476
+1031,Ellsworth  + Roundtree Blv,42.230238,-83.656663
+1032,S - Ellsworth at Wal-Mart,42.230462,-83.648906
+1034,Michigan + Mansfield,42.233883,-83.632444
+1035,Michigan + Brown Chapel,42.235762,-83.628876
+1039,Cross + Huron,42.245796,-83.613118
+1040,Cross + River,42.245921,-83.609886
+1041,Cross + Park,42.245994,-83.606171
+1042,Prospect + Maple,42.246266,-83.602605
+1043,Forest + Vought,42.249742,-83.601469
+1044,Forest + Campbell,42.249782,-83.596608
+1045,Forest + Hollis,42.249860,-83.592153
+1046,Forest + Browning,42.249883,-83.588094
+1047,Forest + Harris,42.249915,-83.583379
+1048,Ford + Forest,42.250288,-83.580389
+1049,Ford + Holmes,42.254572,-83.580492
+1051,Clark + Ford Elementary,42.258010,-83.562377
+1052,Clark + Ridge,42.258196,-83.555564
+1053,Ridge + Holmes,42.254298,-83.553987
+1054,Holmes + Wildwood,42.254058,-83.563027
+1055,Cross + Prospect,42.246111,-83.603134
+1056,Cross + River,42.246019,-83.609078
+1057,Cross + Huron,42.245919,-83.612820
+1102,South U + State,42.274990,-83.740107
+1103,Wolverine Tower Entrance #C,42.241733,-83.738924
+1106,Church + South U,42.275886,-83.734796
+1107,State St Commuter Lot,42.249259,-83.740503
+1108,SU + Tappan,42.275005,-83.737744
+1110,State + UM Commuter Lot,42.248758,-83.740418
+1111,State + UM Tenni & Gymnastics,42.252614,-83.742743
+1112,Miller + Maple,42.295106,-83.781297
+1113,Miller + Kuehnle,42.296700,-83.784206
+1114,Huron + State,42.281256,-83.741265
+1120,Maple + Miller,42.295680,-83.780916
+1121,Glazier + Bardstown,42.288004,-83.689759
+1126,E- State  north of Eisenhower,42.245589,-83.739119
+1127,State + Hoffman,42.258058,-83.740178
+1128,State + Hoffman,42.258447,-83.740371
+1129,State + Parkcrest,42.256919,-83.739993
+1130,State St + 2285,42.253454,-83.739705
+1131,State + Hidden Valley,42.246754,-83.739439
+1132,State + Oakbrook,42.250200,-83.739338
+1133,State + State Park and Ride,42.253683,-83.739551
+1134,State + Parkcrest,42.256352,-83.739745
+1135,Prospect + Oak,42.248350,-83.602683
+1136,Holmes + East Cir,42.254149,-83.559648
+1182,Michigan + Grove,42.241045,-83.603196
+1183,Grove + Spring,42.234588,-83.602986
+1184,Grove + Dorothy,42.221090,-83.576948
+1185,Grove + Mollie,42.221232,-83.581008
+1186,Harris + Wingate,42.224552,-83.582228
+1187,Michigan + Prospect,42.241114,-83.601744
+1188,Towner + Ecorse,42.239344,-83.597286
+1189,Ecorse + Maplewood,42.237162,-83.597220
+1190,Ecorse + Maus,42.235371,-83.595482
+1191,Ecorse + Redwood,42.235120,-83.590580
+1192,Ecorse + Glenwood,42.235023,-83.586788
+1193,Jackson + Wagner,42.285363,-83.800811
+1194,Meijer Jackson Rd,42.286674,-83.843184
+1195,Jackson + Parkland,42.285068,-83.813086
+1196,Jackson + Aprill,42.284802,-83.807655
+1197,Jackson + Nancy,42.284846,-83.803712
+1198,Jackson + Myrtle,42.286504,-83.824473
+1207,Clark + Ypsilanti Township Community Center,42.257837,-83.569894
+1208,Ford + Holmes,42.253397,-83.580646
+1209,Michigan + Harris,42.245558,-83.582493
+1210,Harris + Foley,42.227396,-83.582278
+1211,Harriet + Parkridge Community Center,42.232434,-83.624360
+1212,First + Michigan,42.237141,-83.625907
+1213,Harris + Ecorse,42.235480,-83.582542
+1214,Oak Valley + Scio Church,42.255578,-83.779790
+1217,Towner + Prospect,42.239352,-83.601396
+1218,Oak Valley + Scio Church,42.255551,-83.780010
+1219,Leforge + Green,42.258472,-83.622512
+1226,Stadium + Franlin,42.263964,-83.759944
+1227,Stadium + Greenview,42.263904,-83.764104
+1228,Stadium + Kay Parkway,42.264845,-83.767776
+1229,Stadium + Suffolk,42.266402,-83.769593
+1230,Maple + Keystone,42.262070,-83.779797
+1231,Maple + Country Village,42.260326,-83.779725
+1232,Oak Valley + Pittsfield Branch Library,42.252116,-83.778366
+1233,Oak Vally + Arbor Hospice,42.252098,-83.778012
+1234,Oak Valley + Silver Springs,42.248124,-83.770562
+1235,Oak Valley + Boulder Ridge,42.245522,-83.770564
+1237,OakValley + Ann Arbor-Saline,42.239852,-83.769655
+1238,Oak Valley + Boulder Ridge,42.246389,-83.770271
+1239,Oak Valley + Silver Spring,42.249743,-83.771585
+1241,Oak Valley + Pittsfield Branch Library,42.252134,-83.777194
+1242,Oak Valley + Pittsfield Branch Library,42.252590,-83.778951
+1246,Scio Ridge + Chase,42.268656,-83.790078
+1247,Scio Ridge + Liberty,42.272885,-83.790087
+1248,Liberty + Summerfield Glen,42.272607,-83.786573
+1249,Jackson + Nancy,42.285249,-83.804176
+1250,Jackson + April,42.285223,-83.808326
+1251,Jackson + Trinity Health,42.285839,-83.815464
+1252,Jackson + Myrtle,42.286987,-83.824729
+1253,Jackson + Burton,42.287542,-83.828464
+1254,Jackson + Zeeb,42.288159,-83.833627
+1255,Jackson + Luella,42.287810,-83.834225
+1256,Jackson + Burton,42.287095,-83.828208
+1258,Dexter + Wagner,42.291150,-83.799266
+1259,Dexter + Landings,42.290308,-83.794641
+1260,Dexter + Barber,42.289385,-83.791785
+1261,Dexter + Glenwood,42.288159,-83.788210
+1262,Dexter + Center,42.286906,-83.784940
+1263,Dexter + Valley,42.285858,-83.781987
+1264,Holmes + Spencer,42.253964,-83.569457
+1265,Holmes + Jerome,42.253857,-83.578461
+1266,Forest + Ford,42.250080,-83.581195
+1267,Forest + Harris,42.250057,-83.583086
+1268,Forest + Browning,42.249996,-83.588417
+1269,Forest + Hollis,42.249959,-83.592724
+1270,Forest + Campell,42.249912,-83.596298
+1271,Prospect + Forest,42.249352,-83.602900
+1272,Prospect + Oak,42.247966,-83.602868
+1273,Michigan + Crimson,42.243411,-83.591588
+1274,Michigan + Burbank,42.244298,-83.587828
+1275,Michigan + Utah,42.247207,-83.575582
+1276,Michigan + Burbank,42.244149,-83.589207
+1277,Michigan + Oak Grove,42.243102,-83.593663
+1278,Michigan + Ecorse,42.241523,-83.600596
+1281,First + Frederick,42.233125,-83.625785
+1283,Harriet + Perry,42.233508,-83.619064
+1286,Harriet + Hamilton,42.233558,-83.617149
+1287,Service Dr + Share,42.230501,-83.583389
+1288,Service Dr + Hull,42.231303,-83.586777
+1289,Service Dr + Georgina,42.231267,-83.591204
+1290,Chidister + Spring,42.235478,-83.610557
+1291,Grove + Georgina,42.225580,-83.596077
+1292,Grove + Laural Bay,42.223347,-83.592573
+1293,Harris + Hawthorne,42.238172,-83.582642
+1294,Harris + Russel,42.241168,-83.582753
+1295,Ford + Russell,42.241484,-83.580080
+1296,Ford + Forest,42.249757,-83.580550
+1298,Harris + Ecorse,42.234389,-83.582716
+1299,Leforge + Huron River Dr,42.255242,-83.622046
+1300,Leforge + Woburn,42.256951,-83.622248
+1301,Leforge + Clark,42.259876,-83.622401
+1302,Clark + Bedford,42.260507,-83.614892
+1304,River + Holmes,42.253458,-83.608803
+1305,Forest + Norris,42.249651,-83.610035
+1306,Forest + Huron,42.249097,-83.615221
+1307,Forest + Norris,42.249490,-83.610097
+1308,River + Holmes,42.253520,-83.608571
+1311,Leforge + Clark,42.260171,-83.622568
+1312,Leforge + Huron River Dr,42.255314,-83.622253
+1313,Clark East Towers,42.257115,-83.579852
+1314,Midway + Holmes,42.254064,-83.574422
+1316,Michigan + Spencer,42.249269,-83.567746
+1317,Spencer + Holmes,42.253498,-83.568785
+1320,Holmes + Ridge,42.254337,-83.553267
+1321,Michigan + Wiard,42.251020,-83.561226
+1322,Upland + Snowberry Ridge,42.257454,-83.787674
+1323,Scio Ridge + Sudburry,42.264578,-83.791923
+1326,Zeeb + Jackson,42.288050,-83.838688
+1329,Jackson + Dexter,42.281970,-83.766392
+1330,Jackson + Grandview,42.281489,-83.770213
+1331,Jackson + Worden,42.281204,-83.772715
+1332,Jackson + Burwood,42.280684,-83.777988
+1333,Jackson + Maple,42.281039,-83.781796
+1334,Jackson + Lakeview,42.283223,-83.789141
+1338,YTC - Stop 2,42.242306,-83.615079
+1340,Ellsworth + Ardis,42.230701,-83.642049
+1341,W- Hewitt south of Ellsworth,42.230239,-83.644063
+1487,Wiard + Woodruff,42.259416,-83.563738
+1489,Jackson + Classic Cup Cafe,42.285663,-83.817345
+1490,Michigan + Johnson,42.242593,-83.596072
+1491,Scio Church + Oak Valley,42.256204,-83.780595
+1492,Scio Church + Oak Valley,42.256185,-83.778826
+1495,Oak Valley + Tudor Time,42.251811,-83.774926
+1496,Maple + Foss,42.298414,-83.780927
+1497,Hitchingham + Merritt,42.189301,-83.620640
+1498,Huron River + Textile,42.203363,-83.570468
+1499,Huron River + Scooner Cove,42.211840,-83.588663
+1500,Civic Center Dr + Whittaker,42.208820,-83.616070
+1501,Maple + Bens,42.271851,-83.780028
+1510,Textile + Tuttle Hill,42.202767,-83.581174
+1511,Huron River + Ford Lake Park,42.208993,-83.578005
+1512,Huron River + Lakecrest,42.211283,-83.596907
+1513,Huron River + Briarbrook,42.211924,-83.605134
+1514,Ypsilanti Township Civic Center,42.212318,-83.615923
+1515,Maple + Pennsylvania,42.268736,-83.779923
+1516,Stadium + Arbordale,42.272656,-83.775676
+1517,Clark + Ypsilanti Township Community Center,42.257730,-83.570004
+1521,Harris at Lester,42.227396,-83.582461
+1523,Clark + Ridge,42.258309,-83.555588
+1524,Clark + Wiard,42.258063,-83.562182
+1526,Grove + Margarita,42.222273,-83.587260
+1527,Grove + Jay,42.224145,-83.593826
+1529,Huron River + Spinnaker,42.211404,-83.585336
+1533,Harris + Marcus,42.224579,-83.582411
+1534,Harris + Share,42.229426,-83.582369
+1535,Textile + Colony Park,42.202742,-83.577480
+1536,Green + Maitland,42.316801,-83.706696
+1537,Dhu Varren + Nixon,42.317313,-83.708563
+1538,Liberty + Eberwhite,42.277272,-83.761577
+1541,UM Tennis & Gymnastics,42.252677,-83.742901
+1542,Scio Church + Kensington Woods,42.256178,-83.783559
+1543,Michigan + Spencer,42.249134,-83.568792
+1545,River + Clark,42.259591,-83.607563
+1546,River + Clark,42.259215,-83.607771
+1547,Liberty + Soule,42.276829,-83.763921
+1550,Upland + Scio Ridge,42.258338,-83.788537
+1551,Holmes + Midway,42.253912,-83.574349
+1557,Waters + Oak Valley,42.243206,-83.770725
+1558,WCC Service Dr + Clark,42.259743,-83.667931
+1559,WCC Service Dr + WCC South Side,42.261526,-83.666740
+1560,Pontiac Trail + Polson,42.311400,-83.734853
+1561,Pontiac Trail + Polson,42.311106,-83.734711
+1567,S- Oakbrook west of S Main,42.246110,-83.752071
+1570,Fifth + Ann,42.282028,-83.746084
+1580,N- William east of Division,42.277904,-83.743832
+1581,W- Tuttle Hill & Brookwood,42.205022,-83.581885
+1582,S- Textile west of S Huron River,42.202740,-83.571982
+1589,S- U-M NCRC building 18,42.301100,-83.705681
+1590,Earhart  + Waldenwood,42.286625,-83.682498
+1592,NB Huron + Brinker,42.219184,-83.618458
+1593,SB Huron + Brinker,42.219396,-83.618664
+1595,SB Fifth Av + Washington (4),42.280648,-83.746154
+1596,SB Fifth Av + Washington (3),42.280140,-83.746177
+1597,SB Fifth Av + Washington (2),42.279729,-83.746187
+1598,SB Fifth + Liberty (1),42.279729,-83.746197
+1599,WB Washington + Fifth (1),42.280475,-83.745877
+1600,WB Washington + Fifth (2),42.280457,-83.745239
+1601,WB Washington + Fifth (3),42.280449,-83.745007
+1602,WB Washington + Fifth (4),42.280424,-83.744491
+1603,WB Washington + Division (5),42.280406,-83.743644
+1604,EB Washington + Fifth,42.280341,-83.745542
+1605,Temp BTC endpt,42.280401,-83.746159
+1606,Temp BTC endpt (2),42.280419,-83.743332
+1608,SB Elliott + Towsley Medical Ctr,42.266582,-83.650786
+1609,NB Elliott + Towsley Medical Ctr,42.266348,-83.650436
+1610,SB Glen + Catherine,42.284173,-83.735914
+1613,SB McAuley + Elliott,42.265419,-83.659479
+1614,NB McAuley + Elliott,42.265268,-83.659406
+1615,NB Elliott + Huron Oaks Ctr,42.264242,-83.649473
+1616,SB Elliott + Huron Oaks Ctr,42.264073,-83.649659
