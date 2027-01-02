@@ -209,7 +209,7 @@ public class gtfs2
 
                                 if (dateVal >= windowStart && dateVal <= windowEnd) {
                                     // Holiday Filter
-                                    if (rawDate.equals("20260525") || rawDate.equals("20260619") || rawDate.equals("20260704")) continue;
+                                    if (rawDate.equals("20261225") || rawDate.equals("20270101") || rawDate.equals("20270118")) continue;
 
                                     int type = Integer.parseInt(data[eIdx]);
                                     ServiceProfile profile = masterMap.computeIfAbsent(id, k -> new ServiceProfile());

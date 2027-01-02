@@ -1,0 +1,1428 @@
+1015,Ave. Las Nereidas antes calle  Ana Otero,18.44578,-66.13418
+1260,PR-187 Ave. Boca de Cangrejo lado opuesto 1ra Entrada Balneario Carolina,18.44453,-66.00441
+1506,Ave. Hosto esquina calle  Campeche,18.35608,-66.1642
+601,Ave. Eduardo Conde esquina calle  Isabela,18.44424,-66.05958
+1807,Carr. 188 esquina calle 12,18.393964,-65.887756
+1782,Ave. Juan Ponce De Len antes Ave. Borinquen,18.43803,-66.05968
+668,PR-199  Ave. Felisa R. Gautier antes calle  Princesa,18.35791,-66.04845
+1828,Calle Palmer frente Plaza Prof. Juan F. Arroyo,18.379273,-65.901252
+1267,PR-187 frente Negocio Donde Olga,18.45863,-65.98968
+628,Ave. Jesus de Pinero esquiona Ave. Jose de Diego,18.4032,-66.08732
+108,calle  Juan Calaf antes calle Las America,18.4253,-66.07564
+1615,Ave. 65th Infanteria frente a la gasolinera Puma,18.380276,-65.962816
+1240,Ave. Roberto S. Vilella  esquina calle  312,18.419,-65.95882
+608,calle  Ing. Manuel Domenech lado opuesto calle  Abolicion,18.41581,-66.0579
+883,Ave. Jose de Diego esquina calle  Cavalieri,18.38304,-66.06867
+158,Ave. Ponce de Leon antes Ave. Gandara,18.4026,-66.05216
+507,calle  Degetau despues Ave. Gilberto Monroig,18.44544,-66.05274
+106,calle  Juan Calaf antes calle Cesar Gonzalez,18.42782,-66.06762
+3,Ave. Comerio antes lado opuesto calle Manuel Rossi,18.3973,-66.15817
+1616,Marginal de la Ave. 65th Infanteria frente al John Dewey,18.376737,-65.958024
+132,PR-24 Ave. Ponce de Leon PR-24 antes calle  Munoz Rivera,18.43195,-66.11453
+1692,Ave. Eduardo Conde antes lado opuesto calle  Haydee Rexach,18.437528,-66.044828
+622,Ave. Jesus T. Pinero esquina calle  Estonia,18.4019,-66.09222
+1837,Avenida Jesus T. Piero lado opuesto Residencial Villa Espaa,18.396684,-66.10023
+1736,PR-167 Ave. Comerio Antes Calle  Rio Bayamon,18.4167,-66.16255
+904,Avenida Jos de Diego esquina calle 2,18.38267,-66.0743
+330,Marginal Baldorioty de Castro frente Iglesia Fuente Agua Viva,18.42565,-65.98947
+1262,PR-187 Ave. Boca de Cangrejo lado opuesto 2da Entrada Balneario Carolina,18.44703,-65.99823
+810,Ave. Paz Granela antes calle  Torres Cintrn,18.38103,-66.10105
+941,PR-199 Ave. Felisa R. Gautier antes calle  A,18.3571,-66.07867
+1482,Ave. Mcleary antes calle  Rampla del Admirantes,18.45161,-66.05088
+256,calle  Loiza antes Ave. De Diego,18.45206,-66.06345
+1091,Ave. Jose De Diego lado opuesto calle  Ferrera,18.39733,-66.02776
+1797,PR-3 despus Urb. Loza Valley,18.376102,-65.9127786
+5014,Terminal de Lancha Catao,18.4439691,-66.1166942
+1663,UPR Bayamon redondel hacia Santa Juanita,18.37184,-66.142788
+1305,PR-187 lado opuesto Negocio El Farol,18.45899,-65.9918
+859,PR-8177 calle  Santiago Iglesia despues calle San Ignacio,18.37812,-66.09554
+1404,Ave. 65th Infanteria esquina PR-8887,18.39423,-65.98179
+1079,Ave. Simon Madera antes calle  Aristies Chavier,18.40755,-66.02025
+238,PR-37 despues PR-187 (Transit Center Isla Verde),18.44201,-66.01463
+1509,Ave. Hosto esquina Ave. Minillas PR-831,18.35434,-66.15784
+226,calle  Sol antes calle  Picis,18.43079,-66.00359
+202,Ave. San Patricio antes calle 24 SO,18.39525,-66.09283
+5,PR-2 antes calle Martinez,18.39553,-66.14933
+779,Ave. Acuario esquina calle Gemenis,18.37287,-66.04023
+833,PR-169 despues calle Parque de los Nios,18.36182,-66.11125
+110,calle  Las America antes Ave. Franklin D. Roosvelt,18.42002,-66.07535
+1211,Ave. Sanches Catano antes calle  40,18.39177,-65.95635
+1543,PR-8855 Ave. Bobby Cap antes calle 7,18.40097,-66.1499
+1513,Ave. Irlanda antes calle  Catalua,18.35752,-66.15267
+1434,PR-174 Despues Calle F,18.38427,-66.14408
+52,Ave. Juan Ponce de Leon antes lado opuesto calle  Bouret,18.43993,-66.06119
+1300,PR-187 frente Negocio El Almendro,18.45739,-65.97868
+37,Ave. Manuel Fernandez Juncos despues calle  Jordan,18.43919,-66.06158
+402,Ave. 65th Infanteria antes calle  Lopz Sicardo,18.39479,-66.0375
+219,Ave. Luis Munoz Rivera antes calle Numero Uno,18.40575,-66.05637
+1602,Ave. San Patricio despus Ave. Roosevelt,18.41,-66.10412
+949,PR- 177 Ave. Lomas Verdes despues lado opuesto PR-8838,18.36914,-66.07323
+774,Ave. AA esquina calle  5,18.37017,-66.02591
+611,calle  Ing. Manuel Domenech antes lado opuesto calle  Arq. Pedro Bigay,18.41371,-66.0648
+985,Ave. Bulevar de Levittown lado opuesto calle  Mireya,18.45117,-66.1831
+1481,calle  Park Boulevard antes calle  Soldado Serrano,18.45256,-66.04877
+1758,Ave. Jose Fidalgo Diaz esquina calle  Laurel,18.40955,-65.96697
+1699,Ave. 65th Infanteria frente al Hospital Doctor Federico Trilla (lado opuesto),18.387153,-65.9722
+1492,PR-831 Ave. Laurel antes calle  Bellisima,18.37718,-66.14535
+600,Ave. Eduardo Conde despues calle  Salgado,18.44405,-66.05772
+1777,PR-33 antes calle   Alejandro Tapia Rivera,18.23762,-66.03704
+1297,PR-187 lado opuesto Escuela Emiliano Figueroa,18.45093,-65.95857
+67,Ave. Franklin D. Roosvelt antes Ave. Jose de Diego,18.4139,-66.088
+228,calle  Luna esquina calle Pegaso,18.42931,-66.00682
+40,Ave. Manuel Fernandez Juncos antes calle Lloveras,18.44475,-66.0701
+1502,Ave. Santa Juanita antes calle  Laredo,18.36256,-66.16214
+711,Paseo Arbona lado opuesto Hospital Municipal,18.39528,-66.07547
+1661,Paseo Isla Grande esquina calle  Paseo de las Fuentes,18.455459,-66.09003
+43,Ave. Manuel Fernandez Juncos esquina Ave. Roberto H Tood,18.44865,-66.07542
+387,Ave. Roberto S. Vilella antes lado opuesto calle  Felix de Azara,18.40916,-66.00081
+1796,PR-3 despus Carr. 874,18.377257,-65.921145
+850,Ave. Esmeralda despues lado opuesto calle Tropical,18.37126,-66.10054
+1564,Ave. Magnolia antes calle  6,18.36995,-66.1675
+1286,PR-187 frente CDT Loiza,18.42728,-65.87979
+296,calle  Loiza esquina calle Del Parque,18.45191,-66.06291
+729,Ave. Jose de Diego esquina calle Caada,18.40681,-66.08836
+1486,Ave. MCleary antes calle  Kings Court,18.45317,-66.06103
+501,Calle Haydee Rexach esquina Ave. Eduardo Conde,18.43726,-66.0452
+1072,calle  Eider antes calle  Zurna,18.40493,-66.01071
+290,Ave. Juan Ponce de Leon antes calle Cerra,18.45355,-66.07911
+65,Ave. Franklin D. Roosvelt esquina calle 19 N.E.,18.41512,-66.0813
+578,calle  Quisquella antes Ave. Barbosa,18.42698,-66.04959
+955,calle  Parana esquina calle  Amazona,18.3865,-66.06291
+92,Ave. Gandara lado opuesto calle  2,18.4015,-66.0479
+1375,PR-190 esquina calle  Antonia Vigo,18.3957,-65.98213
+1249,Ave. Ashford antes lado opuesto Ave. De Diego,18.45449,-66.063
+176,Ave. San Patricio antes calle 3  SO,18.39311,-66.08548
+619,Ave. Jesus T. Pinero antes calle  Constitucion,18.40463,-66.08365
+809,Ave. Paz Granela despues lado opuesto calle Estevan Padilla,18.38435,-66.1001
+481,Ave. Borinquen esquina calle  8,18.43768,-66.05582
+1108,Calle  25 Antes Calle  17,18.43094,-65.9725
+480,Ave. Borinquen esquina calle  San Antonio,18.43789,-66.05869
+1666,PR-199 calle  Laredo frente al Condominio Bayamonte,18.362637,-66.152251
+486,Ave. Borinquen esquina Ave. Barbosa,18.43485,-66.04529
+684,PR-176 Ave. Ana G. Mendez despues calle  San Claudio PR- 845,18.38001,-66.0556
+1815,PR-3 frente Walmart Plaza Canvanas,18.379577,-65.888602
+391,Ave. 65th Infanteria antes calle  Pablo Saez,18.39741,-66.0035
+506,calle  Degetau esquina calle  Barbosa,18.44338,-66.05327
+412,Ave. 65th Infanteria antes calle  Ferrera,18.39532,-66.02873
+772,PR-846 lado opuesto Residencial Covadonga,18.37361,-66.02596
+727,Ave. Jose de Diego antes Ave. Jesus T. Pinero,18.40292,-66.08694
+612,calle  Ing. Manuel Domenech antes calle  Cabo Hermogenes Alverio,18.41314,-66.06743
+149,Ave. Ponce de Leon despues Ave. Franklin D. Roosvelt (Transit Center),18.42401,-66.05749
+1026,Ave. Mayaguez despues calle  Francia,18.41232,-66.0485
+577,calle  Quisquella antes calle  America,18.42707,-66.05133
+1628,Ave. Juan Ponce de Leon antes calle  San Jorge,18.44265,-66.06375
+250,calle  Loiza despues Ave. Las Americas,18.44958,-66.04816
+180,Ave. San Patricio antes calle 21 SO,18.39519,-66.09254
+1096,Ave. Barbosa esquina calle  Coamo,18.41254,-66.05048
+24,Ave. Franklin D. Roosvelt antes  calle Constitucin,18.41374,-66.08568
+243,Ave. Isla Verde frente a Condominio Beach Tower,18.4449,-66.03105
+95,Ave. Ponce de Leon antes lado opuesto calle  Mariana Bracetti,18.40572,-66.05193
+1819,PR-3 lado opuesto Urb. Loza Valley,18.376522,-65.91322
+805,calle  San Alfonso esquina calle Fernando Gomz Acosta,18.38974,-66.09487
+62,Ave. Franklin D. Roosvelt antes calle  Las America,18.41889,-66.073453
+1573,Ave. Lomas Verdes lado opuesto calle  Crisantemo,18.379724,-66.15185
+620,Ave. Jesus T. Pinero antes Ave. Jose de Diego,18.40357,-66.08699
+345,Ave. Sanchez Osorio antes calle  Parque Florido,18.40015,-65.97798
+1479,calle  Las America lado opuesto calle  Teniente Lavergne,18.4502,-66.04769
+1261,PR-187 Ave. Boca de Cangrejo lado opuesto Tropimar,18.44615,-66.00027
+TU-7,Estacin San Francisco,18.39079,-66.082922
+1220,Ave. Inocencio Cruz antes calle  49,18.39589,-65.95795
+460,Ave. Borinquen antes calle  Morell Campo,18.43531,-66.04745
+1804,PR-3 despus Calle 1,18.378538,-65.87322
+629,Ave. Jesus T. Pinero antes calle  15 S.E.,18.40423,-66.08407
+111,Ave. Franklin D. Roosvelt lado opuesto Ave. San Patricio,18.41126,-66.10367
+164,Ave. Luis Munoz Rivera antes calle  Apolo,18.40038,-66.0564
+56,Ave. Ponce de Leon despues lado opuesto calle  Bolivia,18.4261,-66.05794
+1540,PR-831 Ave. Laurel frente Metal Steel,18.37821,-66.14076
+1050,calle  Eider antes calle  Torcaza,18.40466,-66.0086
+223,Marginal Baldorioty de Castro despues Ave. Santana,18.42829,-65.99088
+788,PR-846 despues lado opuesto Ave. Periferal,18.37711,-66.02599
+1301,PR-187 lado opuesto Negocio Playa 79,18.4568,-65.9811
+1658,Ave. Sagrado Corazon Antes Calle San Antonio,18.439169,-66.059162
+638,calle  Ing. Manuel Domenech antes calle  Abolicion,18.4156,-66.05811
+205,Ave. San Patricio antes calle 48 S,18.39278,-66.08752
+1592,calle  del Tren esquina calle  Tadeo Rivera (Hacias San Juan),18.46408,-66.09828
+1752,Ave. Bulevar de Levittown antes Ave. Dominico PR-866,18.44569,-66.17558
+58,Ave. Franklin D. Roosvelt despues Ave. Luis Munoz Rivera,18.42336,-66.059
+1431,Ave. Main esquina calle  Boundary,18.38658,-66.14198
+1227,Ave. Monserrate despues Ave. Calderon,18.40646,-65.96064
+963,Ave. Las Nereidas antes calle  Otero,18.4456,-66.13387
+1490,PR-174 frente Gasolinera Puma,18.38001,-66.14336
+613,calle  Ing. Manuel Domenech antes Juan J. Jimenez,18.41282,-66.06913
+372,Ave. Sanchez Osorio antes Ave. Monserrate,18.40608,-65.9776
+153,Ave. Ponce de Leon antes lado opuesto calle  Lares,18.4146,-66.0551
+415,Ave. 65th Infanteria antes calle  31,18.3967,-66.01839
+1115,calle  Galicia antes lado opuesto calle  110,18.42425,-65.97845
+1497,PR-831 Ave. Laurel Cespues Calle 24 Sur,18.37058,-66.15506
+844,Calle B Lado Opuesto Calle 11,18.37148,-66.1138
+1266,PR-187 frente Negocio El Farol,18.45891,-65.99173
+674,Ave. Winston Churchill antes lado opuesto calle  Benito Feijo,18.36487,-66.05934
+22,Ave. Franklin D. Roosvelt lado opuesto calle  Matadero,18.41328,-66.09556
+284,calle  del Tren esquina calle San Juan Bautista,18.46378,-66.09584
+829,Calle E Antes Calle D,18.36897,-66.11168
+681,PR- 177 Ave. Lomas Verdes antes PR-8176,18.36932,-66.05427
+559,Ave. Lopz Sicardo  antes lado opuesto calle  Q,18.40959,-66.03596
+126,calle  Destino antes calle  Barbosa,18.44009,-66.12322
+1090,Ave. Jose De Diego despues calle  Brisa,18.3971,-66.02515
+1508,Ave. Hosto esquina calle  Quina,18.35461,-66.15926
+7,PR-2 antes Ave. Main,18.39501,-66.14451
+1759,Ave. Jose Fidalgo Diaz antes Ave. Roberto Clemente,18.4069,-65.9682
+272,calle  del Tren despues calle Ramon Power,18.463403,-66.092913
+5015,Terminal de Lanchas de Ceiba,18.2292793,-65.6184807
+855,PR-838 Camino Alejandrino antes calle A,18.36797,-66.09065
+1469,Ave. Main despues calle  Boundary,18.38709,-66.14171
+653,Ave. Winston Churchill antes calle  Gustavo Becquer,18.36289,-66.05676
+538,calle  Tapia despues calle  Loiza,18.44978,-66.05285
+697,Ave. Jose de Diego esquina calle  Dresde,18.40913,-66.08875
+1704,PR-846 Lado Opuesto Calle 21,18.367016,-66.023707
+878,Ave. Jesus T. Pinero antes calle Las Marias,18.40743,-66.06223
+353,Ave. Roberto Clemente despues calle  4,18.38597,-65.96483
+1682,Ave. Lomas Verdes despues calle  39,18.369491,-66.15949
+858,PR- 177 Ave. Lomas Verdes esquina calle Petiouita Solis,18.37567,-66.09212
+374,Ave. Sanchez Osorio despues calle  120,18.41035,-65.97738
+1814,Carr. 188 esquina Plaza Canvanas,18.382144,-65.885802
+348,Ave. JesusM. Fragoso despues lado opuesto Via 52,18.3936,-65.9735
+133,PR-24 Ave. Ponce de Leon antes calle  Rodrigo de Trina,18.42875,-66.11322
+665,calle  Campanilla esquina calle  Hotencia,18.36079,-66.04496
+1043,Ave. Simon Madera despues calle  36,18.40858,-66.02044
+1012,Ave. Las Nereidas antes calle  Laguna,18.45069,-66.13782
+1092,Ave. Jose De Diego antes calle  San Felipe,18.39766,-66.03066
+614,calle  Andalucia esquina calle  Alesia,18.41442,-66.07918
+1724,Avenida Bulevard de Levittown esquina calle Paseo Alicea,18.4455,-66.17205
+1793,Lilly del Caribe despus PR-3,18.376346,-65.941611
+792,Ave. Frontera esquina calle  Alora,18.38419,-66.03307
+227,calle  Luna despues calle Sol,18.42904,-66.00421
+273,calle  del Tren esquina calle San Juan Bautista,18.46385,-66.09562
+55,Ave. Juan Ponce de Leon despues lado opuesto calle  Santiago Iglesia,18.43004,-66.05873
+1468,Ave. Main despues PR-177,18.38419,-66.14232
+329,Marginal Baldorioty de Castro antes Ave. Santana,18.42807,-65.99085
+426,Ave. Roberto S. Vilella esquina calle  259,18.4134,-65.99699
+1011,Ave. Las Nereidas lado opuesto Bacardi,18.4537,-66.13975
+300,calle  Loiza antes calle Mara Moczo,18.45107,-66.05616
+413,Ave. 65th Infanteria esquina calle  2,18.39612,-66.02486
+938,PR-1 antes salida Ave. Felisa R. Gautier PR-199,18.35891,-66.08748
+558,PR- 181Expreso despues calle  Julio Andino,18.403054,-66.030839
+1390,Ave. Jose Fidalgo Diaz esquina calle  Via 26,18.40015,-65.96728
+1605,PR-874 frente a Escuela de Bellas Arte,18.38421,-65.954525
+1700,PR-181 Expreso despues lado opuesto PR-846,18.379245,-66.02499
+1515,Ave. Irlanda antes calle  Libano,18.35445,-66.14926
+1041,calle  Aristies Chavier antes calle  JesusM. Muoz,18.40676,-66.02337
+1827,Marg. Carr. 3 (Av. 65th Infantera) frente Clinica Ojo y Piel,18.374608,-65.944232
+807,Ave. Paz Granela esquina calle  Sandalio Enrique Leon,18.3869,-66.0969
+182,Ave. San Patricio antes Ave. JesusT. Pinero,18.39886,-66.09689
+TU-3,Estacin Jardines,18.3941,-66.12826
+587,Ave. Lopz Sicardo despues calle  49,18.41419,-66.03427
+72,Ave. Franklin D. Roosvelt salida PR-2,18.41137,-66.10358
+527,Ave. Ashford despues puente Los Hermanos,18.4607,-66.082
+1113,calle  Galicia despues calle  Castilla,18.42814,-65.97884
+467,Ave. Manuel Fernandez Juncos antes calle  Miramar,18.45353,-66.08658
+1820,PR-3 despus Carr. 874,18.377681,-65.922039
+1516,Ave. Irlanda antes calle   Palestina,18.35225,-66.14808
+540,calle  Tapia esquina calle  Esquilin,18.44657,-66.05305
+379,Ave. Roberto S. Vilella antes PR-190,18.41715,-65.98415
+19,Marginal Ave. Franklin D. Roosvelt antes Ave. San Patricio,18.41013,-66.10595
+852,Ave. Roberto S. Vilella esquina calle Costanera,18.40657,-66.00228
+1670,UPR Bayamon redondel hacia Bayamon,18.37167,-66.142735
+376,Ave. Sanchez Osorio antes Ave. Roberto S. Vilella,18.4172,-65.97776
+1772,Ave. Las Cumbres antes PR-846,18.364245,-66.02081
+819,Ave. Washingtown  lado opuesto calle Bilbao,18.3674,-66.09599
+472,Ave. Manuel Fernandez Juncos frente Departamento de Salud,18.44765,-66.07419
+1394,Ave. Jose Fidalgo Diaz esquina calle  Leticia,18.39304,-65.97023
+763,Ave. Park Gardens esquina calle Morro,18.38823,-66.03402
+1538,PR- 831 Ave. Laurel esquina lado opuesto calle  Bellisima,18.37629,-66.14687
+401,Ave. 65th Infanteria antes calle  Soldado Alcides Reyes,18.39479,-66.03446
+1284,PR-187 sector Los Frailes frente a AAA,18.43932,-65.8873
+1120,PR-190 frente Garage Hance,18.4129,-65.98233
+677,Ave. Winston Churchill antes calle  Parana,18.36965,-66.06641
+1478,calle  Park Boulevard antes calle  Las America,18.45247,-66.04877
+32,Ave. Munoz Rivera esquina Ave. Franklin D. Roosvelt (Transit Center),18.42398,-66.05809
+1603,Marginal Baldorioty de Castro lado opuesto al Dealer Mercedes,18.430607,-65.99665
+TU-6,Estacin Las Lomas,18.3908258,-66.0943566
+1471,Ave. Main esquina calle 29,18.39059,-66.14124
+508,calle  Degetau despues calle  Esquilin,18.44654,-66.05245
+140,calle  Las America lado opuesto Supermercado Econo,18.424086,-66.077253
+1495,PR-831 Ave. Laurel despues calle  Girasol,18.37342,-66.15115
+857,PR- 177 Ave. Lomas Verdes despues calle Sauco,18.37413,-66.08809
+453,Ave. Barbosa esquina calle  Texidor,18.42317,-66.04477
+1312,PR-187 antes calle  Horizonte,18.44227,-66.01176
+528,Ave. Ashford frente Rest. Chilis bar & Grill,18.45964,-66.07839
+1303,PR-187 lado opuesto Negocio Hipic Cache,18.45815,-65.98689
+386,Ave. Roberto S. Vilella esquina calle  263,18.41202,-65.99884
+806,calle  San Alfonso antes lado opuesto calle Santa Barbara,18.38767,-66.09505
+335,Ave. Roberto S. Vilella despues calle  246,18.41562,-65.99009
+455,Ave. Barbosa despues Ave. Franklin D. Roosvelt,18.42632,-66.04823
+442,calle  Labra antes calle  Corchado,18.44753,-66.07659
+967,Ave. Las Nereidas frente Parque La Esperanza,18.45275,-66.13872
+1575,Ave. Lomas Verdes lado opuesto calle  Almacigo,18.38294,-66.144151
+706,Ave. Americo Miranda antes lado opuesto 49 S.E.,18.40048,-66.07472
+679,PR-177 Ave. Lomas Verdes lado opuesto calle  Ter,18.37115,-66.06308
+400,Ave. 65th Infanteria despues calle  Milan,18.39545,-66.02955
+502,Ave. Eduardo Conde esquina calle  Ferrer,18.4385,-66.04623
+579,calle  Secilia antes calle  Valverde,18.41891,-66.04275
+1773,Calle Federico Costas antes de Best Buy,18.42572,-66.07131
+241,Ave. Isla Verde antes lado opuesto calle Rodriguez Ema,18.442976,-66.02433
+220,calle  Tanam esquina calle Aasco,18.4074,-66.05515
+1116,calle  Galicia despues lado opuesto calle  116,18.4225,-65.97833
+1226,Ave. Calderon antes Ave. Monserrate,18.40602,-65.95928
+641,PR-176 Ave. Ana G. Mendez esquina calle  Rhin,18.38455,-66.06099
+1103,Ave. Jorge V. Sein  lado opuesto 1,18.42736,-65.97651
+29,Ave. Franklin D. Roosvelt antes calle Soldado Rafael Lamar Guerra,18.42074,-66.06876
+375,Ave. Sanchez Osorio despues calle  128,18.41276,-65.97781
+360,calle  Jose Severo Quinonez antes calle  Eusebio Gonzalez,18.38532,-65.96086
+1210,Ave. Sanches Catano lado opuesto calle  31,18.39189,-65.95443
+1430,Ave. Main esquina calle  13,18.38863,-66.14157
+1235,Calle 419 antes Calle 435,18.41142,-65.95797
+1756,Ave. Jose Fidalgo Diaz esquina calle  35,18.41665,-65.9673
+586,calle  Flanders antes lado opuesto calle  40,18.41649,-66.03442
+1109,Calle 8 Antes Calle 11,18.43019,-65.97456
+371,Ave. Sanchez Osorio esquina Via 2,18.40443,-65.97767
+848,Ave. Esmeralda despues calle Los Prados,18.37211,-66.10744
+1624,calle  Montellano despues de la calle  Riaza,18.410487,-66.0302
+651,Ave. Winston Churchill despues calle  Jose Zorrilla,18.36628,-66.06183
+1104,Ave. Jorge V. Sein  esquina calle  142,18.42675,-65.97366
+1680,Ave. Santa Juanita despues lado opuesto calle  33,18.367743,-66.163335
+934,PR-177 Marginal Ave. Lomas Verdes despues Camino Alejandrino PR-838,18.36993,-66.08582
+496,Ave. Barbosa esquina calle  Mayaguez,18.41164,-66.0436
+277,calle  del Tren esquina calle Valdez,18.46457,-66.10315
+358,calle  Jose Severo Quinonez despues calle  7,18.38607,-65.95588
+1111,calle  Lerida antes lado opuesto calle  Apolo,18.43241,-65.9775
+13,PR-2 antes lado opuesto calle  Robles,18.39988,-66.12073
+519,Blev. St. Thomas antes calle  Limbergh (hacia VSJ),18.456978,-66.088228
+635,calle  Ing. Manuel Domenech antes calle  Sergio Cuevas Bustamante,18.41278,-66.06869
+1607,PR-874 frente al Doctor Hospital San Fernando lado opuesto,18.380147,-65.956255
+956,Ave. Barbosa antes Ave. Nereidas,18.44336,-66.1154
+1098,Ave. Jorge V. Sein  antes calle  Andora,18.42555,-65.9878
+94,Ave. Ponce de Leon despues lado opuesto Ave. Universidad,18.40319,-66.05198
+942,Ave. Emiliano Pol despues Ave. Felisa R. Gautier,18.35912,-66.07567
+1086,Ave. Julio Andino lado opuesto calle  Luis R. Miranda,18.40484,-66.02042
+625,Ave. Jesus T. Pinero despues Ave. San Patricio,18.40002,-66.09576
+771,PR-846 antes Ave. Periferal,18.3766,-66.02614
+1778,PR-33 antes calle   Alejandro Tapia Rivera (LUMA),18.23841,-66.03677
+632,calle  Andalucia antes calle  Andora,18.40794,-66.07585
+5011,Terminal Campanilla,18.423011,-66.247123
+1726,PR-167 Ave. Comerio esquina calle  Rio Espiritu Santo Norte,18.42665,-66.16525
+707,Ave. Americo Miranda antes Paseo Arbona,18.39966,-66.07272
+42,Ave. Manuel Fernandez Juncos frente Autoridad de los Puertos,18.44751,-66.0737
+794,Ave. Park Gardens despues lado opuesto calle  Maracaibo calle  8,18.38553,-66.03701
+1035,Ave. Julio Andino esquina calle  Luis R. Miranda,18.40492,-66.02038
+342,Ave. Sanchez Osorio antes Ave. Monserrate,18.40715,-65.97769
+466,Blev. St. Thomas antes calle  Limbergh (hacia aeropuerto LLM),18.456674,-66.08847
+303,calle  Loiza antes calle Providencia,18.44946,-66.04827
+793,Ave. Frontera antes Ave. Park Gardens,18.3844,-66.03585
+1377,PR-190 antes lado opuesto calle  San Carlos,18.40163,-65.98354
+1733,PR-167 Ave. Comerio antes Ave. West Main,18.40427,-66.15979
+74,PR-2 antes calle  Buchanan,18.40505,-66.1135
+208,Calle 54 SE Antes Calle 7 SE,18.39375,-66.08056
+332,Ave. El Comandante  despues lado opuesto calle  528,18.41935,-65.99378
+1617,Marginal de la Ave. 65th Infanteria frente a Walgreens,18.3758,-65.95535
+225,Marginal Baldorioty de Castro lado opuesto calle  Joaquina,18.43112,-65.99823
+1395,Ave. 65th Infanteria esquina calle  Vigo,18.3956,-65.9832
+1070,calle  Eider antes calle  Raspinel,18.40456,-66.00465
+240,Ave. Isla Verde antes calle Josee M. Tartak,18.44238,-66.02099
+1626,Ave. Juan Ponce de Leon despues Ave. Sagrado Corazon,18.438835,-66.060041
+1119,PR-190 frente Universidad UNE,18.41495,-65.98328
+1549,Ave. Lomas Verdes antes calle Almendra,18.38222,-66.14742
+952,calle  Parana despues calle  Apolo,18.37818,-66.06422
+117,PR-165 despues calle  Francisco Goya,18.42488,-66.11144
+1642,Ave. Sabana Seca lado opuesto al Museo de Toa Baja,18.437486,-66.176515
+263,Ave. Juan P. De Leon antes calle Labra,18.45048,-66.0739
+661,calle  Ceciliana esquina calle  Monte Britton,18.36339,-66.04889
+1824,Marginal PR-3 esquina Lilly del Caribe (CESCO),18.375606,-65.937999
+1675,Ave. Lomas Verdes despues calle  23 E,18.37113,-66.157963
+826,calle A antes calle Bolivia,18.37324,-66.11309
+782,Ave. Venus despues calle Biblos,18.37609,-66.03904
+581,calle  Uriales antes lado opuesto calle  Algalvez,18.42038,-66.03965
+932,PR-177 Ave. Lomas Verdes antes calle  Francisco Sein,18.36833,-66.07561
+1294,PR-187 Lado Opuesto Residencia,18.4457,-65.93234
+203,Ave. San Patricio despues lado opuesto calle 3650,18.39345,-66.0907
+1649,Ave. Roberto Clemente Despues Lado Opuesto Calle 98,18.403865,-65.966248
+1029,Ave. Jose De Diego antes calle  Millan,18.39744,-66.02979
+255,calle  Loiza antes calle F. King Krug,18.45189,-66.06195
+603,Ave. Eduardo Conde antes Ave. Juan Ponce de Leon,18.443399,-66.064367
+787,Ave. Periferal antes lado opuesto calle 31,18.37611,-66.02723
+23,Ave. Franklin D. Roosvelt antes Ave. Jose de Diego,18.41355,-66.08952
+1743,Ave. Dr. Alvarez Chanca lado opuesto Dr. francisco Vasallo,18.44368,-66.1835
+977,Ave. Sabana Seca despues calle  Rufino Ramirez Luis,18.43756,-66.16755
+450,Ave. Barbosa esquina calle  Gerona,18.41325,-66.0428
+113,PR-165 Despues Calle 2,18.41501,-66.10686
+1825,Marginal PR-3 esquina Lilly del Caribe,18.375428,-65.942074
+816,PR-838 Camino Alejandrino antes calle Nogal,18.37025,-66.08706
+461,Ave. Borinquen esquina calle  Williams,18.43557,-66.04917
+560,Ave. Lopz Sicardo antes calle Riaza ,18.41208,-66.03497
+141,calle  Juan Calaf frente Sears,18.42512,-66.07574
+1650,Ave. Roberto Clemente Parque Lineal,18.401971,-65.965245
+591,PR-181 Expreso Trujillo Alto esquina calle  Luis Munoz Souffront,18.403414,-66.031201
+1606,PR-874 antes calle  Domingo Caceres,18.382218,-65.955724
+491,Ave. Barbosa antes lado opuesto calle  Palestina,18.42429,-66.04583
+1494,PR-831 Ave. Laurel despues Ave.  Javier A. Mendez,18.3748,-66.14931
+384,Ave. Roberto S. Vilella antes calle  258,18.41498,-65.99387
+1082,calle  Aristies Chavier despues lado opuesto calle  Josefina Pares,18.40679,-66.02539
+1832,Carr. 188  despues calle 5 - k.m.2,18.397274,-65.888003
+1499,PR- 831 Ave. Laurel antes calle  20,18.3675,-66.15859
+1201,Ave. Roberto Clemente antes antes Ave. Sanchez Castao,18.39234,-65.9656
+1397,Ave. 65th Infanteria antes calle  San Marco,18.39817,-65.98837
+678,calle  Parana despues calle  Carite,18.37112,-66.06665
+326,Marginal Baldorioty de Castro esquina calle  Joaquina,18.43107,-65.99843
+971,Bulevard Las Palmas frente Condominio Angeli,18.45165,-66.148
+462,Ave. Borinquen antes calle  Cortijo,18.43625,-66.05119
+TU-14,Estacin Roosevelt,18.423476,-66.0589271
+463,Ave. Borinquen lado opuesto calle  13,18.43745,-66.05359
+1105,Ave. Jorge V. Sein antes calle  151,18.42609,-65.97114
+210,Calle 9 Despues Lado Opuesto Calle 62 SE,18.39261,-66.07667
+1671,PR-174 despues UPR Bayamon hacia Bayamon,18.372909,-66.142504
+1005,PR- 165 Ave. el Cao lado opuesto despues PR-870,18.45378,-66.15195
+383,Ave. El Comandante antes Ave. Iturregui,18.42026,-65.99384
+1241,Ave. Roberto S. Vilella  lado opuesto calle  504,18.41889,-65.96253
+1049,calle  Zurna esquina calle  Eider,18.4051,-66.0111
+420,Ave. 65th Infanteria esquina calle  Modesta,18.39714,-66.00295
+251,calle  Loiza despues calle Rampa del Almirante,18.45004,-66.05148
+1121,PR-190 lado opuesto Villa Retiro,18.4112,-65.98208
+1505,Ave. Santa Juanita antes Ave. Hosto,18.35731,-66.16533
+1604,calle  del Tren antes Ave. Juan Ponce de Leon,18.46175,-66.0886
+803,PR-21 despues calle  Sandalio Enrique Leon,18.38967,-66.09757
+575,calle  Bolivia antes calle  Uruguay,18.4263,-66.05727
+1794,Lilly del Caribe antes marginal PR-3 (CESCO),18.375728,-65.938402
+645,PR-177 Ave. Lomas Verdes antes calle  Santa Agueda,18.36921,-66.05248
+282,calle  del Tren despues lado opuesto calle Pelayo,18.464045,-66.100155
+370,Ave. Sanchez Osorio antes Via 4,18.40112,-65.9778
+983,Ave. Bulevar de Levittown despues Ave. Dos Palmas,18.44789,-66.17852
+142,calle  Juan Calaf antes calle Federico Acosta,18.4263,-66.07216
+35,Ave. Munoz Rivera despues calle  Nemecio Canales,18.43125,-66.05965
+246,Ave. Isla Verde antes calle  International,18.4503442,-66.0382454
+992,Ave. Dr. Alvarez Chanca despues calle  Dr. Francisco Vasallo,18.443359,-66.183334
+589,calle  Riaza antes calle  Montellano,18.41171,-66.03064
+96,Marginal Ave. Jesus T. Pinero antes calle  Baldorioty de Castro,18.40825,-66.0537
+5012,Terminal Transporte Publico de Caguas,18.2349516,-66.031718
+319,Ave. Laguna antes lado opuesto calle  Luna,18.42929,-66.01487
+8,PR-2 despus lado opuesto Ave. San Jos,18.39686,-66.13814
+1685,Ave. Lomas Verdes despues calle  Jacinto,18.37417,-66.155031
+907,Ave. Jose de Diego antes PR-1,18.38273,-66.06867
+639,calle  Betance despues Ave. Munoz Rivera,18.41635,-66.05649
+359,calle  Jose Severo Quinonez antes calle  24,18.38576,-65.95796
+869,PR-21 frente Condominio Alameda,18.3893,-66.09922
+1476,Ave. MCleary antes calle  Maria Moczo,18.45238,-66.05612
+924,calle  Parana despues calle  Amazona,18.38607,-66.06317
+863,Ave. Paz Granela antes calle Esteban Padilla,18.3841,-66.10006
+232,Ave. Laguna antes calle Acuario,18.43022,-66.01492
+802,PR-21 frente Condominio Alameda,18.3891,-66.09961
+489,Ave. Barbosa esquina calle  C,18.42747,-66.04874
+657,PR-199 Ave. Felisa R. Gautier esquina calle  Juan D. Lefebre,18.35768,-66.04903
+827,Calle B Despues Calle A,18.37282,-66.11391
+224,Marginal Baldorioty de Castro lado opuesto Condominio Intersuite,18.42967,-65.99336
+127,Ave. Barbosa lado opuesto calle  Santa Teresa,18.44009,-66.12233
+394,Ave. 65th Infanteria antes calle  49,18.39718,-66.01234
+471,Ave. Manuel Fernandez Juncos antes Ave. Roberto H. Tood,18.44885,-66.07603
+311,Ave. Isla Verde despues lado opuesto Condado Beach Tower,18.44462,-66.03066
+1577,PR-174  despues calle  Martinez,18.3914,-66.14894
+79,PR-2 despues lado opuesto calle  Colectora Central Main,18.39933,-66.12739
+1662,calle  Paseo Isla Grande antes calle  Paseo de las Fuentes,18.4556687,-66.0907885
+1385,Ave. Moserrate esquina calle  Rafael Carrion,18.40627,-65.9735
+366,Ave. JesusM. Fragoso antes Via 48,18.39237,-65.97137
+416,Ave. 65th Infanteria antes Ave. Monte Carlos,18.3968,-66.01469
+33,Ave. Munoz Rivera despues calle  Bolivia,18.4278,-66.0589
+91,Ave. Gandara lado opuesto calle  7,18.401825,-66.044768
+206,Ave. San Patricio antes Ave. Jose de Diego,18.39303,-66.08456
+440,Blev. St. Thomas despues calle  Limbergh,18.456803,-66.08793
+903,Ave. Jose de Diego despues calle  Geranio,18.38315,-66.07744
+1800,Calle Palmer esquina calle Teresa Walker,18.380176,-65.894788
+710,Paseo Arbona frente Recinto Ciencias Medica,18.39762,-66.07448
+144,calle  Juan Calaf despues calle  Teniente Cesar Luis Acosta,18.42759,-66.06775
+1716,Ave. Jess T. Piero antes Ave. San Patricio,18.39808,-66.0985
+990,Ave. Dr. Alvarez Chanca esquina calle  1,18.44767,-66.18682
+669,PR-199 Ave. Felisa R. Gautier antes PR-176 Ave. Victor M. Labiosa,18.35806,-66.05296
+719,Ave. Americo Miranda despues Paseo Arbona,18.39979,-66.07269
+1,Ave. Comerio antes calle  Betance,18.40035,-66.15885
+34,Ave. Luis Munoz Rivera esquina calle  San German,18.4293,-66.05922
+994,Ave. Dr. Alvarez Chanca antes calle  Dr. Emigdio Antique,18.43898,-66.18035
+1831,Calle Palmer frente Terminal Vehculos Pblico,18.379372,-65.901349
+1510,PR- 831 Ave. Minillas esquina calle  Apolo,18.35533,-66.15707
+1474,Ave. MCleary lantes lado opuesto calle  Carrion Court,18.45262,-66.05937
+1706,PR-846 despues Residencia Covadonga,18.373715,-66.025781
+733,Ave. Jesus T. Pinero despues salida Ave. Martinez Nadal,18.39425,-66.1035
+1690,calle Cerra antes calle Roosevelt,18.44669,-66.08188
+648,calle  Parana antes Ave. Winston Churchill,18.37051,-66.06687
+1074,calle  Vinyater esquina calle  Hypolais,18.40806,-66.00808
+1285,PR-187 Despues PR-951,18.42943,-65.88186
+323,calle  Luna antes calle  Sol,18.42894,-66.0042
+790,Ave. Frontera despues Expreso PR-181,18.38206,-66.02747
+1511,PR- 831 Ave. Minillas antes calle  Damaso,18.35666,-66.15604
+780,Ave. Venus despues Ave. Acuario,18.37654,-66.040839
+1791,Ave. Fernndez Juncos frente Hyatt,18.4562087,-66.0882428
+393,Ave. 65th Infanteria antes calle  Zurna,18.39722,-66.0106
+1270,PR-187 antes Negocio Playa 79,18.45647,-65.98156
+775,Ave. AA antes Ave. Periferal,18.36998,-66.02925
+470,Ave. Manuel Fernandez Juncos antes calle  San Juan,18.44999,-66.07785
+1396,Ave. 65th Infanteria frente Tienda Gatsby,18.39727,-65.98593
+1242,Ave. Roberto S. Vilella antes Ave. Roberto Clemente,18.4187,-65.96525
+75,PR-2 antes calle  Sevilla,18.40367,-66.11585
+60,Ave. Franklin D. Roosvelt antes Ave. Hosto,18.42215,-66.0637
+1517,Estacion Martinez Nadal (Abordaje/Descenso),18.39132,-66.10137
+1739,PR-167 Ave. Comerio despues calle  Rio Espiritu Santo Norte,18.42695,-66.16495
+1045,Ave. Simon Madera esquina calle  Alegria,18.41245,-66.02044
+709,Paseo Arbona frente a Cardiovascular,18.3981,-66.07286
+1622,Ave. Jesus T. Pinero frente a Villa Espaa,18.396265,-66.100031
+1725,PR-167 Ave. Comerio esquina calle  Antonia Principe,18.4304,-66.16585
+808,Ave. Paz Granela antes calle  Estevan Ortz,18.3863,-66.09862
+306,calle  Loiza esquina calle  Doncella,18.4514,-66.04022
+477,Ave. Manuel Fernandez Juncos antes calle  Mayol,18.44065,-66.06302
+564,calle  Flanders lado opuesto calle  Belmonte,18.42046,-66.03397
+642,PR-176 Ave. Ana G. Mendez antes calle  Atlanta,18.38238,-66.05654
+1028,Ave. Mayaguez antes calle  Nueva,18.41163,-66.04459
+157,Ave. Ponce de Leon antes Ave. Universidad,18.40422,-66.05204
+5018,Terminal de Lanchas Vieques (Mosquito),18.1427334,-65.5132795
+324,calle  Sol lado opuesto calle  Sagitario,18.43097,-66.00346
+242,Ave. Isla Verde lado opuesto calle 6,18.44397,-66.0279
+650,Ave. Winston Churchill antes calle  Apolo,18.36781,-66.064
+48,Ave. Juan Ponce de Leon  Antes calle  Reverendo Orengo,18.44563,-66.06783
+339,Ave. Sanches Osorio lado opuesto Residencial Torre Sabana,18.41664,-65.97784
+1550,Ave. Lomas Verdes despues calle  Crisantemo,18.37955,-66.15229
+1727,PR-167 Ave. Comerio antes calle  Rio Espiritu Santo Sur,18.42375,-66.1648
+583,calle  Urdiales antes calle  Flandes,18.422089,-66.03453
+1798,Calle Palmer frente Pista Atltica Jaime Rivera Hance,18.378016,-65.903619
+716,Paseo Arbona lado opuesto I.N.V. Clinica,18.39638,-66.07169
+244,Ave. Isla verde lado opuesto Salida Exprexo Baldorioty de Castro,18.4463,-66.03358
+493,Ave. Barbosa antes calle  America,18.41967,-66.04392
+499,Ave. Gandara lado opuesto calle  7,18.40301,-66.04369
+338,Ave. Roberto S. Vilella antes Ave. Sanches Osorio,18.41888,-65.9783
+1038,calle  Juan Pena Reyes despues despues calle  Julio calle  Artiaga,18.40539,-66.02765
+927,calle  Parana antes calle  Sena,18.37753,-66.06477
+TU-11,Estacin Universidad,18.4058001,-66.051711
+922,Ave. Jesus T. Pinero despues calle  Sherman,18.39818,-66.09873
+868,PR-21 antes lado opuesto calle Sandalio Enrique Leon,18.3898109,-66.0975987
+1052,Ave. Manuel Fernandez Juncos despus Blvd Romn Baldorioty de Castro,18.455415,-66.087704
+464,Ave. Borinquen antes calle  Hector Urdaneta,18.43781,-66.05594
+5003,Terminal de Bayamn,18.400858,-66.154065
+843,Calle E Antes Calle B,18.37009,-66.11364
+549,calle  Blanca Rexach despues Ave. Barbosa,18.434877,-66.044177
+943,Ave. Emiliano Pol despues despues lado opuesto calle  Pradera,18.36048,-66.07512
+325,Marginal Baldorioty de Castro frente Iglesia Metodista,18.43132,-65.9998
+TU-13,Estacin Dmenech,18.4156186,-66.0564046
+1696,Avenida Julio Andino despus calle Juan Pea Reyes,18.404625,-66.02648
+469,Ave. Manuel Fernandez Juncos antes calle  Suau,18.45146,-66.08089
+248,calle  Loiza despues calle Cacique,18.45045,-66.04238
+714,Paseo Arbona esquina calle  Dr. Diaz Bonet,18.3932,-66.07312
+156,Ave. Ponce de Leon antes calle  Mariana Bracetti,18.40641,-66.05215
+468,Ave. Manuel Fernandez Juncos esquina calle  Estado,18.45245,-66.0841
+1669,calle  24 antes Ave. Laurel PR-831,18.370534,-66.154591
+1657,Ave. Sagrado Corazon lado opuesto calle  Violeta,18.441343,-66.056301
+20,Ave. Franklin D. Roosvelt despues Ave. San Patricio,18.41058,-66.10375
+459,Ave. Borinquen esquina calle  Haydee Rexach,18.43508,-66.04595
+1047,calle  Vinyater antes calle  Halcon,18.408,-66.00824
+1651,Ave. Sagrado Corazon esquina San Antonio,18.439004,-66.059211
+1790,PR-21 antes salida Expreso PR-18,18.3907683,-66.0680792
+288,Ave. Juan P. De Leon lado opuesto calle Madrid,18.45578,-66.0833
+1544,PR-5 Lado Opuesto Calle B,18.397064,-66.15396
+1535,PR- 831 Ave. Laurel antes calle  Jacinto,18.37193,-66.15287
+1498,PR- 831Ave. Laurel despues calle  38 Sur,18.36893,-66.15707
+1291,PR-187 frente a Vacia Talega 2,18.44958,-65.90481
+682,PR-176 Ave. Victor M. Labiosa despues calle  San Javier,18.37538,-66.05393
+1039,calle  Aristies Chavier antes calle  Arturo Pasarel,18.40665,-66.02751
+882,PR-8838 Ave. Ponce de Leon esquina Ave. Jose de Diego,18.3823,-66.0673
+411,Ave. 65th Infanteria despues calle  Ayacucho,18.3946,-66.03342
+264,Ave. Juan P. De Leon antes calle Jesus Tizol,18.45152,-66.07542
+908,PR-8838 Ave. Ponce de Leon despues Ave. Jose de Diego,18.38226,-66.06718
+28,Ave. Franklin D. Roosvelt lado opuesto calle  Las America,18.41828,-66.07395
+1639,Ave. Sabana Seca antes de Mansion del Sol,18.438298,-66.19356
+1009,Bulevard Las Palmas antes calle  Picaflor,18.44782,-66.14758
+280,calle  del Tren lado opuesto calle Valdez,18.464547,-66.10344
+69,Ave. Franklin D. Roosvelt despues calle  Matadero,18.41368,-66.09443
+939,PR-199 Ave. Felisa R. Gautier esquina Ave. Caimito,18.35742,-66.08558
+171,Estacin Centro Medico despus Tte. Cesar Gonzalz,18.390905,-66.07514
+1488,PR- 8855 Ave. Bobby Cap antes lado opuesto calle  7,18.4009,-66.15068
+285,calle  del Tren esquina calle Ramon Power,18.46338,-66.09319
+986,Ave. Bulevar de Levittown antes lado opuesto calle  Magda,18.4519,-66.18415
+626,Ave. Jesus T. Pinero despues calle  13 S.O.,18.40175,-66.09182
+523,calle  Hoare esqina calle  Aurora,18.45113,-66.08127
+500,Terminal Sagrado Corazon (abordaje),18.43555,-66.06024
+17,PR-2 antes lado opuesto calle Millan,18.40613,-66.11132
+834,PR-199 Las Cumbres Despues PR-169,18.36103,-66.11371
+1653,Ave. Sagrado Corazon antes calle  Tapia,18.441595,-66.054525
+623,Ave. Jesus T. Pinero antes calle  Eucalipto,18.40125,-66.09385
+686,PR-176 Ave. Ana G. Mendez lado opuesto calle  Rhin,18.38525,-66.06122
+1044,Ave. Simon Madera lado opuesto calle  Confianza,18.41063,-66.02055
+286,calle  del Tren despues calle  5,18.4623,-66.09059
+1392,Ave. Jose Fidalgo Diaz antes calle  Isabel,18.39677,-65.96869
+1030,Ave. Jose De Diego despues calle  Ferrera,18.3972,-66.02744
+703,Ave. Americo Miranda antes calle 21 S.E.,18.40007,-66.08191
+630,Ave. Jesus T. Pinero esquina calle  25 S.E.,18.405,-66.08166
+968,Bulevard Las Palmas frente Mall,18.451,-66.14225
+122,PR-24 Ave. Ponce de Leon despues c.jon 154,18.43727,-66.11658
+451,Ave. Barbosa antes lado opuesto calle  Carolina,18.41655,-66.04307
+1393,Ave. Jose Fidalgo Diaz esquina calle  Via 45,18.3944,-65.96966
+1594,Ave. Jose de Diego esquina calle  N. Bulon,18.3879,-66.08302
+699,Ave. Jose de Diego antes calle Dorado,18.40468,-66.08768
+778,Ave. Acuario esquina calle Lesbos,18.37107,-66.03775
+1077,Avenida Simn Madera esquina Paseo 4,18.41125,-66.02069
+1306,PR-187 Antes Lado Opuesto CESCO,18.45294,-65.99417
+1278,PR-187 antes Negocio Terraza Domitila,18.44433,-65.92336
+928,calle  Parana despues calle  Wesser,18.37492,-66.06623
+766,Ave. Frontera despues Ave. Park Gardens,18.38424,-66.0363
+178,Ave. San Patricio antes calle 48 S,18.39268,-66.08895
+5017,Terminal de Lanchas Vieques (Isabel II),18.1521948,-65.443121
+1376,PR-190 despues calle  Beln Ayala,18.39782,-65.9826
+1507,Ave. Hosto lado opuesto calle  Maria Canales,18.35605,-66.16182
+270,calle  del Tren despues Ave. Fernandez Juncos,18.46159,-66.08797
+945,calle  Santa Rosa despues Ave. Emiliano Pol,18.36362,-66.07418
+838,PR-886 Ave. Santa Rosa antes Ave. Las Cumbres,18.35951,-66.1142
+708,Paseo Arbona despues Ave. Americo Miranda,18.39919,-66.07192
+191,PR-176 Ana  G. Mndez despus PR-8838 Calle Ponce de Len,18.388387,-66.061777
+541,calle  Tapia esquina Ave. Gilberto Monroig,18.44527,-66.05337
+139,calle  Las America frente a  JC Penny,18.42127,-66.0758
+512,Ave. Ashford esquina calle  Washington,18.45493,-66.06604
+840,PR-169 calle  Jose R. Carazo lado opuesto puesto Total,18.36429,-66.11147
+184,Ave. San Patricio antes calle Amarilis,18.40198,-66.09915
+860,PR-8177 calle  Santiago Iglesia despues calle 5,18.37899,-66.09748
+313,Ave. Isla Verde antes calle  Rodriguez Emma,18.44305,-66.02517
+1749,Ave. Bulevar de Levittown esquina calle  Myrna,18.45028,-66.18215
+1542,PR-8855 Ave. Bobby Cap antes lado opuesto calle Las Rosas,18.39885,-66.14503
+1382,Ave. El Comandante despues calle  232,18.4101,-65.9914
+1037,Ave. Julio Andino antes calle  Juan Pena Reyes,18.40473,-66.02673
+1031,Ave. Jose De Diego antes lado opuesto calle  Las Brisas,18.3969,-66.02482
+181,Ave. San Patricio antes calle 16 SO,18.39685,-66.09457
+465,Ave. Borinquen esquina calle  Quinones,18.43803,-66.05808
+16,PR-2 Despues Calle B,18.40468,-66.11378
+1712,Calle Santa Elena lado opuesto calle A,18.432345,-66.043161
+151,Ave. Ponce de Leon lado opuesto calle  Ruiz Belvis,18.4186,-66.0561
+82,PR-2 Antes PR-6,18.39722,-66.13794
+1106,Calle 27 Antes Calle 16,18.42693,-65.97004
+574,calle  Bolivia antes Carril Exclusivo Ave. Luis Munoz Rivera,18.42629,-66.05827
+609,calle  Ing. Manuel Domenech despues calle  Independencia,18.41526,-66.0598
+1823,Marginal PR-3 despus Carr. 857 (Parque Ecuestre),18.376339,-65.934613
+1248,Ave. Ashford antes calle  F. Krug,18.4543,-66.0624
+1309,PR-187 frente Tropimar,18.44614,-66.00103
+862,Ave. Paz Granela despues lado opuesto calle Torres Cintrn,18.38094,-66.1009
+177,Ave. San Patricio esquina calle 48 S,18.39298,-66.08712
+367,Ave. JesusM. Fragoso esquina Via 52,18.3938,-65.97356
+1732,Ave. Bobby Capo antes Ave. Comerio,18.40192,-66.15718
+761,PR-181 Expreso antes Ave. Park Garden,18.39027,-66.03105
+783,Ave. Venus antes calle  Aster,18.37495,-66.03693
+973,Ave. Comerio despues Ave. el Cao PR-165,18.45002,-66.16649
+352,Ave. Roberto Clemente despues lado opuesto calle  6,18.38914,-65.9652
+1127,Ave. Sanches Catano antes calle  17,18.39134,-65.9624
+715,Paseo Arbona despues calle  Dr. Diaz Bonet,18.39441,-66.07234
+97,Ave. Munoz Rivera antes calle  Coll Taste,18.40942,-66.0564903
+1304,PR-187 lado opusto Negocio Donde Olga,18.45879,-65.98999
+573,calle  Bolivia antes calle  Haiti,18.42653,-66.05675
+1660,Marginal 65th Infanteria frente a Cenapulo de la FE,18.397746,-65.999819
+86,PR-2 antes Ave. Ramn Luis Rivera,18.39626,-66.15671
+1760,Ave. Monserrate antes calle  B,18.4068,-65.9868
+1293,PR-187 despues Negocio Terraza Domitila,18.4444,-65.92346
+293,Ave. De Diego antes calle Antosanti,18.44677,-66.06784
+261,Ave. Juan P. De Leon antes lado opuesto calle  Hipodromo,18.44775,-66.07042
+167,PR-1 lado opuesto Ave. Ponce de Leon PR-8839,18.3932,-66.05883
+100,Ave. Munoz Rivera despues lado opuesto calle  Rodrigo de Triana,18.41921,-66.05696
+1470,Ave. Main lado opuesto calle 1,18.38845,-66.14144
+172,Calle 9 despus Calle 62 SE,18.39287,-66.07695
+398,Ave. 65th Infanteria antes calle  Jose de Diego,18.39664,-66.02348
+762,Ave. Park Gardens antes calle Circeo calle  25,18.38876,-66.03211
+1480,calle  Las America antes calle  Teniente Lavergne,18.45002,-66.04756
+510,calle  Parque antes calle  Las Maria,18.45246,-66.06376
+872,Ave. Jesus T. Pinero antes calle Teniente Cesar Luis Gonzlez,18.40761,-66.06584
+777,Ave. Acuario esquina calle Onide,18.37017,-66.03583
+634,calle  Andalucia antes calle  Alesia,18.41434,-66.07897
+1737,PR-167 Ave. Comerio antes Expreso PR-23,18.41875,-66.16363
+705,Ave. Americo Miranda antes calle 52 S.E.,18.40127,-66.0766
+1197,Ave. Roberto Clemente lado opuesto calle  81,18.39985,-65.96558
+5000,Terminal Covadonga,18.46475,-66.11059
+1069,Ave. Roberto S. Vilella antes calle  Eider,18.40474,-66.0037
+1128,Ave. Sanches Catano antes calle  23,18.3914,-65.95941
+631,Ave. Jesus T. Pinero esquina calle  41 S.E.,18.40628,-66.07757
+1085,Ave. Julio Andino despues calle  Ana Otero,18.40472,-66.02407
+557,PR-181 Expreso esquina calle  Almonte,18.3995,-66.0311
+815,PR- 177 Ave. Lomas Verdes antes calle Sauco,18.37384,-66.0882
+513,Ave. Ashford antes calle  Cervante,18.4552,-66.06863
+1754,Ave. Bulevar de Levittown esquina PSO Rio Hondo,18.44539,-66.1677
+731,Ave. Jose de Diego antes lado opuesto calle Dalmacia,18.41226,-66.08878
+107,calle  Juan Calaf antes calle Federico Acosta,18.42703,-66.07025
+TU-12,Estacin Piero,18.4108766,-66.0554684
+667,calle  Ceciliana antes PR-199 Ave. Felisa R. de Gautier,18.35815,-66.04653
+422,Bulevard de la Media Luna frente a Banco Popular,18.39445,-66.00002
+818,PR-838 Camino Alejandrino esquina calle San Jose,18.36762,-66.09338
+148,Ave. Carlos F. Chardon antes lado opuesto calle  Arterial D,18.4256,-66.06089
+865,calle  San Alfonso antes despues calle Santa Barbara,18.38747,-66.09496
+831,PR-169 despus Calle D,18.36578,-66.11121
+1694,Ave. Centro Mdico despus PR 21,18.389315,-66.074766
+503,Ave. Eduardo Conde antes lado opuesto calle  Martino,18.43955,-66.04801
+44,Ave. Juan Ponce de Leon lado opuesto calle  Villamil,18.4505,-66.07415
+1287,PR-187 Esquina PR-951,18.42958,-65.88184
+515,Ave. Ashford lado opuesto Ave. Magdalena,18.457,-66.0744
+1223,Ave. Calderon lado opuesto calle  57,18.39937,-65.95598
+362,Ave. Roberto Clemente antes calle  4,18.38603,-65.96468
+1076,Ave. Simon Madera lado opuesto calle  Alegria,18.41261,-66.02056
+294,Ave. De Diego antes Expreso Ramn Baldorioty de Castro,18.44904,-66.06635
+567,calle  Urdiales antes calle  Alcaiz,18.42038,-66.03979
+1546,PR-174 despues lado opuesto Ave. Aguas Buenas,18.38863,-66.14705
+875,Ave. Jesus de Pinero despues calle Andalucia,18.40691,-66.07484
+1689,calle Las Palmas antes calle Ernesto Cerra,18.448382,-66.08018
+724,Ave. Americo Miranda esquina calle 13 S.E.,18.39991,-66.0828
+30,Ave. Franklin D. Roosvelt esquina Ave. Hosto,18.42175,-66.06432
+659,calle  Ceciliana antes calle  Azucena,18.36004,-66.04684
+658,calle  Ceciliana despues PR-199 Ave. Felisa R. Gautier,18.35832,-66.04632
+1112,calle  Lerida antes calle  Galicia,18.43109,-65.97929
+316,PR-37 antes PR-187 (Transit Center Isla Verde),18.441812,-66.01522
+281,calle del Tren antes calle San Andrea,18.46419,-66.10187
+5016,Terminal de Lanchas Culebra,18.301558,-65.302521
+239,Ave. Isla Verde despues calle  Diaz Way,18.44247,-66.0187
+406,Ave. Barbosa antes calle  Parque,18.40001,-66.04361
+397,Ave. 65th Infanteria antes calle  7A,18.39689,-66.02159
+504,Ave. Eduardo Conde antes calle  Buena Ventura,18.4403,-66.04969
+317,Avenida Los Gobernadores antes calle Diazway,18.44005,-66.01842
+1830,Carr. 188 despus Carr. 3 (Av. 65th Infantera) ,18.380022,-65.884922
+123,calle  Wilson lado opuesto calle  Caparra,18.43978,-66.1176
+1557,Ave. Magnolia despues salida Expreso Rio Hondo PR-5,18.36928,-66.1661
+1537,PR- 831Ave. Laurel antes Ave.  Javier A. Mendez,18.37439,-66.14948
+14,PR-2 antes calle  Driver Ramn Mimoso,18.40108,-66.11936
+617,Ave. Jesus T. Pinero antes calle  Argel,18.40682,-66.07664
+295,Ave. De Diego Despues Lado Opuesto Calle Estrella,18.45093,-66.0649
+811,PR-8177 calle  Santiago Iglesia lado opuesto Sector Yambele,18.37957,-66.09926
+221,Marginal Baldorioty de Castro despues Ave. Iturregui,18.4228,-65.98884
+666,calle  Campanilla antes calle  Ceciliana,18.35981,-66.04609
+828,Calle B Despues Calle 11,18.37121,-66.11397
+1483,Ave. MCleary despues calle  Santa Cecilia,18.45229,-66.05466
+535,Ave. Ashford antes lado opuesto calle  Nain,18.45474,-66.0654
+1099,Ave. Jorge V. Sein  antes calle  Cadiz,18.42602,-65.98564
+18,PR-2 despues lado opuesto calle Millan,18.40699,-66.1098
+1388,Ave. Jose Fidalgo Diaz esquinq calle  Via 24,18.4031,-65.96769
+1264,PR-187 Ave. Boca de Cangrejo despues CESCO,18.4523,-65.99393
+1034,Ave. Simon Madera antes calle  28,18.40335,-66.0188
+377,Marginal Ave. Roberto S. Vilella despues calle  Galicia,18.41915,-65.97848
+249,calle  Loiza esquina calle Soldado Cruz,18.449494,-66.044051
+1102,Ave. Jorge V. Sein  antes calle  Galicia,18.42707,-65.97916
+692,Ave. Luis Vigoreaux esquina Ave. Jesus T. Pinero,18.39315,-66.10553
+1769,PR-181 frente a Residencia,18.444163,-65.919752
+1681,Ave. Lomas Verdes despues calle  25,18.367537,-66.1616
+637,calle  Ing. Manuel Domenech antes Ave. Hosto,18.41442,-66.06222
+982,Ave. Bulevar de Levittown lado opuesto Ave. Bulevard Monroig,18.44595,-66.17572
+861,PR-8177 calle  Santiago Iglesia frente Sector Yambele,18.37969,-66.09918
+346,Ave. Sanches Osorio despues lado opuesto calle  Milagros,18.3985,-65.97804
+51,Ave. Juan Ponce de Leon antes calle  Mayor,18.44146,-66.06258
+78,PR-2 antes calle  Tintillo,18.39941,-66.12214
+476,Ave. Manuel Fernandez Juncos esquina calle  San Jorge,18.4419,-66.06456
+321,calle  Luna esquina calle  Astro,18.42943,-66.01007
+644,PR-176 Ave. Victor M. Labiosa antes calle  Tejas,18.37541,-66.05417
+1042,calle  Aristies Chavier antes Ave. Simon Madera,18.40684,-66.02034
+84,PR-2 antes calle  Estevan Padilla,18.39568,-66.14824
+879,Ave. Jesus T. Pinero antes Ave. Hostos,18.40749,-66.05997
+725,Ave. Americo Miranda antes calle 1 S.E.,18.39929,-66.08475
+124,calle  Wilson esquina Ave. Nereidas,18.44173,-66.11841
+993,Ave. Dr. Alvarez Chanca antes calle  Dr. Pedro  Goyco,18.44214,-66.18166
+1780,Calle Maria Isabel despes Calle Jupiter,18.447102,-66.038895
+1593,calle  del Tren esquina calle  Tadeo Rivera (Saliendo de San Juan),18.46397,-66.0985
+341,Ave. Snchez Osorio lado opuesto calle 120,18.4105,-65.97759
+231,calle  Luna esquina calle Cosmo,18.42932,-66.01338
+1073,calle  Zurna esquina calle  Vinyater,18.40635,-66.01097
+649,Ave. Winston Churchill despues de calle  Parana,18.36944,-66.06618
+297,calle  Loiza esquina calle Taft,18.45167,-66.06111
+563,calle  Flanders antes calle  Turia,18.41831,-66.03363
+307,Ave. Isla Verde despues lado opuesto calle Inga,18.451,-66.03889
+1484,Ave. MCleary antes calle  Yardley Place,18.45259,-66.05716
+109,calle  Las America despues calle Juan Calaf,18.4238,-66.07734
+TU-9,Estacin Cupey,18.390528,-66.063108
+1521,Ave. Irlanda despues lado opuesto calle  Catalua,18.35745,-66.15234
+1263,PR-187 Ave. Boca de Cangrejo antes CESCO,18.44866,-65.99528
+1779,PR-156 before Hwy 52,18.2346231,-66.0419213
+269,Ave. Juan P. De Leon lado opuesto calle Olimpo,18.4572,-66.08578
+485,Ave. Borinquen antes calle  Lutz,18.43517,-66.04731
+1655,Marginal Baldorioty de Castro frente a Norte Shopping Center,18.447463,-66.051246
+598,Ave. Barbosa esquina calle  Robles,18.40009,-66.04332
+1765,PR-24 Ave. Ponce de Len esquina Jos de Diego,18.43805,-66.11697
+1664,PR-174 despues UPR Bayamon (hacia Santa Juanita),18.372509,-66.142319
+333,Ave. El Comandante  despues lado opuesto calle  538,18.41606,-65.993
+120,PR-24 Ave. Ponce de Leon despues calle  Ramos Antonini,18.43145,-66.11423
+1755,Ave. Roberto Clemente despues calle  401,18.408508,-65.965308
+804,PR-21 antes calle  San Alfonso,18.39013,-66.09538
+693,Ave. Jesus T. Pinero despues Ave. Luis Vigoreuaux,18.39369,-66.10429
+TU-4,Estacin Torrimar,18.39186,-66.11908
+27,Ave. Franklin D. Roosvelt despues lado opuesto calle  Nemecio Canales,18.41697,-66.07678
+212,PR-21 antes lado opuesto Calle 2,18.39038,-66.06879
+1687,Ave. Isla Verde frente al Cementerio,18.44543,-66.032375
+5013,Terminal de Lancha San Juan,18.463051,-66.113122
+322,calle  Luna antes calle  Tauro,18.42931,-66.0081
+41,Ave. Manuel Fernandez Juncos antes calle Hipodromo,18.44652,-66.0724
+103,Ave. Chardon antes Ave. Arterial Hosto,18.42543,-66.06195
+698,Ave. Jose de Diego antes calle Dunas,18.4075,-66.08866
+292,Ave. Juan Ponce de Leon antes calle  Condado,18.4513,-66.07532
+318,Ave. Laguna antes calle  Acuario,18.43128,-66.01534
+1625,Calle Parana despues calle Guadalquivir,18.379454,-66.064117
+185,Ave. San Patricio antes calle Palm Cir,18.40519,-66.10133
+38,Ave. Manuel Fernandez Juncos despues calle  San Jorge,18.44202,-66.06446
+965,Ave. Las Nereidas despues lado opuesto calle  Maragon,18.44857,-66.13648
+392,Ave. 65th Infanteria antes calle  Ruiseor,18.39733,-66.00644
+1496,PR-831 Ave. Laurel despues calle  Jacinto,18.372284,-66.15271
+26,Ave. Franklin D. Roosvelt despues calle  Andalucia,18.4158,-66.07926
+175,calle 54 SE antes Ave. Jose de Diego,18.39337,-66.08307
+1746,Ave. del Lago despues esquina calle  6a,18.45315,-66.188038
+1812,Carr. 188 esquina calle12,18.394444,-65.888046
+271,calle  del Tren esquina calle 5,18.46232,-66.09018
+421,Bulevard de la Media Luna despues Ave. 65th,18.39608,-66.00037
+218,Ave. Luis Munoz Rivera antes Ave. Universidad,18.40285,-66.05625
+1281,PR-187 frente a Vacia Talega 2,18.45018,-65.90448
+989,Ave. del Lago antes Ave. Lago la Plata,18.44992,-66.18872
+1621,PR-874 frente a Escuela de Bellas Arte,18.38431,-65.954175
+663,calle  Monte Britton antes calle  Gallegos,18.36472,-66.04475
+419,Ave. 65th Infanteria esquina PR-849,18.39704,-66.00585
+1017,Ave. Las Nereidas lado opuesto calle  Dr. Ease Ocean,18.44262,-66.12878
+99,Ave. Munoz Rivera despues calle  Guayama,18.41705,-66.05672
+417,Ave. 65th Infanteria despues Ave. Monte Carlos,18.39686,-66.01252
+672,Ave. Winston Churchill antes lado opuesto calle  Gustavo Becquer,18.36276,-66.05628
+423,Ave. De Diego despues Bulevard de la Media Luna,18.39222,-65.99891
+1203,Ave. Sanches Catano antes calle  31,18.39173,-65.955
+1731,PR-167 Ave. Comerio esquina calle  24,18.40403,-66.16006
+791,Ave. Frontera esquina calle Jijona,18.38226,-66.02998
+1750,Ave. Bulevar de Levittown esquina calle  Luisa,18.44879,-66.1801
+1229,Ave. Monserrate antes Ave. Roberto Clemente,18.40634,-65.96541
+447,Ave. Barbosa despues lado opuesto Ave. Gandara,18.40275,-66.04335
+947,calle  Santa Rosa esquina calle San Bernardino,18.36652,-66.07614
+1087,Ave. Simon Madera antes calle  Granados,18.40281,-66.01883
+80,PR-2 frente Dealer Toyota,18.3993,-66.13038
+1145,Marginal Baldorioty de Castro antes calle Colton,18.446694,-66.048318
+1033,Ave. Simon Madera esquina calle  16,18.40048,-66.0183
+1645,calle  Eloy Hernandez lado opuesto calle  44,18.393261,-65.957758
+488,Ave. Barbosa lado opuesto calle  Villa Real,18.43119,-66.04525
+TU-16,Estacin Sagrado Corazn,18.4367217,-66.060693
+1764,Calle Wilson esquina calle Amparo,18.4404,-66.11795
+964,Ave. Las Nereidas antes calle  Parque,18.44678,-66.13502
+830,Calle D Antes PR-169,18.36729,-66.11126
+1638,Ave. Anacleto Ortiz / Terminal Vehiculos Publicos,18.439507,-66.195857
+871,Ave. Jesus de Pinero antes calle Isabel la Catlica,18.40775,-66.06047
+1019,Ave. Las Nereidas antes calle  Destino,18.4412,-66.1239
+1735,PR-167 Ave. Comerio lado opuesto Mall Plaza Del Parque,18.41259,-66.16028
+765,Ave. Park Gardens despues calle Maracaibo calle  8,18.3852,-66.03731
+937,PR-1 frente calle  OniX,18.36282,-66.08534
+304,calle  Loiza antes lado opuesto calle Soldado Cruz,18.44925,-66.04429
+1251,Parada Autobuses Estacin Centro Mdico,18.39126,-66.07499
+1619,PR-874 frente al Doctor Hospital San Fernando,18.380358,-65.956011
+1805,Carr. 188 antes Farmacutica AstraZeneca,18.382645,-65.885716
+283,calle  del Tren esquina calle Matias Ledesma,18.46388,-66.09717
+820,Ave. Washingtown  despues calle Lincoln,18.36878,-66.09715
+39,Ave. Manuel Fernandez Juncos antes calle Victor Lopez,18.443,-66.06673
+1107,Calle 25 Despues Calle 27,18.4297,-65.97087
+1022,Ave. Jose V. Caro frente Terminal Jet Blue,18.43617,-66.00495
+1428,Ave. Main esquina calle  Boulevard,18.3937,-66.1431
+837,calle Cecilia Urbina frente al Correo,18.35592,-66.112953
+514,Ave. Ashford antes calle  Condado,18.45595,-66.07127
+1766, PR-24 Ave. Ponce de Len despus calle Ernesto Ramos Antonini,18.43075,-66.11403
+1224,Ave. Calderon antes calle  2,18.40109,-65.95744
+1472,Ave. Main antes calle 17,18.39164,-66.14174
+1576,PR-174  antes Ave. Aguas Buenas,18.38865,-66.1469
+1389,Ave. Jose Fidalgo Diaz esquina calle  Via 25,18.40183,-65.96691
+1742,Ave. Dr. Alvarez Chanca lado opuesto calle  Dr. Pedro Goyco,18.44228,-66.1816
+403,Ave. 65th Infanteria antes calle  Mximo Alomar,18.395,-66.04054
+1400,Ave. Sur despues PR-8,18.39434,-65.99186
+50,Ave. Juan Ponce de Leon  esquina Ave. Fidalgo Diaz,18.44327,-66.06475
+960,Ave. Las Nereidas lado opuesto calle  Olivio,18.44168,-66.1257
+289,Ave. Juan P. De Leon antes lado opuesto calle Waymouth,18.4549,-66.0814
+1386,Ave. Moserrate lado opuesto La Ferreteria,18.40615,-65.97023
+902,Ave. Jose de Diego despues calle  Tulipan,18.38502,-66.08152
+222,Marginal Baldorioty de Castro lado opuesto Iglesia Fuente Agua Viva,18.42497,-65.98922
+610,calle  Ing. Manuel Domenech despues calle  Arq. Jose G. Barbosa,18.41458,-66.0621
+143,calle  Juan Calaf esquina calle  Teniente Cesar Luis Acosta,18.427272,-66.068948
+533,Ave. Magdalena esquina calle  Cervante,18.45418,-66.0695
+90,Ave. Bobby Capo antes calle  Degetau,18.40175,-66.15728
+1811,Carr. 188 esquina calle Azucena,18.400797,-65.889262
+1684,Ave. Lomas Verdes esquina calle  24,18.372331,-66.156426
+298,calle  Loiza antes calle Jefferson,18.4514,-66.05902
+1081,calle  Aristies Chavier despues JesusM. Muoz,18.40686,-66.02343
+1084,calle  Juan Pena Reyes esqina calle  Julio calle  Artiaga,18.40535,-66.02776
+414,Ave. 65th Infanteria antes calle  7A,18.39652,-66.02263
+1720,PR-8838 Ave. Ponce de Leon despues lado opuesto calle  Parana,18.38735,-66.06345
+424,Ave. Roberto S. Vilella despues calle  Felix de Azar,18.40933,-66.00052
+537,calle  Parque despues lado opuesto calle  Las Maria,18.45247,-66.06385
+673,Ave. Winston Churchill antes lado opuesto calle  Eduardo D'ors,18.36393,-66.05794
+354,calle  Jose Severo Quinonez antes calle  Pablo Gonzalez,18.38489,-65.9632
+134,PR-165 despues de Buchanan PR-28,18.42398,-66.11141
+61,Ave. Franklin D. Roosvelt despues calle  Soldado Rafael Llamar Guerra,18.42116,-66.06831
+1283,PR-187 sector Los Frailes,18.44621,-65.89473
+1205,Ave. Sanches Catano antes calle  Fernandez Juncos PR-874,18.39155,-65.95276
+473,Ave. Manuel Fernandez Juncos despues Hipodromo,18.44622,-66.07225
+1676,Ave. Lomas Verdes antes calle  20,18.368946,-66.16035
+1611,Ave. Sur lado opuesto al Fondo,18.39654,-65.990685
+1728,PR-167 Ave. Comerio esquina calle  Rio Bayamon,18.41798,-66.1636
+344,Ave. Sanchez Osorio despues lado opuesto Via 3,18.40336,-65.97786
+836,calle  cecilia Urbina antes Ave. Santa Rosa PR-837,18.35843,-66.11595
+409,Ave. 65th Infanteria esquina calle  7,18.39457,-66.03813
+1522,Ave. Irlanda antes Ave. Minillas PR-831,18.35808,-66.15431
+887,Ave. Jose de Diego antes lado opuesto calle  Tulipan,18.38533,-66.08191
+1744,Ave. Dr. Alvarez Chanca lado opuesto Dr. Jose Sabater,18.4451,-66.1847
+1745,Ave. Dr. Alvarez Chanca  antes Ave. del Lagos,18.44943,-66.18825
+365,Ave. Sanchez Castao antes Ave. Fragozo,18.39138,-65.96912
+448,Ave. Barbosa lado opuesto calle  2,18.40583,-66.04366
+405,Ave. Gandara antes Ave. Barbosa,18.40174,-66.04421
+957,Ave. Las Nereidas antes lado opuesto calle Santa Rosa,18.44294,-66.11667
+233,calle  Cosmo antes calle Luna,18.42993,-66.01388
+363,Ave. Roberto Clemente antes calle  6,18.38909,-65.96505
+159,Ave. Gandara esquina calle  Brumbaugh,18.40103,-66.05077
+1788,Ave. Gurabo despus PR-1,18.23806,-66.03456
+165,Ave. Luis Munoz Rivera despues lado opuesto calle  Margarita,18.39886,-66.05614
+1512,PR- 831 Ave. Minillas antes Ave. Irlanda,18.35812,-66.1549
+204,Ave. San Patricio despues calle 48 S,18.39258,-66.0885
+320,calle  Luna esquina calle  Andromeda,18.42923,-66.01328
+746,Estacion Martinez Nadal (Abordaje/Descenso),18.39097,-66.10177
+1101,Ave. Jorge V. Sein  antes calle  Caceres,18.42675,-65.98219
+760,PR-181 Expreso antes calle  Antonio Valcarcel,18.39587,-66.03151
+1088,Ave. Simon Madera despues lado opuesto calle  16,18.40042,-66.01844
+769,Ave. Frontera antes calle  Cantizales,18.38182,-66.02787
+1379,PR-190 antes Ave. Monserrate,18.40597,-65.98473
+1740,PR-167 Ave. Comerio despues Urb Quinta de San Ramn,18.4308,-66.16558
+1310,PR-187 2da Entrada Balneario Carolina,18.44477,-66.00446
+1610,Ave. 65th Infanteria frente al Hospital Doctor Federico Trilla,18.387927,-65.972552
+1717,Carretera PR-174 despus calle A,18.38617,-66.14542
+885,Ave. Jose de Diego antes lado opuesto calle  2,18.38325,-66.07369
+1561,Calle 10 Esquina Calle 21,18.37424,-66.17026
+1520,Ave. Irlanda antes lado opuesto calle  Catalua,18.35621,-66.151
+795,Ave. Park Gardens antes lado opuesto calle  King's Canyon calle  9,18.38696,-66.03637
+1296,PR-187 lado opusto Negocio Social Place,18.4502,-65.95538
+874,Ave. Jesus de Pinero antes calle Andalucia,18.40708,-66.07533
+57,Ave. Franklin D. Roosvelt antes Ave. Luis Munoz Rivera (Transit Center),18.42387,-66.05773
+115,PR-165 lado opuesto Centro de Distribucion Amelia,18.41837,-66.10989
+1768,Blev. St. Thomas despues Ave. Fernandez Juncos (hacia aeropuerto LMM),18.456693,-66.08803
+1237,Calle 435 esquina Calle 517,18.413598,-65.95723
+570,calle  Quisquella antes lado opuesto calle  America,18.42715,-66.05075
+TU-15,Estacin Hato Rey,18.429409,-66.0602321
+1021,Ave. Jose V. Caro frente Buget Car Rental,18.43665,-66.0097
+685,PR-176 Ave. Ana G. Mendez lado opuesto AAA Concordia,18.38328,-66.05715
+492,Ave. Barbosa despues calle  Francia,18.42212,-66.04436
+1311,PR-187 frente Hotel Marriot,18.44269,-66.00961
+1378,PR-190 Lado Opuesto Calle Bultron,18.40353,-65.98396
+368,Ave. JesusM. Fragoso antes Via 56,18.39508,-65.97551
+728,Ave. Jose de Diego esquina calle Catalua,18.40446,-66.08747
+399,Ave. 65th Infanteria antes calle  Juan P. Reyes,18.39612,-66.02616
+1051,calle  Eider antes calle  Ave. Roberto S. Vilella,18.40442,-66.0047
+1124,Ave. Moserrate antes calle  209,18.4065,-65.981175
+1673,Ave. Lomas Verdes lado opuesto calle  Jacinto,18.374087,-66.15532
+876,Ave. Jesus de Pinero frente Condominio Las Amrica,18.40706,-66.07326
+1776,PR-33 - Gatsby,18.23553,-66.03777
+823,Ave. Esmeralda despues calle 22,18.37215,-66.10435
+1202,Ave. Sanches Catano despues lado opuesto calle  40,18.39165,-65.95617
+931,PR-177 Ave. Lomas Verdes antes PR-8838,18.36949,-66.07309
+452,Ave. Barbosa despues calle  Sicilia,18.41975,-66.04363
+425,Ave. Roberto S. Vilella esquina calle  263,18.41171,-65.99888
+299,calle  Loiza antes calle Aponte,18.45119,-66.0575
+1206,PR- 874 calle  Fernandez Juncos esquina calle  33,18.38956,-65.95263
+427,Ave. Roberto S. Vilella despues lado opuesto calle  258,18.4148,-65.9939
+1806,Carr. 188 despus calle Los Tubos,18.389969,-65.887213
+536,calle  Parque lado opuesto calle  Maribel,18.45409,-66.06351
+1781,Calle Maria Isabel esquina Calle Flor Antillana,18.447754,-66.040397
+864,Ave. Paz Granela antes lado opuesto calle Sandalio Enrique Leon,18.3867,-66.09728
+987,Ave. Bulevar de Levittown antes calle  Paso Claro,18.45435,-66.187
+1810,Carr. 188 esquina calle San Patricio (Ricky Martn Fundacin),18.425561,-65.880943
+1199,Ave. Roberto Clemente despues calle  73,18.39593,-65.96575
+951,calle  Parana antes calle  Wesser,18.3747,-66.06618
+287,Carril Exclusivo Avenida Juan Ponce de Len despus calle Olimpo,18.45694,-66.08579
+1234,Calle 419 antes calle 432,18.41134,-65.96072
+278,calle  del Tren frente Estacionamiento Veterano Puertorriqueno,18.46523,-66.10555
+712,Paseo Arbona esquina Paseo Barbosa,18.39335,-66.07526
+1473,Ave. Main lado opuesto Ave. Aguas Buenas,18.3939,-66.14301
+265,Ave. Juan P. De Leon esquina calle Runcabado,18.45242,-66.07685
+1818,Calle Palmer frente Esc. Antonio R. Barcelo,18.378259,-65.903752
+881,PR-8838 Ave. Ponce de Leon lado opuesto Ordit kitchen,18.38495,-66.06527
+1774,Calle Federico Costas esquina Ave. Chardon,18.42358,-66.0705
+274,calle  del Tren despues calle Matias Ledesma,18.463977,-66.096849
+230,calle  Luna esquina calle Astral,18.42954,-66.01025
+764,Ave. Park Gardens esquina calle King's Canyon calle  9,18.3872,-66.03629
+1491,PR-174 antes Ave. Laurel PR-831,18.37764,-66.14383
+847,Calle A Esquina Calle D,18.37304,-66.1107
+408,Ave. 65th Infanteria esquina calle  3,18.39479,-66.04128
+85,PR-2 Antes Calle A,18.39582,-66.14994
+582,calle  Urdiales antes lado opuesto calle  Bravante,18.42165,-66.03744
+1753,Ave. Bulevar de Levittown esquina calle  Tulipan,18.4453,-66.1728
+77,PR-2 despues calle  Robles,18.39995,-66.12093
+1836,Ave. Juan P. De Len despus calle Elisa Golberg,18.453745,-66.079115
+119,PR- 24 Ave. Ponce de Leon antes calle  Santa Rosa de Lima,18.42906,-66.11325
+160,Ave. Gandara antes calle  Ferrocarril,18.40123,-66.04878
+1835,Avenida Blvr. Las Palmas lado opuesto Urb. La Maria,18.448564,-66.143661
+647,PR-177 Ave. Lomas Verdes despues calle  Ter,18.37138,-66.06329
+1783,Coliseo Roberto Clemente,18.416974,-66.075654
+104,Ave. Arterial Hosto despues Ave. Chardon,18.42572,-66.06398
+1826,Marginal PR-3 lado opuesto Centro Judicial de Carolina,18.3754,-65.947152
+584,calle  Flanders esquina calle  Belmonte,18.42055,-66.03413
+1023,Ave. Jose V. Caro frente Terminal American Airlines,18.43811,-66.00452
+853,Ave. Washington despues calle Bilbao,18.36729,-66.09605
+1595,Ave. Jose de Diego lado opuesto calle  N. Bulon,18.387466,-66.082785
+817,PR-838 Camino Alejandrino antes calle Maria Teresa,18.36798,-66.09103
+312,Ave. Isla Verde despues calle  6,18.44349,-66.02675
+81,PR-2 antes calle  San Jose,18.39909,-66.13242
+1289,PR-187 lado opuesto sector Los Frailes,18.44633,-65.89473
+197,Ave. San Patricio antes calle Jacinto Galib,18.4042,-66.10079
+1298,PR-187 lado opuesto Kioskos Nuevos,18.45295,-65.96661
+1198,Ave. Roberto Clemente lado opuesto calle  78,18.39815,-65.96581
+1757,Ave. Jose Fidalgo Diaz esquina Ave. South Main,18.41345,-65.9671
+199,Ave. San Patricio despues calle Adams,18.39975,-66.0977
+1801,PR-3 esquina Carr. 9959,18.37892,-65.890758
+137,PR-165 lado opuesto Calle 2,18.41482,-66.10655
+1558,Ave. Magnolia antes lado opuesto calle  16,18.37065,-66.16773
+534,Ave. Magdalena antes calle  Manual Rodriguez Serra,18.4544,-66.06749
+1821,Marginal PR-3 despus calle Darsena,18.377458,-65.927293
+1259,PR-187 lado opuesto Hotel Marriot,18.44242,-66.00952
+116,PR-165 antes calle  Francisco Goya,18.42344,-66.11088
+1401,Ave. Sur antes Ave. 65th Infanteria,18.39684,-65.99065
+1292,Carretera PR-187 Km 12 Hm 9,18.44493,-65.91441
+407,Ave. Barbosa antes Ave. 65th Infanteria,18.39694,-66.04333
+720,Ave. Americo Miranda lado opuesto calle  56 S.E.,18.40098,-66.07542
+1280,PR-187 Km 13 Hm 6,18.44636,-65.90835
+475,Ave. Manuel Fernandez Juncos antes calle  Victor Lopez,18.44315,-66.06744
+953,calle  Parana antes calle  Guadalquivir,18.37959,-66.06395
+418,Ave. 65th Infanteria lado opuesto calle  Yaboa Real,18.39696,-66.00893
+1429,Ave. Main despues calle  17,18.39164,-66.14189
+926,calle  Parana esquina calle  Gerona,18.38104,-66.06379
+978,Ave. Sabana Seca antes calle  Jose de Diego,18.43765,-66.17228
+517,Ave. Ashford frente estacionamiento,18.46036,-66.07944
+759,Ave. Barbosa antes Ave. Jose De Diego,18.39803,-66.04332
+66,Ave. Franklin D. Roosvelt antes esquina calle 7 N.E.,18.4141,-66.0848
+789,Expreso Trujillo Alto (PR-181) despues Carretera 846 (PR-846),18.38011,-66.02533
+146,Ave. Arterial Hosto antes Ave. Carlos F. Chardon,18.42581,-66.06427
+497,Ave. Barbosa despues lado opuesto calle  Cruz,18.41026,-66.04395
+984,Ave. Bulevar de Levittown lado opuesto calle  Mirna,18.45009,-66.18165
+334,Ave. Roberto S. Vilella despues Ave. El Comandate,18.41516,-65.99241
+839,PR-169 calle  Jose R. Carazo lado opuesto calle  Parque de los Nios,18.36231,-66.11121
+702,Ave. Americo Miranda esquina calle 1 S.E.,18.39903,-66.0851
+1548,Ave. Lomas Verdes lado opuesto calle  Almacigo,18.38314,-66.14393
+46,Ave. Juan Ponce de Leon antes calle  Lloveras,18.44745,-66.07026
+266,Ave. Juan P. De Leon antes calle Monserrate,18.4531,-66.07813
+1539,PR-831 Ave. Laurel antes PR-174,18.37695,-66.1443
+267,Ave. Juan P. De Leon antes calle Trigo,18.45501,-66.08129
+1273,PR-187 frente Negocios Nuevos,18.45284,-65.96646
+4,PR-2 antes salida Expreso Rio Hondo,18.39597,-66.15566
+866,calle  San Alfonso lado opuesto calle Fernando Gomz Acosta,18.38956,-66.09474
+89,Ave. Comerio despues calle  Betance,18.40028,-66.15866
+675,Ave. Winston Churchill antes lado opuesto calle  Jose Zorrilla,18.36643,-66.06179
+361,calle  Jose Severo Quinonez lado opuesto calle  Pablo Gonzalez,18.38511,-65.96256
+254,calle  Loiza esquina calle Family Court,18.45167,-66.06014
+905,Ave. Jose de Diego antes calle  San Guilermo,18.38361,-66.07285
+995,Ave. Sabana Seca antes Ave. Los Dominicos,18.43751,-66.17973
+217,Ave. Luis Munoz Rivera despues calle Borinquen,18.40068,-66.05614
+163,Ave. Luis Munoz Rivera antes Ave. Universidad,18.40359,-66.05657
+1644,PR-8 Ramal despues Ave. Iturregui,18.411,-66.01055
+327,Marginal Baldorioty de Castro frente Enterprice,18.43056,-65.996734
+568,calle  Urdiales antes calle  Sicilia,18.41891,-66.04098
+245,Ave. Isla Verde antes lado opuesto calle  Jupiter,18.44871,-66.03676
+1668,calle  24 lado opuestol Hospital Regional,18.367916,-66.152291
+676,Ave. Winston Churchill despues calle  Jajome,18.36786,-66.06387
+1276,PR-187 lado opuesto Kiosko 22 Enero,18.44619,-65.93843
+518,Ave. Ashford antes puente Los Hermanos,18.46082,-66.082
+11,PR-2 esquina calle  Colectora Central,18.39908,-66.12735
+1239,calle  435 esquina antes Ave. Roberto S. Vilella,18.41876,-65.95738
+1609,Ave. 65th Infanteria frente CMS Clinica Medical Service,18.383204,-65.96622
+5004,Terminal de Piero,18.410245,-66.055296
+688,Avenida Ponce de Len despus PR-176,18.38979,-66.06126
+592,PR-181 Expreso Trujillo Alto esquina calle  Almonte,18.39995,-66.03147
+621,Ave. Jesus T. Pinero antes calle  Escorial,18.40252,-66.09031
+1290,PR-187 frente Negocio Aqui me quedo,18.44789,-65.89655
+1268,PR-187 antes Restauran Carmin,18.4577,-65.98641
+1734,PR167 Ave. Comerio esquina calle  81,18.40827,-66.15895
+1221,Ave. Inocencio Cruz antes Ave. Calderon,18.39602,-65.95495
+539,calle  Tapia antes Marginal Baldorioty de Castro,18.44778,-66.05288
+1477,Ave. MCleary antes calle  Rampla del Admirantes,18.45166,-66.051406
+813,PR-8177 calle  Santiago Iglesia antes lado opuesto calle San Ignacio,18.37729,-66.0948
+1730,PR-167 Ave. Comerio frente Hotel Haytt,18.40827,-66.15938
+516,Ave. Ashford lado opuesto calle  Barranquitas,18.45864,-66.0764
+1702,Ave. Las Cumbre esquina calle  Guamani,18.365584,-66.01862
+1025,Ave. Mayaguez despues Ave. Juan Ponce de Leon,18.41196,-66.0536
+1799,Calle Palmer frente calle Eusebio Iturrino,18.380394,-65.8982
+1723,Avenida Bulevard de Levittown despus calle Alondra,18.44555,-66.1681
+201,Ave. San Patricio antes calle 31 SO,18.39699,-66.09499
+1674,Ave. Lomas Verdes despues calle  24,18.37237,-66.156686
+670,PR-176 Ave. Victor M. Labiosa despues  lado opuesto calle  Pio Baroja,18.3595,-66.05395
+436,Ave. Manuel Fernandez Juncos antes calle  Monserrate,18.45041,-66.07829
+1751,Ave. Bulevar de Levittown lado opuesto Ave. Dos Palmas,18.4477,-66.17855
+633,calle  Andalucia antes lado opuesto Alpes,18.41019,-66.07694
+1048,calle  Vinyater antes calle  Zurna,18.4065,-66.0105
+1630,Ave. Juan Ponce de Leon antes Ave. de Diego,18.445635,-66.06759
+643,PR-176 Ana G. Mendez antes calle  Ohio,18.37985,-66.05582
+380,Ave. Roberto S. Vilella antes calle  246,18.4158,-65.99001
+1403,Ave. 65th Infantera frente gasolinera Toral,18.39662,-65.98525
+235,calle  Cruz del Sur antes calle Astral,18.4271,-66.01092
+1097,Ave. Barbosa anteas Ave. Juan Ponce de Leon,18.41211,-66.0537
+825,calle A frente Los Jardines Shopping Center,18.37317,-66.10986
+654,Ave. Winston Churchill antes Ave. Victor M. Labiosa PR-176,18.36131,-66.05479
+1432,calle  Boundary esquina calle  18,18.38621,-66.144
+1272,PR-187 lado opuesto Terraplan,18.45451,-65.9714
+930,PR-177 Ave. Lomas Verdes antes calle  Amarillo,18.37203,-66.06735
+1399,Ave. De Diego esquina PR-8,18.39336,-65.99414
+131,PR-24 Ave. Ponce de Leon despues calle  Celso Barbosa,18.43379,-66.11527
+5005,Terminal de Catao,18.443462,-66.116166
+446,Ave. De Diego antes Bulevard de la Media Luna,18.3924,-65.99891
+229,calle  Luna antes calle Aries,18.42941,-66.00811
+36,Ave. Luis Munoz Rivera antes calle  Haydee Rexach,18.43577,-66.06038
+1665,PR-831 Ave. Minillas antes calle  Laredo PR-199 Gasolina Shell,18.361802,-66.155011
+671,Ave. Winston Churchill despues Ave. Victor M. Labiosa PR-176,18.36139,-66.05449
+129,calle  Wilson lado opuesto calle  Atalaya,18.43909,-66.11743
+478,Ave. Manuel Fernandez Juncos despues calle  Jordan,18.43884,-66.0615
+768,Ave. Frontera antes lado opuesto calle Jijona,18.38237,-66.0304
+935,PR-177 Marginal Ave. Lomas Verdes antes Residencial Alejandrino,18.3688,-66.08365
+796,Ave. Park Gardens lado opuesto calle  Morro,18.38801,-66.03415
+1110,Calle 2 Antes Lado Opuesto Calle 7,18.43191,-65.97527
+347,Ave. JesusM. Fragoso despues lado opuesto Via 56,18.39533,-65.97617
+279,calle  La Marina frente Departamento de Hacienda,18.46401,-66.10957
+328,Marginal Baldorioty de Castro frente Condominio Intersuite,18.4296,-65.99349
+1089,Ave. Simon Madera antes Ave. 65th Infanteria,18.39796,-66.01798
+1705,PR-846 despues calle  Al,18.370432,-66.025192
+1738,PR-167 Ave. Comerio antes lado opuesto calle  Rio Espiritu Santo Sur,18.42245,-66.16423
+1208,PR- 874 calle  Fernandez Juncos despues calle  33,18.38956,-65.9525
+525,calle  Roosvelt despues calle  Cerra,18.44656,-66.08278
+1467,PR- 177 Ave. Lomas Verdes despues calle  24,18.383065,-66.13967
+207,calle  54 SE despues Ave. Jose de Diego,18.39321,-66.08321
+588,calle  Riaza antes calle  Jerusalem,18.41261,-66.03315
+950,calle  Parana esquina calle  Saluen,18.37284,-66.06653
+988,Ave. del Lago lado opuesto calle  6A,18.45295,-66.18824
+1100,Ave. Jorge V. Sein  antes calle  Valencia,18.42655,-65.98328
+1295,PR-187 antes Kiosko 22 Enero,18.44618,-65.93815
+1771,Terminal Cupey,18.39035,-66.06373
+1833,Carr. 188  frenteFamcoop - Supermarket,18.397502,-65.888249
+1659,Marginal 65th Infanteria frente a Charlie Boy,18.398102,-65.997357
+1095,Ave. Barbosa antes calle  Francia,18.41246,-66.04856
+1006,Avenida el Cao ( PR-165 )lado opuesto Palo Seco,18.45393,-66.15011
+395,Ave. 65th Infanteria antes calle  47,18.39712,-66.0144
+1204,Ave. Sanches Catano despues calle  31,18.3917,-65.95415
+498,Ave. Barbosa despues entrada UPR,18.40578,-66.04397
+381,Ave. Roberto S. Vilella antes Ave. El Comandante,18.41533,-65.9922
+382,Ave. El Comandante despues calle  538,18.4167,-65.99299
+572,calle  Bolivia antes calle  Chile,18.42688,-66.0553
+439,Ave. Manuel Fernandez Juncos despues calle  Miramar,18.45368,-66.08656
+886,Ave. Jose de Diego antes lado opuesto calle  Geranio,18.38332,-66.07754
+1775,PR-156 antes Popeyes,18.23432,-66.04042
+196,Ave. San Patricio antes calle Ebano,18.40782,-66.10317
+1770,Carretera Pastor Rafael Torres antes marginal PR-165 (antiguo Terminal Catao),18.4389851,-66.124897
+147,Ave. Carlos F. Chardon despues calle  Arterial Hosto,18.4252,-66.06235
+909,PR-8838 Ave. Ponce de Leon frente Ordit kitchen,18.38491,-66.06516
+1008,Bulevard Las Palmas antes calle  Nicaragua,18.44885,-66.14965
+1302,PR-187 lado opuesto Centro Comunal Piones,18.45673,-65.98483
+602,Ave. Eduardo Conde despues calle  Del Carmen,18.44429,-66.06235
+1808,Carr. 188 lado opuesto calle Azucena,18.400595,-65.889076
+1232,Calle 419 Esquina Calle 420,18.41125,-65.96441
+1802,PR-3 salida The Outlet 66 Mall,18.378778,-65.881078
+966,Ave. Las Nereidas despues lado opuesto calle  Laguna,18.45082,-66.13774
+532,Ave. Magdalena esquina calle  Condado,18.45517,-66.07245
+1608,PR-874 frente al Res. Catanito,18.377999,-65.955998
+490,Ave. Barbosa antes Ave. Franklin D. Roosvelt,18.42636,-66.04844
+1678,Ave. Santa Juanita despues calle  33,18.368234,-66.163709
+10,PR-2 lado opuesto Dealer Toyota,18.39905,-66.13085
+1683,Ave. Lomas Verdes lado opuesto antes calle  23 E,18.371188,-66.157689
+291,Ave. Juan Ponce de Leon lado opuesto calle Roncabado,18.4524,-66.07708
+135,PR-165 antes lado opuesto Expreso Jose de Diego,18.41944,-66.11027
+TU-8,Estacin Centro Mdico,18.391496,-66.074907
+1225,Ave. Calderon Boulevard esquina calle  1,18.40273,-65.95882
+1094,Ave. Barbosa lado opuesto calle  Ponce,18.41204,-66.04624
+1656,Ave. Sagrado Corazon frente a Brisas de Monte Flores,18.441702,-66.055038
+1713,Paseo Alborada Cruz Roja antes calle P. Dr. Jose C. Barbosa,18.392494,-66.075132
+302,calle  Loiza despues lado opuesto calle Rampla del Admirante,18.44985,-66.05119
+718,Paseo Arbona esquina Ave. Americo Miranda,18.39892,-66.07185
+15,PR-2 antes lado opuesto calle Victor Braegger,18.4027,-66.11708
+1125,Ave. Moserrate antes Ave. Sanches Osorio,18.40639,-65.978025
+1677,Ave. Lomas Verdes antes de la Ave. Santa Juanita,18.367164,-66.162191
+933,PR-177 Ave. Lomas Verdes antes calle  Chalets de Santa Maria,18.36921,-66.08361
+1635,Ave. Sabana Seca antes calle  Dr. Villalobos,18.437916,-66.185664
+1792,Marginal PR-3 frente Centro Judicial de Carolina,18.3747,-65.946008
+1747,Avenida Bulevar de Levittown despus Blvd Monroig,18.45353,-66.1863
+252,calle  Loiza antes lado opuesto calle Manuel Corchado,18.45102,-66.05498
+1475,Ave. Ashford antes calle  Los Baos,18.45253,-66.05739
+136,PR-165 frente edificio El Nuevo Dia,18.41636,-66.10975
+1269,PR-187 frente Centro Comunal Piones,18.4564,-65.98444
+1578,PR-5 Despues Calle B,18.39708,-66.15361
+1238,Calle 435 Esquina Antes Calle 525,18.41543,-65.95729
+1714,Paseo Alborada Cruz Roja antes calle 9 SE ,18.3926,-66.07526
+652,Ave. Winston Churchill despues calle  Benito Feijo,18.3647,-66.05941
+550,Bulevard de la Media Luna frente Home Depot,18.39415,-65.99983
+1282,PR-187 lado opuesto Negocio Aqui me quedo,18.44773,-65.89648
+1350,Marginal 65th Infanteria antes Ave. Roberto Clemente,18.38109,-65.9634
+548,calle  Blanca Rexach esquina Eduardo Conde,18.436679,-66.042673
+1080,calle  Aristies Chavier antes calle  Francisco P. Cortz,18.40693,-66.02075
+101,Ave. Munoz Rivera esquina Ave. Eleonor Roosvelt,18.42097,-66.05728
+138,PR-165 antes lado opuesto Transicenter San Patricio,18.41285,-66.1057
+1093,Ave. Barbosa lado opuesto calle  Nueva,18.41172,-66.04438
+624,Ave. Jesus T. Pinero Avenina San Patricio,18.40023,-66.0959
+660,calle  Ceciliana lado opuesto despues calle  11,18.3616,-66.04808
+275,calle  del Tren antes calle Pelayo,18.464195,-66.100144
+867,PR-21 despues calle  San Alfonso,18.39023,-66.09544
+1562,calle  Tulipan esquina calle  16,18.3705,-66.16981
+1545,PR-174 antes Ave. Teniente Nelson Martnez,18.39116,-66.14922
+495,Ave. Barbosa lado opuesto calle  Gerona,18.41357,-66.04311
+1308,PR-187 1ra Entrada Balneario Carolina,18.4474,-65.99793
+1307,PR-187 frente Parque Acuatico,18.4494,-65.99502
+83,PR-2 despues Ave. Bobby Capo,18.39534,-66.14506
+812,PR-8177 calle  Santiago Iglesia lado opuesto calle  5,18.37865,-66.09715
+68,Ave. Franklin D. Roosvelt despues Ave. Jose de Diego,18.4138,-66.0901
+1000,Ave. Sabana Seca esquina calle  L. M. Gottschalk,18.43735,-66.17021
+1701,PR-181 Expreso lado opuesto PR-848,18.370493,-66.015881
+1384,Ave. Moserrate lado opuesto Policlinica,18.40631,-65.97497
+1501,Ave. Santa Juanita esquina calle  India,18.36399,-66.16158
+437,Ave. Manuel Fernandez Juncos esquina calle  Cerra,18.45124,-66.08001
+969,Bulevard Las Palmas antes calle  Picaflor,18.44788,-66.1471
+355,calle  Jose Severo Quinonez lado opuesto calle  Eusebio Gonzalez,18.38523,-65.96099
+76,PR-2 despues lado opuesto calle  Driver Ramn Mimosa,18.40145,-66.11924
+958,Ave. Las Nereidas antes lado opuesto calle  Wilson,18.44202,-66.11843
+571,calle  Quisquella despues calle  Pachn Man,18.42728,-66.05302
+948,PR- 177 Ave. Lomas Verdes antes calle  Francisco Sein,18.36801,-66.07558
+734,Ave. Luis Vigoreaux despues Ave. Jesus T. Pinero,18.3929,-66.10568
+970,Bulevard Las Palmas antes calle  Nicaragua,18.44905,-66.14965
+121,PR-24 Ave. Ponce de Leon antes Ave. Las Palmas,18.43457,-66.1155
+1614,Ave. 65th Infanteria lado opuesto CMS Clinica Medical Service,18.383196,-65.966788
+530,Ave. Ashford antes calle  Mariano Ramirez Bages,18.45798,-66.0756
+258,Ave. De Diego esquina calle  Rios Rey,18.44808,-66.06716
+357,calle  Jose Severo Quinonez antes calle  7,18.38594,-65.95614
+73,PR-2 antes calle  Millan,18.40733,-66.10959
+1398,Ave. 65th Infanteria antes calle  Carmen Hernandez,18.3987,-65.99271
+1402,Ave. 65th Infanteria despues lado opuesto calle  San Marcos,18.39792,-65.98842
+385,Ave. Roberto S. Vilella antes lado opuesto calle  259,18.41374,-65.99681
+1729,PR-167 Ave. Comerio frente Mall Plaza Del Parque,18.41248,-66.1606
+562,calle  Flanders despues calle  40,18.41656,-66.03429
+824,Ave. Esmeralda antes calle Los Prados,18.37222,-66.10717
+1514,Ave. Irlanda frente PRT,18.35592,-66.15089
+483,Ave. Borinquen despues calle  Cortijo,18.43608,-66.05109
+6,PR-2 despues calle  Martinez,18.39535,-66.14743
+1627,Ave. Juan Ponce de Leon despues calle  Riera frente a la Inmaculada,18.4409,-66.06185
+566,calle  Urdiales esquina calle  Borgoa,18.42171,-66.03757
+154,Ave. Ponce de Leon esquina calle  Coll Toste,18.412212,-66.054432
+183,Ave. San Patricio antes calle Adams,18.39964,-66.09744
+656,PR-199 Ave. Felisa R. Gautier despues PR-176 Ave. Victor M. Labiosa,18.35775,-66.05285
+25,Ave. Franklin D. Roosvelt antes calle  Baleares,18.41465,-66.08178
+253,calle  Loiza antes esquina calle Cordero,18.45136,-66.0582
+247,calle  Loiza esquina calle Caoba,18.45147,-66.04046
+1618,PR-874 frente al Residencial Catanito (lado opuesto),18.37808,-65.9558
+854,PR-838 Camino Alejandrino esquina calle Lcdo R. Rodriguez Apolo,18.36737,-66.09377
+31,Ave. Franklin D. Roosvelt despues calle  Fernando 1ro.,18.42281,-66.05984
+64,Ave. Franklin D. Roosvelt esquina calle 25 N.E.,18.41602,-66.07935
+505,Ave. Eduardo Conde esquina calle  Ruiz Belviz,18.44172,-66.05264
+1547,PR-174 Antes Calle A,18.3859,-66.14538
+627,Ave. Jesus T. Pinero despues calle  Caparra Heights,18.40239,-66.08985
+340,Ave. Snchez Osorio lado opuesto calle 128,18.41247,-65.97799
+1299,PR-187  frente a Terraplan,18.45462,-65.97138
+1672,Ave. Lomas Verdes lado opuesto calle  Girasol,18.376258,-66.15441
+173,Calle 9 Lado Opuesto Antes Calle 54 SE,18.39429,-66.07918
+410,Ave. 65th Infanteria antes calle  13,18.39452,-66.03578
+309,Ave. Isla Verde esquina calle  Nepturno,18.44754,-66.03555
+1748,Ave. Bulevar de Levittown esquina calle  Magda,18.4521,-66.18465
+1233,Calle 419 antes Calle 425,18.4113074,-65.9624334
+356,calle  Jose Severo Quinonez esquina calle  Jose de Diego,18.38558,-65.95861
+1032,Ave. Simon Madera despues Ave. 65th Infanteria,18.39823,-66.0179
+305,calle  Loizalado opuesto calle  Cacique,18.45046,-66.04206
+1640,Ave. Sabana Seca despues de los Apart. Parque de las Gaviotas,18.438347,-66.190346
+991,Ave. Dr. Alvarez Chanca despues calle  Dr. Jose Sabater,18.44636,-66.1858
+585,calle  Flanders antes lado opuesto calle  Turia,18.4187,-66.03381
+1381,Ave. El Comandante despues Ave. Monserrate,18.40707,-65.98978
+1207,PR- 874 calle  Fernandez Juncos esquina Residencia Los Naranjales,18.38745,-65.95293
+1601,Avenida San Patricio esquina Avenida Roosevelt,18.410085,-66.103965
+21,Ave. Franklin D. Roosvelt antes Ave. Escorial,18.41162,-66.10025
+680,PR- 177 Ave. Lomas Verdes antes Ave. La Sierra,18.37023,-66.0579
+105,calle  Juan Calaf antes calle Oliver,18.42842,-66.06537
+388,Ave. Roberto S. Vilella antes calle  Linacero,18.40634,-66.00264
+1559,Ave. Magnolia despues lado opuesto calle  14,18.37358,-66.16755
+12,PR-2 antes calle  Wilson,18.39923,-66.12205
+1795,PR-3 frente Colobos Shopping Center,18.377164,-65.926089
+438,Ave. Manuel Fernandez Juncos esquina calle  La Paz,18.45224,-66.08312
+841,calle  D despues calle  Jose R. Carazo PR-169,18.36724,-66.11102
+873,Ave. Jesus T. Pinero despues salida Expreso Las Amrica,18.40741,-66.07215
+1789,Ave. Gurabo antes PR-1 Tribunal Judicial,18.23815,-66.03432
+529,Ave. Ashford antes calle  Barranquitas,18.45873,-66.07679
+314,Ave. Isla Verde antes calle  Tratak,18.44228,-66.02175
+800,Bulevard de la Media Luna lado opuesto Instituto de Banca y Comercio,18.39612,-66.00019
+128,Ave. Barbosa esquina calle  Isidra Rodriguez,18.44123,-66.1191
+TU-2,Estacin Deportivo,18.39433,-66.14931
+946,calle  Santa Rosa esquina calle  Los Robles,18.36476,-66.07497
+1493,PR- 831Ave. Laurel PR-831 despues calle  Bellisima,18.376336,-66.14716
+179,Ave. San Patricio antes Ave. Americo Miranda,18.39353,-66.09061
+773,PR-846 Antes Calle AA,18.3715,-66.02556
+482,Ave. Borinquen antes calle   Felipe R. Goyco (calle   15),18.43693,-66.05295
+152,Ave. Ponce de Leon antes calle  Guayama,18.41645,-66.05558
+1612,Ave. Sur lado frente a Ikea,18.394433,-65.991982
+484,Ave. Borinquen antes calle  Williams,18.435503,-66.049379
+215,PR-1 esquina calle  Juan Ponde de Leon,18.39472,-66.05564
+1117,calle  Galicia antes lado opuesto calle  122,18.41988,-65.9781
+1654,Marginal Baldorioty de Castro frente a placita de los salseros,18.446564,-66.04552
+200,Ave. San Patricio despues Ave. JesusT. Pinero,18.39891,-66.09708
+1667,calle  24 despues calle  Laredo PR-199,18.366224,-66.150562
+257,Ave. De Diego esquina calle  Estrella,18.450949,-66.0651
+186,Ave. San Patricio esquina calle Parkside 6,18.40742,-66.10276
+972,PR- 165 Ave. el Cao antes PR-870,18.45403,-66.15208
+350,Ave. Sanches Catano despues entrada Hospital Regional,18.39122,-65.9693
+1620,PR-874 despues calle  Pablo Velazquez,18.382159,-65.95547
+580,calle  Urdiales despues calle  Secilia,18.41906,-66.04077
+576,calle  Bolivia despues calle  Chile,18.42679,-66.05516
+1817,Calle Palmer despus lado opuesto calle Eusebio Iturrino,18.380485,-65.898455
+940,PR-199 Ave. Felisa R. Gautier esquina PR-842,18.3564,-66.08372
+337,Ave. Roberto S. Vilella lado opuesto calle  Castilla,18.41823,-65.9806
+713,Terminal Sagrado Corazon (descenso),18.435446,-66.05968
+722,Ave. Americo Miranda esquina calle 29 S.E,18.40113,-66.07897
+125,Ave. Nereidas lado opuesto calle  San Lorenzo,18.44148,-66.12067
+9,PR-2 despues lado opuesto calle San Jose,18.39892,-66.13227
+1767,PR-165 despus Avenida Comerio,18.45053,-66.16515
+784,Ave. Venus antes calle Libra,18.37377,-66.03501
+474,Ave. Manuel Fernandez Juncos antes calle  Europa,18.44454,-66.0701
+1686,Ave. Lomas Verdes despues calle  Girasol,18.376309,-66.154237
+351,Ave. Sanches Catano antes Ave. Roberto Clemente,18.39126,-65.96597
+664,calle  Campanilla esquina calle  Gallego,18.363987,-66.04345
+1541,PR-831 Ave. Laurel antes Ave. Lomas Verdes PR-177,18.38252,-66.14
+721,Ave. Americo Miranda despues calle 52 S.E.,18.40145,-66.07751
+511,calle  Parque antes Ave. Ashford,18.45412,-66.0634
+216,Ave. Luis Munoz Rivera antes calle Margarita,18.39929,-66.05594
+846,Calle A Despues Calle B,18.37311,-66.11345
+821,Ave. Washingtown antes calle Harding,18.37014,-66.09865
+1114,calle  Galicia antes calle  15,18.42603,-65.9786
+770,PR-846 Despues Expreso PR-181,18.37889,-66.02587
+1228,Ave. Monserrate antes lado opuesto calle  89,18.4064,-65.96248
+561,Ave. Lopz Sicardo antes calle Riaza ,18.41409,-66.03419
+1040,calle  Aristies Chavier antes calle  Ana Otero,18.40672,-66.02499
+925,calle  Parana antes calle  Ganges,18.38263,-66.06311
+1572,Ave. Lomas Verdes despues Ave. Javier A. Mendez,18.37861,-66.15294
+1679,Avenida Santa Juanita debajo del puente,18.369171,-66.166137
+1711,Ave. Eduardo Conde antes calle Norte,18.436335,-66.041506
+155,Ave. Ponce de Leon despues calle  Guarionex,18.40951,-66.05339
+1274,PR-187 frente Escuela Emiliano Figueroa,18.45094,-65.95895
+TU-10,Estacin Rio Piedras,18.398201,-66.052646
+1380,Ave. Monserrate antes calle  E,18.407,-65.98616
+234,calle  Estrella del Norte esquina calle Andromeda,18.42732,-66.01277
+1629,Ave. Juan Ponce de Leon frente al Cobian Plaza,18.4444,-66.06595
+1083,calle  Aristies Chavier esquina calle  Juan Pena Reyes,18.40674,-66.02757
+1275,PR-187 antes Negocio Social Place,18.45014,-65.95548
+1715,Ave. Centro Mdico antes PR 21,18.38939,-66.07501
+1834,Avenida Blvr. Las Palmas esquina Urb. La Maria,18.448985,-66.143558
+1563,calle  16 antes calle  Magnolia,18.37071,-66.16835
+1288,PR-187 Lado Opuesto AAA,18.43945,-65.88729
+1222,Ave. Calderon esquina calle  Magnolia,18.39723,-65.95429
+1485,Ave. MCleary antes calle  Carrion Court,18.45273,-66.05913
+1710,Ave. Eduardo Conde despues calle Norte.,18.436433,-66.041455
+45,Ave. Juan Ponce de Leon despues lado opuesto calle  Duffaut,18.44904,-66.07228
+599,Ave. Eduardo Conde esquina calle  Flanboyan del Rio,18.44302,-66.05483
+1200,Ave. Roberto Clemente antes calle  69,18.39469,-65.9657
+835,calle  Cecilia Urbina despues Ave. Las Cumbres PR-199,18.36034,-66.11649
+494,Ave. Barbosa despues calle  Carolina,18.41661,-66.04338
+1024,Ave. Jose V. Caro 3ra. Parada Aeropuerto,18.43858,-66.0066
+1123,PR-190 esquina c.jn Canales,18.40745,-65.982
+198,Ave. San Patricio despues calle Belfast,18.40171,-66.0991
+1489,PR- 8855 Ave. Bobby Cap antes calle  Las Rosas,18.3993,-66.14597
+646,PR-177 Ave. Lomas Verdes despues lado opuesto Ave. La Sierra,18.37047,-66.05775
+454,Ave. Barbosa antes calle  Juan Pablo Duarte,18.42474,-66.04612
+704,Ave. Americo Miranda despues calle  29 S.E.,18.40104,-66.07884
+636,calle  Ing. Manuel Domenech antes calle  Soldado Rafael Lamar Guerra,18.41325,-66.06616
+1018,Ave. Las Nereidas antes calle  Olivo,18.44172,-66.12615
+662,calle  Monte Britton esquina calle  Clavel,18.36432,-66.04678
+797,Ave. Park Gardens antes lado opuesto calle  27,18.38868,-66.0318
+211,Estacin Centro Mdico despus calle 9,18.39156,-66.075546
+1504,Ave. Santa Juanita antes lado opuesto calle  Elmira,18.35931,-66.16369
+723,Ave. Americo Miranda despues calle 23 S.E,18.40053,-66.08087
+162,Ave. Munoz Luis Rivera despues lado opuesto calla Uno,18.40585,-66.05665
+1709,Calle Santa Elena esquina calle Constitucin,18.431902,-66.043076
+236,calle  Cruz del Sur esquina Ave. Los Angeles,18.4271,-66.00834
+1693,PR-181 Rotonda Expreso de Trujillo,18.408682,-66.029299
+531,Ave. Magdalena antes calle  Luisa,18.45641,-66.07438
+1277,PR-187 antes Km 11 Hm 0,18.44579,-65.93193
+1001,Ave. Sabana Seca antes calle  L. M. Gottschalk,18.43728,-66.16778
+1636,Ave. Sabana Seca despues de los Apart. Mansion del Mar,18.438528,-66.190669
+331,Marginal Baldorioty de Castro antes Ave. Iturregui,18.42313,-65.98901
+961,Ave. Las Nereidas antes lado opuesto calle  Este,18.44272,-66.12848
+364,Ave. Sanchez Castao antes lado opuesto calle  15,18.39142,-65.96635
+49,Ave. Juan Ponce de Leon  despues calle  Del Parque,18.44435,-66.06615
+615,calle  Andalucia antes calle  Alpes,18.41115,-66.07757
+565,calle  Flanders lado opuesto calle  Urdiales,18.42191,-66.03422
+268,Ave. Juan P. De Leon antes calle Ensenada,18.45604,-66.08346
+54,Ave. Juan Ponce de Leon antes lado opuesto Sagarra,18.4324,-66.05915
+1279,PR-187 Km 13 Hm 0,18.44487,-65.9143
+618,Ave. Jesus de Pinero antes calle  Bulgaria,18.40539,-66.08129
+1503,Ave. Santa Juanita lado opuesto calle  Gioconova,18.360011,-66.16325
+259,Ave. De Diego antes Ave. Juan P. De Leon,18.44682,-66.06796
+301,calle  Loiza esquina calle Santa Cecilia,18.45088,-66.05476
+71,Ave. Franklin D. Roosvelt lado opuesto calle  Parkside 1,18.4115,-66.10125
+276,calle del Tren despus calle San Andrea,18.46428,-66.10171
+569,calle  Secilia  antes calle  Villa Castn,18.4191,-66.04293
+1391,Ave. Jose Fidalgo Diaz despues calle  Fabiana,18.39831,-65.96803
+5001,Terminal Iturregui,18.4218264,-65.9923266
+308,Ave. Isla Verde esquina calle  Jupiter,18.44918,-66.03762
+209,Calle 9 despus Calle 54 SE,18.39403,-66.07893
+102,Ave. Chardon esquina calle  D,18.42582,-66.06044
+130,PR-24 Ave. Ponce de Leon esquina calle  Diego Vega,18.43684,-66.11649
+814,PR- 177 Ave. Lomas Verdes esquina calle  Mejico,18.3752,-66.09135
+767,Ave. Frontera antes calle  Toloy,18.38423,-66.0335
+59,Ave. Franklin D. Roosvelt despues calle Fernando 1ro.,18.42288,-66.06058
+1078,Ave. Simon Madera antes calle  Felipe Gutirre,18.40909,-66.02064
+1118,PR-190 antes Ave. Roberto S. Vilella,18.41645,-65.98415
+974,Ave. Comerio antes calle  Ave. Bulevard Levittown,18.4463,-66.16614
+396,Ave. 65th Infanteria despues Ave. Simon Madera,18.39703,-66.01826
+1209,Ave. Sanches Catano antes calle  34,18.39175,-65.95301
+822,Ave. Esmeralda despues calle 26,18.37202,-66.10202
+1126,Ave. Sanches Catano antes lado opuesto calle  63,18.3913,-65.96427
+262,Ave. Juan P. De Leon antes calle Deffaut,18.44913,-66.07218
+1652,Ave. Sagrado Corazon despues calle  Violeta,18.441423,-66.055992
+851,Ave. Washington despues calle Harding,18.36984,-66.0985
+98,Ave. Munoz Rivera lado opuesto calle Presidente Ramirez,18.41293,-66.05659
+962,Ave. Las Nereidas antes  calle  Oeste,18.44339,-66.13108
+1641,Ave. Sabana Seca despues calle  Dr. Villalobos,18.437669,-66.185142
+929,calle  Parana antes calle  Saluen,18.37329,-66.06662
+47,Ave. Juan Ponce de Leon antes lado opuesto Ave. De Diego,18.44633,-66.06873
+1613,Ave. De Diego despues Ramal 8,18.393373,-65.994723
+1822,Marginal PR-3 frente First Medical Carolina,18.376695,-65.932202
+1007,Bulevard Las Palmas frente Condominio Angeli,18.45189,-66.14803
+798,PR-181 Expreso Trujillo Alto antes Ave. 65th Infanteria,18.39361,-66.03107
+1075,Ave. Mayaguez despues lado opuesto calle  Coamo,18.4124,-66.050449
+479,Ave. Haydee Rexach antes Ave. Juan Ponce de Leon,18.435942,-66.05983
+856,PR-838 Camino Alejandrino lado Opuesto calle Nogal,18.37007,-66.087373
+369,Ave. Sanchez Osorio despues lado opuesto calle  Parque Munoz Rivera,18.39722,-65.97793
+260,Ave. Juan P. De Leon antes lado opuesto calle  Llovera,18.4467,-66.06897
+174,Calle 54 SE Antes Calle 3 SE,18.39371,-66.08145
+832,PR-169 antes Puesto Total,18.36452,-66.11155
+1016,Ave. Las Nereidas despues calle  Oeste,18.44327,-66.13104
+1719,PR-8838 Ave. Ponce de Leon antes calle  Parana,18.387201,-66.063363
+1071,calle  Eider despues calle  Tocaza,18.40479,-66.007902
+849,Ave. Esmeralda esquina calle 22,18.372,-66.10399
+336,Ave. Roberto S. Vilella antes PR-190,18.41681,-65.9846
+315,Ave. Isla Verde antes calle  Diaz Way,18.4423,-66.01879
+343,Ave. Sanchez Osorio antes lado opuesto Via 2,18.40512,-65.97781
+1803,PR-3 frente Coliseo Carlos Miguel Mangual,18.378191,-65.87187
+1809,Carr. 188 antes calle A,18.425343,-65.880994
+1387,Ave. Jose Fidalgo Diaz despues calle  Via 21,18.4049,-65.96823
+378,Marginal Ave. Roberto S. Vilella esquina calle  Castilla,18.41845,-65.98095
+112,PR-165 despues Marginal John F. Kennedy (antiguo TC San Patricio),18.41261,-66.10515
+1816,Calle Palmer despus lado opuesto calle Teresa Walker,18.380304,-65.89491
+1519,Ave. Irlanda despues lado opuesto calle  Libano,18.35474,-66.14936
+687,PR-176 Ave. Ana G. Mendez antes calle  Isidro Colon,18.3877,-66.06128
+1761,Avenida Minillas frente Cuartel de Policia,18.36352,-66.150079
+1014,Ave. Las Nereidas esquina calle  Parque,18.44697,-66.13533
+87,Ave. Comerio despues calle  M. Rosa,18.39739,-66.15803
+349,Ave. JesusM. Fragoso lado opuesto Via 48,18.39256,-65.97196
+TU-1,Estacin Bayamn,18.40035,-66.15375
+1698,Mall of San Juan hacia TU Piero,18.411848,-66.025538
+1688,calle Las Palmas esquina calle Condado,18.447058,-66.077223
+1536,PR-831 Ave. Laurel antes calle  Girasol,18.3733,-66.15098
+1122,PR-190 frente Centro Comunal Head Star,18.4085,-65.98222
+114,PR-165 lado opuesto Imprenta El Nuevo Dia,18.41553,-66.10913
+542,calle  Tapia antes Ave. Eduardo Conde,18.44307,-66.05393
+1574,Ave. Lomas Verdes despues calle Almendra,18.38215,-66.1472
+1500,PR- 831 Ave. Laurel antes Ave. Santa Juanita,18.36613,-66.16108
+53,Ave. Juan Ponce de Leon despues lado opuesto Ave. Haydee Rexach,18.43575,-66.05935
+1010,Bulevard Las Palmas lado opuesto Mall,18.45115,-66.14198
+70,Ave. Franklin D. Roosvelt Frente Edificio Triple S,18.41344,-66.09605
+373,Ave. Sanchez Osorio despues Ave. Monserrate,18.40735,-65.97742
+310,Ave. Isla Verde despues salida Expreso Ramn Baldorioty de Castro,18.4463,-66.03383
+730,Ave. Jose de Diego esquina calle Campeche,18.40973,-66.08865
+842,Calle D Esquina Calle E,18.36852,-66.11134
+1634,Ave. Sabana Seca frente al Museo de Toa Baja antes CVS,18.437804,-66.179976
+655,PR-176 Ave. Victor M. Labiosa esquina calle  PIo Baroja,18.35954,-66.05418
+449,Ave. Barbosa antes calle  Creuz,18.41056,-66.04356
+726,Ave. Jose de Diego esquina calle 16 S.E.,18.40052,-66.0861
+701,Ave. Jose de Diego esquina calle 30 S.O.,18.39962,-66.08592
+1383,Ave. El Comandante antes Ave. Roberto S. Vilella,18.4147,-65.99251
+954,calle  Parana despues calle  Eufrates,18.38338,-66.06277
+1813,Carr. 188 lado opuesto calle Los Tubos (Esc. Vocacional),18.389628,-65.887381
+877,Ave. Jesus de Pinero antes calle Nostre Dane,18.40729,-66.06609
+5002,Terminal de Carolina,18.386157,-65.953708
+150,Ave. Ponce de Leon antes lado opuesto calle  Duarte,18.42025,-66.05653
+776,Ave. Acuario despues calle  Anguises,18.3698,-66.03234
+1013,Ave. Las Nereidas antes calle  Maragon,18.4485,-66.13655
+145,calle  Juan Calaf antes calle  Arterial Hosto,18.42822,-66.06545
+944,Ave. Emiliano Pol despues antes lado opuesto calle  Los Andes,18.36227,-66.07394
+1036,Ave. Julio Andino antes calle  Ana Otero,18.40481,-66.02404
+1741,Ave. Dr. Alvarez Chanca despues lado opuesto Dr. Emigdio Antique,18.43898,-66.1802
+1027,Ave. Mayaguez esquina calle  Ponce,18.41196,-66.04649
+700,Ave. Jose de Diego esquina calle 4 S.O.,18.40204,-66.08675
+785,Ave. Venus antes calle Picis,18.3731,-66.03273
+1708,Calle Tulipan antes esquina calle Roble,18.37156,-66.17129
+1560,Calle 10 Esquina Calle 19,18.37622,-66.16824
+63,Ave. Franklin D. Roosvelt esquina calle Nemesio Canales,18.41733,-66.07658
+1829,Carr. 3 (Ave. 65th Infantera) frente East Medical & Profesional Center,18.378302,-65.873953
+1762,Ave. Moserrate antes Ave. Comandante,18.40635,-65.98978
+936,calle  Turquesa antes PR-1,18.36569,-66.08291
+786,Ave. Periferal despues Ave. Venus,18.374,-66.03037
+93,Ave. Gandara antes Ave. Ponce de Leon,18.40122,-66.05128
+616,calle  Andalucia antes Ave. Jesus de Pinero,18.40777,-66.07591
+1271,PR-187 lado opuesto Negocio El Almendro,18.45722,-65.97862
+640,PR-176 Ave. Ana G. Mendez despues lado opuesto calle  Isidro Colon,18.38689,-66.06142
+TU-5,Estacin Martnez Nadal,18.39116,-66.101696
